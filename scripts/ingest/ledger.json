@@ -6214,6 +6214,101 @@
    ],
    "usd": 0.014973,
    "kind": "list_or_ranking"
+  },
+  "b8e51c68950f8ae588af0987fa827c1ac2e9e12ee7ecaad1358deec44c2b169a": {
+   "at": "2026-11-28T18:57:47.783Z",
+   "outcome": "parsed",
+   "ids": [
+    "red-rooms",
+    "blink-twice",
+    "primal-fear",
+    "the-game",
+    "moon",
+    "arlington-road",
+    "frailty",
+    "angel-heart",
+    "infinity-pool",
+    "cure",
+    "censor",
+    "coherence",
+    "the-woman-in-cabin-10",
+    "the-tunnel",
+    "the-borderlands",
+    "men"
+   ],
+   "usd": 0.024353,
+   "kind": "recommendation_thread"
+  },
+  "232fd9d1c6074e7765524fe095e908854c204fd7c29c28861c97ee6db76ccd10": {
+   "at": "2026-11-28T18:57:47.789Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-tunnel",
+    "men",
+    "martha-marcy-may-marlene",
+    "aniara",
+    "the-strangers",
+    "the-celebration",
+    "hush",
+    "the-invisible-guest",
+    "it-follows",
+    "the-secret-in-their-eyes",
+    "the-vanishing",
+    "panic-room",
+    "trapped",
+    "tell-no-one",
+    "memories-of-murder",
+    "breakdown"
+   ],
+   "usd": 0.024045,
+   "kind": "recommendation_thread"
+  },
+  "f8701e7c880144888f4230981a0c5c0c11a58fe9e2e5178a277a6efe635cd91b": {
+   "at": "2026-11-28T18:57:47.800Z",
+   "outcome": "parsed",
+   "ids": [
+    "borgman",
+    "the-comfort-of-strangers",
+    "the-lesson",
+    "the-stranger",
+    "images",
+    "the-tenant",
+    "the-machinist",
+    "bug",
+    "the-interview",
+    "the-spanish-prisoner",
+    "red-rock-west",
+    "the-bothersome-man",
+    "the-killing-of-a-sacred-deer",
+    "the-invitation",
+    "the-endless"
+   ],
+   "usd": 0.024041,
+   "kind": "list_or_ranking"
+  },
+  "d9dd7a140b8fd188cfffe14c2c96e32f143c76ee958e2674e9aae5916035eebb": {
+   "at": "2026-11-28T18:57:47.810Z",
+   "outcome": "parsed",
+   "ids": [
+    "tell-no-one",
+    "unfaithful",
+    "breakdown",
+    "the-sins-of-the-past",
+    "decision-to-leave",
+    "a-perfect-murder",
+    "calibre",
+    "a-lonely-place-to-die",
+    "the-rental",
+    "the-interior",
+    "black-mountain-side",
+    "the-night-house",
+    "the-guest",
+    "borgman",
+    "the-perfect-host",
+    "the-lesson"
+   ],
+   "usd": 0.023836,
+   "kind": "list_or_ranking"
   }
  },
  "dismissed": [
@@ -6303,10 +6398,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 766,
-  "media": 474,
-  "added": 510,
+  "shots": 770,
+  "media": 478,
+  "added": 551,
   "inbox": 226,
-  "usd": 2.38787
+  "usd": 2.484145
  }
 }
