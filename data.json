@@ -540,9 +540,6 @@
     "added": "2026-06-04",
     "summary": "A divorced mother and her daughter are trapped inside a fortified safe room in their new Manhattan brownstone while three intruders ransack the house searching for hidden millions. David Fincher directs this tightly engineered siege thriller with claustrophobic precision.",
     "tmdb_id": 4547,
-    "providers": [
-      "YouTube TV"
-    ],
     "runtime": 111
   },
   {
@@ -1205,7 +1202,10 @@
     "added": "2026-06-04",
     "summary": "A small-town sheriff and his ragtag group of allies — a drunk deputy, an old man, and a gunfighter — hold a dangerous outlaw in jail while waiting for a federal marshal, surrounded by hired guns. Howard Hawks's 1959 masterwork with John Wayne is a leisurely, character-rich counter to the cynicism of High Noon.",
     "tmdb_id": 301,
-    "runtime": 141
+    "runtime": 141,
+    "providers": [
+      "fuboTV"
+    ]
   },
   {
     "id": "bringing-up-baby",
@@ -1476,6 +1476,7 @@
     "summary": "A quiet, unsettling young boy begins hearing a voice from behind his bedroom wall, and as he investigates he discovers his parents are hiding a terrible secret. The 2023 film is a slow-burn domestic horror with a sinister fairytale quality.",
     "tmdb_id": 709631,
     "providers": [
+      "Amazon Prime Video",
       "Peacock Premium",
       "Peacock Premium Plus",
       "MovieSphere+",
@@ -2979,8 +2980,6 @@
     "tmdb_id": 525,
     "providers": [
       "Netflix",
-      "AMC Plus",
-      "AMC+ Roku Premium Channel",
       "AMC+",
       "YouTube TV"
     ],
@@ -3208,6 +3207,7 @@
     "summary": "An eleven-year-old girl from a tough Los Angeles neighbourhood discovers a gift for spelling and pursues the National Spelling Bee against long odds. The film is a warm crowd-pleaser that explores mentorship, community, and self-belief without feeling saccharine.",
     "tmdb_id": 13751,
     "providers": [
+      "fuboTV",
       "Angel Studios"
     ],
     "runtime": 113
@@ -3277,7 +3277,10 @@
     "added": "2026-06-04",
     "summary": "Astronauts crash-land on a distant planet ruled by a militarised society of intelligent apes who keep humans as slaves. Charlton Heston's landmark science fiction film uses its premise as a sharp critique of racism, militarism, and human arrogance, closing on one of cinema's most iconic final images.",
     "tmdb_id": 871,
-    "runtime": 112
+    "runtime": 112,
+    "providers": [
+      "TCM"
+    ]
   },
   {
     "id": "oh-hello-on-broadway",
@@ -4572,7 +4575,7 @@
       "fuboTV",
       "Peacock Premium",
       "Philo",
-      "AMC Plus"
+      "AMC+"
     ],
     "runtime": 89
   },
@@ -6818,6 +6821,7 @@
     "summary": "Damien Chazelle's love letter to classic Hollywood musicals follows a jazz pianist and an aspiring actress who fall in love while chasing their dreams in Los Angeles. The film celebrates artistic ambition and the bittersweet cost of pursuing one's passion, blending dazzling musical sequences with an emotionally resonant story. It won six Academy Awards including Best Director.",
     "tmdb_id": 313369,
     "providers": [
+      "fuboTV",
       "Lionsgate+"
     ],
     "runtime": 129
@@ -7027,7 +7031,6 @@
     "summary": "A deadpan sci-fi dark comedy set in a future where terminally ill people can have themselves cloned as a replacement for their loved ones. When the protagonist unexpectedly recovers, she must face her double in a legally mandated duel to the death. Directed by Riley Stearns, the film uses its absurd premise to explore identity, self-worth, and the rituals of modern life with dry wit.",
     "tmdb_id": 698128,
     "providers": [
-      "AMC Plus",
       "AMC+",
       "AMC+ Roku Premium Channel",
       "Sundance Now"
@@ -7422,7 +7425,6 @@
     "tmdb_id": 532838,
     "providers": [
       "fuboTV",
-      "AMC Plus",
       "AMC+"
     ],
     "runtime": 95
@@ -7683,8 +7685,7 @@
       "Hulu",
       "Crunchyroll"
     ],
-    "runtime": 24,
-    "airing": true
+    "runtime": 24
   },
   {
     "id": "my-dress-up-darling",
@@ -8041,9 +8042,6 @@
     "added": "2026-06-04",
     "summary": "A BAFTA-winning British anthology series created by Steve Pemberton and Reece Shearsmith in which every episode tells a self-contained story set at a location bearing the number 9. Episodes shift registers from pitch-black comedy to genuine horror to heartbreaking drama, often with a twist in the final moments. Widely regarded as one of the finest British anthology series ever made.",
     "tmdb_id": 61746,
-    "providers": [
-      "Britbox"
-    ],
     "runtime": 29
   },
   {
@@ -8810,8 +8808,8 @@
       "fuboTV",
       "Paramount Plus Premium",
       "Philo",
-      "AMC Plus",
-      "Paramount+"
+      "Paramount+",
+      "AMC+"
     ],
     "runtime": 91
   },
@@ -9893,7 +9891,8 @@
     "summary": "A young Mexican boy who dreams of becoming a musician is accidentally transported to the vibrant Land of the Dead on Día de los Muertos, where he searches for his great-great-grandfather and uncovers a long-buried family secret. Pixar's film is a visually spectacular and emotionally devastating love letter to Mexican culture and family memory. It won the Academy Award for Best Animated Feature.",
     "tmdb_id": 354912,
     "providers": [
-      "Disney Plus"
+      "Disney Plus",
+      "fuboTV"
     ],
     "runtime": 105
   },
@@ -10095,7 +10094,6 @@
     "tmdb_id": 513434,
     "providers": [
       "Philo",
-      "AMC Plus",
       "AMC+",
       "AMC+ Roku Premium Channel",
       "Shudder"
@@ -10196,7 +10194,6 @@
     "summary": "A lone Finnish prospector in 1944 Lapland discovers gold and must fight his way through a retreating Nazi platoon that is determined to take it from him — and quickly discovers he cannot be killed. Director Jalmari Helander delivers a gloriously brutal, near-wordless action film that functions as a chapter-based revenge escalation. The concept of 'sisu' — a uniquely Finnish form of grit — is embodied with furious efficiency.",
     "tmdb_id": 840326,
     "providers": [
-      "fuboTV",
       "MovieSphere+"
     ],
     "runtime": 91
@@ -10306,6 +10303,7 @@
     "summary": "Two fallen angels discover a church loophole that would allow them to re-enter Heaven, which would unmake all of existence — so the last scion of Christ and a pair of prophets must stop them. Kevin Smith's most ambitious View Askewniverse film uses theological satire to ask sincere questions about faith and bureaucracy. It caused considerable real-world controversy and holds up as one of Smith's most adventurous works.",
     "tmdb_id": 1832,
     "providers": [
+      "Amazon Prime Video",
       "MovieSphere+"
     ],
     "runtime": 130
@@ -12759,9 +12757,7 @@
     "summary": "A teenager has a premonition that his school flight will explode and persuades several classmates to leave the plane before it takes off — only for Death itself to begin hunting them down in elaborate sequence. The film launched a long-running franchise built around Rube Goldberg-style death scenes. Notable for turning fatalism into a darkly inventive horror subgenre.",
     "tmdb_id": 9532,
     "providers": [
-      "fuboTV",
-      "HBO Max",
-      "Philo"
+      "HBO Max"
     ],
     "runtime": 98
   },
@@ -13261,7 +13257,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true
   },
   {
@@ -13343,7 +13339,7 @@
       "Adult Swim"
     ],
     "runtime": 24,
-    "next_air": "2026-11-28",
+    "next_air": "2026-12-05",
     "airing": true
   },
   {
@@ -13467,7 +13463,7 @@
     "tmdb_id": 73223,
     "format": "series",
     "runtime": 24,
-    "next_air": "2026-11-28",
+    "next_air": "2026-12-05",
     "airing": true
   },
   {
@@ -13801,7 +13797,9 @@
     "summary": "When the town's most despised resident drives her car into a river, the local police chief quickly discovers that virtually every person in town had a reason to want her dead. A dark comedy with a large ensemble cast including Bette Midler, Danny DeVito, and Jamie Lee Curtis, playing as a small-town whodunit with a sardonic edge. Memorable for its setting of a town where almost everyone inexplicably drives a Yugo.",
     "tmdb_id": 25166,
     "providers": [
-      "Amazon Prime Video"
+      "Amazon Prime Video",
+      "Peacock Premium",
+      "Peacock Premium Plus"
     ],
     "runtime": 96
   },
@@ -14372,7 +14370,10 @@
     "summary": "A French adaptation of Gaston Leroux's classic locked-room mystery novel, in which a young journalist investigates who attacked a woman inside a sealed room with no apparent means of entry or exit. The film modernises the period mystery with a playful, self-aware tone while honouring the intricate puzzle-box plotting of the source material. Leroux's novel is considered a cornerstone of the locked-room mystery subgenre.",
     "tmdb_id": 37351,
     "qa": "fixed",
-    "runtime": 118
+    "runtime": 118,
+    "providers": [
+      "fuboTV"
+    ]
   },
   {
     "id": "talaash",
@@ -15164,7 +15165,6 @@
     "tmdb_id": 97860,
     "format": "series",
     "providers": [
-      "Hulu",
       "Crunchyroll"
     ],
     "runtime": 24
@@ -16827,7 +16827,6 @@
     "summary": "A temporal agent on his final mission before retirement encounters a stranger at a bar with an extraordinary life story, setting in motion a cascade of time-travel paradoxes. The Spierig Brothers' adaptation of Robert Heinlein's 'All You Zombies' is one of the most logically intricate and emotionally resonant time-travel films ever made. It builds to a revelation that retroactively reshapes everything the audience has witnessed.",
     "tmdb_id": 206487,
     "providers": [
-      "fuboTV",
       "Sony Pictures Core"
     ],
     "runtime": 98
@@ -16978,7 +16977,7 @@
       "Crunchyroll"
     ],
     "runtime": 23,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true
   },
   {
@@ -17132,6 +17131,7 @@
       "fuboTV",
       "MGM+",
       "Philo",
+      "MGM Plus Roku Premium Channel",
       "MGM Plus"
     ],
     "runtime": 110
@@ -18436,9 +18436,6 @@
     "source": "reddit",
     "summary": "A drama critic discovers on the eve of his wedding that his sweet elderly aunts have been quietly poisoning lonely old men as an act of mercy, and his homicidal brother has just arrived home. Frank Capra's rapid-fire black comedy is a masterclass in screwball farce, anchored by Cary Grant's manic energy.",
     "tmdb_id": 212,
-    "providers": [
-      "TCM"
-    ],
     "runtime": 118
   },
   {
@@ -18616,7 +18613,6 @@
     "summary": "A psychopathic gangster with a violent mother fixation leads his crew in a series of heists while being slowly infiltrated by an undercover federal agent. James Cagney's ferocious performance as Cody Jarrett — culminating in the legendary 'Top of the world, Ma!' finale — is one of Hollywood's great villain turns.",
     "tmdb_id": 15794,
     "providers": [
-      "fuboTV",
       "TCM",
       "IndieFlix Shorts"
     ],
@@ -18987,9 +18983,6 @@
     "source": "reddit",
     "summary": "A man wakes from a coma to find his family has been murdered by Luc Deveraux, and his quest for vengeance leads him into an increasingly surreal and nightmarish conspiracy about identity and soldier programming. John Hyams' arthouse-adjacent sequel is radically different in tone, drawing comparisons to Apocalypse Now.",
     "tmdb_id": 122857,
-    "providers": [
-      "fuboTV"
-    ],
     "runtime": 114
   },
   {
@@ -54223,7 +54216,7 @@
       "YouTube TV"
     ],
     "runtime": 49,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true,
     "verdict": "skip",
     "updated": "2026-11-20"
@@ -54398,7 +54391,6 @@
     "tmdb_id": 9463,
     "format": "film",
     "providers": [
-      "AMC Plus",
       "AMC+",
       "Shudder",
       "HiDive",
@@ -55055,10 +55047,11 @@
     "screenshot": "9b86ef5cad1a",
     "match_ok": true,
     "repo_url": "https://github.com/vorssaint/vorssaint-utils",
-    "stars": 35914,
-    "pushed": "2026-11-23",
+    "stars": 37119,
+    "pushed": "2026-11-25",
     "language": "Swift",
-    "release": "v3.4.4"
+    "release": "v3.4.5",
+    "release_at": "2026-11-30"
   },
   {
     "id": "night-at-the-museum",
@@ -56668,7 +56661,7 @@
       "Rakuten Viki"
     ],
     "runtime": 24,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true
   },
   {
@@ -56968,7 +56961,10 @@
     "screenshot": "6bbfd21fdd72",
     "art_via": "TMDB",
     "tmdb_id": 1305781,
-    "runtime": 126
+    "runtime": 126,
+    "providers": [
+      "Hi-YAH"
+    ]
   },
   {
     "id": "the-saga-of-tanya-the-evil",
@@ -59645,7 +59641,6 @@
     "format": "series",
     "providers": [
       "Disney Plus",
-      "Hulu",
       "Crunchyroll"
     ],
     "runtime": 24
@@ -60425,7 +60420,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true
   },
   {
@@ -61038,10 +61033,7 @@
     "match_ok": true,
     "screenshot": "3b01c9495d8b",
     "tmdb_id": 9319,
-    "runtime": 105,
-    "providers": [
-      "fuboTV"
-    ]
+    "runtime": 105
   },
   {
     "id": "kiss-kiss-bang-bang",
@@ -61604,10 +61596,7 @@
     "match_ok": true,
     "screenshot": "7a0b348454ad",
     "tmdb_id": 64690,
-    "runtime": 100,
-    "providers": [
-      "fuboTV"
-    ]
+    "runtime": 100
   },
   {
     "id": "enter-the-void",
@@ -61727,6 +61716,7 @@
     "screenshot": "7a0b348454ad",
     "tmdb_id": 103,
     "providers": [
+      "TCM",
       "Sony Pictures Core"
     ],
     "runtime": 114
@@ -62770,6 +62760,7 @@
     "screenshot": "bf188ad4852f",
     "tmdb_id": 45612,
     "providers": [
+      "Amazon Prime Video",
       "MovieSphere+"
     ],
     "runtime": 93,
@@ -63181,7 +63172,7 @@
     "screenshot": "5fd638819c98",
     "art_via": "GitHub",
     "repo_url": "https://github.com/thruwire/foreman",
-    "stars": 833,
+    "stars": 842,
     "pushed": "2026-10-15",
     "language": "Python",
     "release": "v0.5.1"
@@ -63232,11 +63223,11 @@
     "screenshot": "edac162e6670",
     "art_via": "GitHub",
     "repo_url": "https://github.com/openai/codex",
-    "stars": 136245,
-    "pushed": "2026-11-23",
+    "stars": 136897,
+    "pushed": "2026-11-30",
     "language": "Rust",
-    "release": "rust-v0.171.0",
-    "release_at": "2026-11-23"
+    "release": "rust-v0.172.0",
+    "release_at": "2026-11-30"
   },
   {
     "id": "magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy-to-become-the-strongest",
@@ -63271,7 +63262,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-29",
+    "next_air": "2026-12-06",
     "airing": true
   },
   {
@@ -63305,7 +63296,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-23",
+    "next_air": "2026-11-30",
     "airing": true
   },
   {
@@ -65391,10 +65382,7 @@
     "screenshot": "1c7413f37547",
     "tmdb_id": 119283,
     "same_title_works": 4,
-    "runtime": 118,
-    "providers": [
-      "fuboTV"
-    ]
+    "runtime": 118
   },
   {
     "id": "homefront",
@@ -65539,6 +65527,7 @@
     "tmdb_id": 479040,
     "same_title_works": 4,
     "providers": [
+      "fuboTV",
       "MovieSphere+",
       "Howdy"
     ],
@@ -65790,10 +65779,8 @@
     "tmdb_id": 10159,
     "providers": [
       "Amazon Prime Video",
-      "Philo",
-      "AMC Plus",
-      "AMC+ Roku Premium Channel",
-      "AMC+"
+      "AMC+",
+      "Starz"
     ],
     "runtime": 104
   },
@@ -66117,7 +66104,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-25",
+    "next_air": "2026-12-02",
     "airing": true
   },
   {
@@ -66359,7 +66346,7 @@
       "Hidive"
     ],
     "runtime": 25,
-    "next_air": "2026-11-24",
+    "next_air": "2026-12-01",
     "airing": true
   },
   {
@@ -66518,7 +66505,7 @@
     "providers": [
       "Netflix"
     ],
-    "runtime": 35
+    "runtime": 40
   },
   {
     "id": "devils-crest",
@@ -66552,7 +66539,7 @@
       "Amazon Prime Video"
     ],
     "runtime": 24,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true
   },
   {
@@ -67243,7 +67230,8 @@
     "tmdb_id": 890,
     "format": "series",
     "providers": [
-      "Netflix"
+      "Netflix",
+      "Criterion Channel"
     ],
     "runtime": 25
   },
@@ -67279,7 +67267,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-25",
+    "next_air": "2026-12-02",
     "airing": true
   },
   {
@@ -67374,7 +67362,9 @@
     "tmdb_id": 8871,
     "same_title_works": 4,
     "providers": [
+      "fuboTV",
       "Peacock Premium",
+      "Freeform",
       "Peacock Premium Plus"
     ],
     "runtime": 105,
@@ -67441,7 +67431,7 @@
     "screenshot": "aeec025910ab",
     "author": "effekseer",
     "repo_url": "https://github.com/effekseer/Effekseer",
-    "stars": 2131,
+    "stars": 2301,
     "pushed": "2026-10-30",
     "language": "C",
     "release": "1808"
@@ -67695,7 +67685,7 @@
       "Netflix"
     ],
     "runtime": 25,
-    "next_air": "2026-11-29",
+    "next_air": "2026-12-06",
     "airing": true
   },
   {
@@ -67731,7 +67721,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-28",
+    "next_air": "2026-12-05",
     "airing": true
   },
   {
@@ -67792,7 +67782,7 @@
       "Hidive"
     ],
     "runtime": 23,
-    "next_air": "2026-11-26",
+    "next_air": "2026-12-03",
     "airing": true
   },
   {
@@ -67826,7 +67816,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-25",
+    "next_air": "2026-12-02",
     "airing": true
   },
   {
@@ -67949,7 +67939,7 @@
     "tmdb_id": 311842,
     "format": "series",
     "runtime": 24,
-    "next_air": "2026-11-26",
+    "next_air": "2026-12-03",
     "airing": true
   },
   {
@@ -68016,7 +68006,7 @@
       "Crunchyroll"
     ],
     "runtime": 23,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true
   },
   {
@@ -68052,7 +68042,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true
   },
   {
@@ -68269,7 +68259,7 @@
     "screenshot": "886352e38ee9",
     "author": "yohanshin",
     "repo_url": "https://github.com/yohanshin/WHAM",
-    "stars": 1183,
+    "stars": 1184,
     "pushed": "2024-04-18",
     "language": "Python"
   },
@@ -68320,7 +68310,7 @@
     "added": "2026-11-16",
     "source": "github-stars",
     "author": "Dadon-11",
-    "stars": 37,
+    "stars": 39,
     "language": "Rust",
     "license": "MIT",
     "pushed": "2026-11-22",
@@ -68345,7 +68335,7 @@
     "added": "2026-11-15",
     "source": "github-stars",
     "author": "realcodebear",
-    "stars": 533,
+    "stars": 596,
     "language": "HTML",
     "pushed": "2026-11-11"
   },
@@ -68367,10 +68357,10 @@
     "added": "2026-11-14",
     "source": "github-stars",
     "author": "kencalx",
-    "stars": 7,
+    "stars": 26,
     "language": "Python",
     "license": "MIT",
-    "pushed": "2026-11-14",
+    "pushed": "2026-11-30",
     "release": "X1.0"
   },
   {
@@ -68396,12 +68386,12 @@
     "added": "2026-11-14",
     "source": "github-stars",
     "author": "FrigadeHQ",
-    "stars": 3071,
+    "stars": 3944,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-23",
-    "release": "v0.3.70",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v0.3.95",
+    "release_at": "2026-11-30"
   },
   {
     "id": "recompdb",
@@ -68421,7 +68411,7 @@
     "added": "2026-11-14",
     "source": "github-stars",
     "author": "ranveersoni98",
-    "stars": 5,
+    "stars": 6,
     "license": "CC0-1.0",
     "pushed": "2026-11-14"
   },
@@ -68448,7 +68438,7 @@
     "added": "2026-11-14",
     "source": "github-stars",
     "author": "Donchitos",
-    "stars": 40716,
+    "stars": 41565,
     "language": "Shell",
     "license": "MIT",
     "pushed": "2026-11-09",
@@ -68477,7 +68467,7 @@
     "added": "2026-11-12",
     "source": "github-stars",
     "author": "fleccy",
-    "stars": 20,
+    "stars": 22,
     "language": "C++",
     "license": "GPL-3.0",
     "pushed": "2026-11-18",
@@ -68507,10 +68497,10 @@
     "added": "2026-11-12",
     "source": "github-stars",
     "author": "M5Devs",
-    "stars": 322,
+    "stars": 325,
     "language": "Dart",
     "license": "GPL-3.0",
-    "pushed": "2026-11-20",
+    "pushed": "2026-11-30",
     "release": "v4.1.0"
   },
   {
@@ -68536,10 +68526,10 @@
     "added": "2026-11-11",
     "source": "github-stars",
     "author": "shannonbay",
-    "stars": 46,
+    "stars": 47,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-27",
     "release": "v0.32.0"
   },
   {
@@ -68565,9 +68555,9 @@
     "added": "2026-11-10",
     "source": "github-stars",
     "author": "FireBird-Technologies",
-    "stars": 36,
+    "stars": 37,
     "language": "Python",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-30"
   },
   {
     "id": "neonplan3d",
@@ -68592,12 +68582,12 @@
     "added": "2026-11-10",
     "source": "github-stars",
     "author": "Mastershort",
-    "stars": 1275,
+    "stars": 1330,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-22",
-    "release": "v4.0.1",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v4.0.5",
+    "release_at": "2026-11-30"
   },
   {
     "id": "swordboimacnative",
@@ -68645,7 +68635,7 @@
     "added": "2026-11-10",
     "source": "github-stars",
     "author": "rdm-dl",
-    "stars": 10,
+    "stars": 11,
     "language": "Rust",
     "license": "MIT",
     "pushed": "2026-11-07",
@@ -68674,12 +68664,12 @@
     "added": "2026-11-10",
     "source": "github-stars",
     "author": "FortoGraphy",
-    "stars": 1305,
+    "stars": 2778,
     "language": "Rust",
     "license": "MIT",
-    "pushed": "2026-11-17",
-    "release": "v1.2.5",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v1.2.13",
+    "release_at": "2026-11-30"
   },
   {
     "id": "claude-rc-launcher",
@@ -68701,9 +68691,9 @@
     "author": "kbirger",
     "stars": 4,
     "language": "TypeScript",
-    "pushed": "2026-11-22",
-    "release": "v0.33.1",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v0.37.0",
+    "release_at": "2026-11-30"
   },
   {
     "id": "murmury",
@@ -68728,10 +68718,10 @@
     "added": "2026-11-10",
     "source": "github-stars",
     "author": "GianlucaBave",
-    "stars": 30,
+    "stars": 31,
     "language": "Python",
     "license": "GPL-3.0",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v0.1.5"
   },
   {
@@ -68757,9 +68747,9 @@
     "added": "2026-11-10",
     "source": "github-stars",
     "author": "Gathin23",
-    "stars": 60560,
+    "stars": 62197,
     "language": "Python",
-    "pushed": "2026-11-22",
+    "pushed": "2026-11-29",
     "release": "v3.6.0",
     "release_at": "2026-11-23"
   },
@@ -68810,7 +68800,7 @@
     "added": "2026-11-06",
     "source": "github-stars",
     "author": "microsoft",
-    "stars": 57514,
+    "stars": 57645,
     "language": "Python",
     "license": "MIT",
     "pushed": "2026-10-08"
@@ -68861,12 +68851,12 @@
     "added": "2026-11-05",
     "source": "github-stars",
     "author": "LNPANDY",
-    "stars": 8234,
+    "stars": 8899,
     "language": "Swift",
     "license": "MIT",
-    "pushed": "2026-11-23",
-    "release": "v1.5.0",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v1.5.2",
+    "release_at": "2026-11-30"
   },
   {
     "id": "zapfast",
@@ -68891,10 +68881,10 @@
     "added": "2026-11-05",
     "source": "github-stars",
     "author": "crmne",
-    "stars": 4986,
+    "stars": 5401,
     "language": "Rust",
     "license": "MIT",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v0.21.3",
     "release_at": "2026-11-23"
   },
@@ -68939,10 +68929,10 @@
     "added": "2026-11-04",
     "source": "github-stars",
     "author": "Eglantine-Community",
-    "stars": 6217,
+    "stars": 6298,
     "language": "C++",
     "license": "GPL-3.0",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v0.1.0-rc4"
   },
   {
@@ -68968,10 +68958,10 @@
     "added": "2026-11-03",
     "source": "github-stars",
     "author": "Smaug6739",
-    "stars": 3944,
+    "stars": 3958,
     "language": "Vue",
     "license": "MIT",
-    "pushed": "2026-11-20",
+    "pushed": "2026-11-30",
     "release": "v8.14.4"
   },
   {
@@ -68992,7 +68982,7 @@
     "added": "2026-11-03",
     "source": "github-stars",
     "author": "deepseek-ai",
-    "stars": 24352,
+    "stars": 24876,
     "language": "TypeScript",
     "license": "MIT",
     "pushed": "2026-11-03"
@@ -69049,12 +69039,12 @@
     "added": "2026-11-02",
     "source": "github-stars",
     "author": "Lebbitheplow",
-    "stars": 89,
+    "stars": 99,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-23",
-    "release": "v0.39.1",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v0.41.0",
+    "release_at": "2026-11-30"
   },
   {
     "id": "defi",
@@ -69079,10 +69069,10 @@
     "added": "2026-11-01",
     "source": "github-stars",
     "author": "qeude",
-    "stars": 194,
+    "stars": 208,
     "language": "Swift",
     "license": "MIT",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-28",
     "release": "v0.11.0",
     "release_at": "2026-11-23"
   },
@@ -69104,12 +69094,12 @@
     "added": "2026-10-31",
     "source": "github-stars",
     "author": "Arunprakaash",
-    "stars": 121,
+    "stars": 127,
     "language": "Swift",
     "license": "MIT",
-    "pushed": "2026-11-23",
-    "release": "v0.21",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-27",
+    "release": "v0.26",
+    "release_at": "2026-11-30"
   },
   {
     "id": "killerpdf",
@@ -69134,12 +69124,12 @@
     "added": "2026-10-30",
     "source": "github-stars",
     "author": "SteveTheKiller",
-    "stars": 4447,
+    "stars": 4512,
     "language": "C#",
     "license": "GPL-3.0",
-    "pushed": "2026-11-23",
-    "release": "v1.9.5",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-28",
+    "release": "v1.9.8",
+    "release_at": "2026-11-30"
   },
   {
     "id": "vitreo",
@@ -69159,7 +69149,7 @@
     "added": "2026-10-30",
     "source": "github-stars",
     "author": "ceriousdevtech",
-    "stars": 26,
+    "stars": 27,
     "language": "C++",
     "license": "LGPL-2.1",
     "pushed": "2026-11-13"
@@ -69182,11 +69172,12 @@
     "added": "2026-10-30",
     "source": "github-stars",
     "author": "hieunc229",
-    "stars": 131,
+    "stars": 134,
     "language": "Swift",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-21",
-    "release": "1.7"
+    "pushed": "2026-11-30",
+    "release": "1.8",
+    "release_at": "2026-11-30"
   },
   {
     "id": "pirachest",
@@ -69213,7 +69204,7 @@
     "author": "TheJustRun",
     "stars": 88,
     "language": "Python",
-    "pushed": "2026-11-19",
+    "pushed": "2026-11-29",
     "release": "v1.0.2-stable-Kanye"
   },
   {
@@ -69239,12 +69230,12 @@
     "added": "2026-10-29",
     "source": "github-stars",
     "author": "narratarr",
-    "stars": 125,
+    "stars": 127,
     "language": "Python",
     "license": "MIT",
-    "pushed": "2026-11-18",
-    "release": "v0.9.7",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-27",
+    "release": "v0.9.8",
+    "release_at": "2026-11-30"
   },
   {
     "id": "flaregram",
@@ -69291,7 +69282,7 @@
     "added": "2026-10-28",
     "source": "github-stars",
     "author": "Nutlope",
-    "stars": 60029,
+    "stars": 63579,
     "language": "CSS",
     "license": "MIT",
     "pushed": "2026-11-11"
@@ -69319,10 +69310,10 @@
     "added": "2026-10-28",
     "source": "github-stars",
     "author": "gitroomhq",
-    "stars": 42242,
+    "stars": 42736,
     "language": "TypeScript",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v2.26.0"
   },
   {
@@ -69373,7 +69364,7 @@
     "author": "lixalistudio-oss",
     "stars": 27,
     "language": "TypeScript",
-    "pushed": "2026-11-02",
+    "pushed": "2026-11-28",
     "release": "v0.4.0"
   },
   {
@@ -69399,12 +69390,12 @@
     "added": "2026-10-25",
     "source": "github-stars",
     "author": "crmne",
-    "stars": 10694,
+    "stars": 10989,
     "language": "Rust",
     "license": "MIT",
-    "pushed": "2026-11-23",
-    "release": "v0.17.2",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v0.17.3",
+    "release_at": "2026-11-30"
   },
   {
     "id": "hypersol-hyperspace-3d",
@@ -69432,7 +69423,7 @@
     "stars": 1,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "pushed": "2026-11-18"
+    "pushed": "2026-11-25"
   },
   {
     "id": "windows-gpu-unlock",
@@ -69452,7 +69443,7 @@
     "added": "2026-10-25",
     "source": "github-stars",
     "author": "windows-GPU-UNLOCK",
-    "stars": 2369,
+    "stars": 2474,
     "language": "C",
     "license": "GPL-2.0",
     "pushed": "2026-11-16"
@@ -69503,12 +69494,12 @@
     "added": "2026-10-24",
     "source": "github-stars",
     "author": "rahatsagor",
-    "stars": 226,
+    "stars": 236,
     "language": "Rust",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-23",
-    "release": "v1.0.0",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-27",
+    "release": "v1.1.0",
+    "release_at": "2026-11-30"
   },
   {
     "id": "flarebox",
@@ -69528,7 +69519,7 @@
     "added": "2026-10-22",
     "source": "github-stars",
     "author": "dalisys",
-    "stars": 7,
+    "stars": 8,
     "language": "TypeScript",
     "license": "Apache-2.0",
     "pushed": "2026-10-20"
@@ -69556,12 +69547,12 @@
     "added": "2026-10-22",
     "source": "github-stars",
     "author": "makeplane",
-    "stars": 63042,
+    "stars": 63510,
     "language": "TypeScript",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-23",
-    "release": "v1.5.0",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v1.5.1",
+    "release_at": "2026-11-30"
   },
   {
     "id": "openfilm",
@@ -69586,12 +69577,12 @@
     "added": "2026-10-22",
     "source": "github-stars",
     "author": "openfilm",
-    "stars": 9118,
+    "stars": 9934,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-23",
-    "release": "v0.4.1",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v0.5.1",
+    "release_at": "2026-11-30"
   },
   {
     "id": "opendesigner",
@@ -69616,10 +69607,10 @@
     "added": "2026-10-22",
     "source": "github-stars",
     "author": "ckryptickunal",
-    "stars": 202,
+    "stars": 224,
     "language": "Python",
     "license": "MIT",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v0.3.1"
   },
   {
@@ -69664,7 +69655,7 @@
     "added": "2026-10-12",
     "source": "github-stars",
     "author": "charlie947",
-    "stars": 4779,
+    "stars": 4836,
     "language": "Python",
     "license": "MIT",
     "pushed": "2026-10-18"
@@ -69687,7 +69678,7 @@
     "added": "2026-10-10",
     "source": "github-stars",
     "author": "chr33s",
-    "stars": 90,
+    "stars": 91,
     "language": "TypeScript",
     "license": "MIT",
     "pushed": "2026-11-22"
@@ -69710,10 +69701,10 @@
     "added": "2026-10-09",
     "source": "github-stars",
     "author": "anthropics",
-    "stars": 36736,
+    "stars": 37417,
     "language": "Python",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-30"
   },
   {
     "id": "rea",
@@ -69738,12 +69729,12 @@
     "added": "2026-10-09",
     "source": "github-stars",
     "author": "morluto",
-    "stars": 475459,
+    "stars": 484728,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-23",
-    "release": "rea-agents-6.10.1",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "rea-agents-7.0.0",
+    "release_at": "2026-11-30"
   },
   {
     "id": "claude-mem",
@@ -69768,12 +69759,12 @@
     "added": "2026-10-09",
     "source": "github-stars",
     "author": "thedotmack",
-    "stars": 119301,
+    "stars": 120894,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23",
-    "release": "v16.1.0",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v17.1.2",
+    "release_at": "2026-11-30"
   },
   {
     "id": "artcraft",
@@ -69798,10 +69789,10 @@
     "added": "2026-10-09",
     "source": "github-stars",
     "author": "storytold",
-    "stars": 42086,
+    "stars": 42774,
     "language": "Rust",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "artcraft-v0.41.1"
   },
   {
@@ -69849,12 +69840,12 @@
     "added": "2026-10-08",
     "source": "github-stars",
     "author": "rdborg",
-    "stars": 338,
+    "stars": 349,
     "language": "Go",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-22",
-    "release": "v4.1.1",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v4.1.2",
+    "release_at": "2026-11-30"
   },
   {
     "id": "openmontage",
@@ -69879,7 +69870,7 @@
     "added": "2026-10-08",
     "source": "github-stars",
     "author": "OpenMontageInc",
-    "stars": 82694,
+    "stars": 84582,
     "language": "Python",
     "license": "AGPL-3.0",
     "pushed": "2026-11-16"
@@ -69929,10 +69920,10 @@
     "added": "2026-10-04",
     "source": "github-stars",
     "author": "hieunc229",
-    "stars": 7507,
+    "stars": 8146,
     "language": "TypeScript",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-21"
+    "pushed": "2026-11-30"
   },
   {
     "id": "inkscape",
@@ -69952,7 +69943,7 @@
     "added": "2026-09-28",
     "source": "github-stars",
     "author": "inkscape",
-    "stars": 4153,
+    "stars": 4172,
     "pushed": "2022-03-03"
   },
   {
@@ -69995,12 +69986,12 @@
     "added": "2026-09-24",
     "source": "github-stars",
     "author": "NotProtonNot",
-    "stars": 2720,
+    "stars": 2838,
     "language": "Scala",
     "license": "GPL-3.0",
-    "pushed": "2026-11-23",
-    "release": "v1.2.7",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v1.2.9",
+    "release_at": "2026-11-30"
   },
   {
     "id": "instatic",
@@ -70025,12 +70016,12 @@
     "added": "2026-09-23",
     "source": "github-stars",
     "author": "CoreBunch",
-    "stars": 9149,
+    "stars": 9169,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-23",
-    "release": "v0.0.23",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-27",
+    "release": "v0.0.24",
+    "release_at": "2026-11-30"
   },
   {
     "id": "dungeon-drifters",
@@ -70057,8 +70048,9 @@
     "author": "MrCodeGameandAnime",
     "stars": 7,
     "language": "Python",
-    "pushed": "2026-11-23",
-    "release": "v0.8"
+    "pushed": "2026-11-30",
+    "release": "v0.9",
+    "release_at": "2026-11-30"
   },
   {
     "id": "gvs5h",
@@ -70078,7 +70070,7 @@
     "added": "2026-09-13",
     "source": "github-stars",
     "author": "slee-persis",
-    "stars": 1212,
+    "stars": 1230,
     "language": "Python",
     "license": "MIT",
     "pushed": "2026-11-05"
@@ -70127,7 +70119,7 @@
     "stars": 6,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-22",
+    "pushed": "2026-11-25",
     "release": "v2.0.0"
   },
   {
@@ -70153,10 +70145,10 @@
     "added": "2026-09-02",
     "source": "github-stars",
     "author": "kikkupico",
-    "stars": 593,
+    "stars": 596,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-05"
+    "pushed": "2026-11-28"
   },
   {
     "id": "romm",
@@ -70181,10 +70173,10 @@
     "added": "2026-08-28",
     "source": "github-stars",
     "author": "rommapp",
-    "stars": 14464,
+    "stars": 14541,
     "language": "Python",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "5.4.1"
   },
   {
@@ -70210,10 +70202,10 @@
     "added": "2026-08-28",
     "source": "github-stars",
     "author": "ilyas-hallak",
-    "stars": 198,
+    "stars": 206,
     "language": "Swift",
     "license": "MIT",
-    "pushed": "2026-10-29"
+    "pushed": "2026-11-29"
   },
   {
     "id": "bolt-diy",
@@ -70233,10 +70225,10 @@
     "added": "2026-08-19",
     "source": "github-stars",
     "author": "stackblitz-labs",
-    "stars": 20126,
+    "stars": 20164,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-21",
+    "pushed": "2026-11-30",
     "release": "v1.0.3"
   },
   {
@@ -70262,10 +70254,10 @@
     "added": "2026-08-16",
     "source": "github-stars",
     "author": "sitepins",
-    "stars": 206,
+    "stars": 208,
     "language": "TypeScript",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-19"
+    "pushed": "2026-11-29"
   },
   {
     "id": "builder",
@@ -70290,7 +70282,7 @@
     "added": "2026-08-15",
     "source": "github-stars",
     "author": "revyme-web",
-    "stars": 178,
+    "stars": 183,
     "language": "TypeScript",
     "license": "AGPL-3.0",
     "pushed": "2026-11-10"
@@ -70347,10 +70339,10 @@
     "added": "2026-08-12",
     "source": "github-stars",
     "author": "trailhq",
-    "stars": 11459,
+    "stars": 11562,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-30"
   },
   {
     "id": "airship",
@@ -70370,10 +70362,10 @@
     "added": "2026-08-12",
     "source": "github-stars",
     "author": "0xnyn",
-    "stars": 744,
+    "stars": 747,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-16"
+    "pushed": "2026-11-30"
   },
   {
     "id": "agent-skills",
@@ -70398,12 +70390,12 @@
     "added": "2026-08-06",
     "source": "github-stars",
     "author": "addyosmani",
-    "stars": 119979,
+    "stars": 121602,
     "language": "JavaScript",
     "license": "MIT",
-    "pushed": "2026-11-18",
-    "release": "0.6.17",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-24",
+    "release": "0.6.18",
+    "release_at": "2026-11-30"
   },
   {
     "id": "cloudflare-os",
@@ -70423,10 +70415,10 @@
     "added": "2026-08-06",
     "source": "github-stars",
     "author": "cloudflare",
-    "stars": 11856,
+    "stars": 11885,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-30"
   },
   {
     "id": "sceneproof",
@@ -70475,12 +70467,12 @@
     "added": "2026-07-28",
     "source": "github-stars",
     "author": "Zoo-Code-Org",
-    "stars": 2146,
+    "stars": 2169,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23",
-    "release": "v3.98.2",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v3.98.3",
+    "release_at": "2026-11-30"
   },
   {
     "id": "roomote",
@@ -70500,11 +70492,11 @@
     "added": "2026-07-28",
     "source": "github-stars",
     "author": "RooCodeInc",
-    "stars": 353,
+    "stars": 362,
     "language": "TypeScript",
-    "pushed": "2026-11-23",
-    "release": "v1.24.0",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v1.25.0",
+    "release_at": "2026-11-30"
   },
   {
     "id": "macro",
@@ -70529,12 +70521,12 @@
     "added": "2026-07-19",
     "source": "github-stars",
     "author": "macro-inc",
-    "stars": 6448,
+    "stars": 6649,
     "language": "Rust",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-23",
-    "release": "v2026.11.19.1",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v2026.11.30.0",
+    "release_at": "2026-11-30"
   },
   {
     "id": "throughline",
@@ -70583,7 +70575,7 @@
     "added": "2026-07-15",
     "source": "github-stars",
     "author": "posecode-dev",
-    "stars": 135,
+    "stars": 136,
     "language": "TypeScript",
     "license": "Apache-2.0",
     "pushed": "2026-11-23",
@@ -70612,10 +70604,10 @@
     "added": "2026-06-29",
     "source": "github-stars",
     "author": "gamedev-skills",
-    "stars": 10583,
+    "stars": 12482,
     "language": "Python",
     "license": "Apache-2.0",
-    "pushed": "2026-11-12",
+    "pushed": "2026-11-30",
     "release": "v2.0.0"
   },
   {
@@ -70641,7 +70633,7 @@
     "added": "2026-06-22",
     "source": "github-stars",
     "author": "Johell1NS",
-    "stars": 552,
+    "stars": 554,
     "language": "JavaScript",
     "license": "MIT",
     "pushed": "2026-10-22",
@@ -70721,11 +70713,12 @@
     "added": "2026-06-14",
     "source": "github-stars",
     "author": "TexasBedouin",
-    "stars": 645,
+    "stars": 647,
     "language": "HTML",
     "license": "MIT",
-    "pushed": "2026-11-13",
-    "release": "v2.8.1"
+    "pushed": "2026-11-28",
+    "release": "v2.9.0",
+    "release_at": "2026-11-30"
   },
   {
     "id": "world-of-claudecraft",
@@ -70745,10 +70738,10 @@
     "added": "2026-06-12",
     "source": "github-stars",
     "author": "levy-street",
-    "stars": 2346,
+    "stars": 2358,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v0.45.8"
   },
   {
@@ -70774,10 +70767,10 @@
     "added": "2026-05-29",
     "source": "github-stars",
     "author": "ruvnet",
-    "stars": 104944,
+    "stars": 105645,
     "language": "Rust",
     "license": "MIT",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "ruview-harness-v0.9.2"
   },
   {
@@ -70833,11 +70826,12 @@
     "added": "2026-05-21",
     "source": "github-stars",
     "author": "rohitg00",
-    "stars": 30551,
+    "stars": 30695,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "pushed": "2026-11-18",
-    "release": "v0.9.33"
+    "pushed": "2026-11-30",
+    "release": "v0.9.34",
+    "release_at": "2026-11-30"
   },
   {
     "id": "killclawd",
@@ -70914,10 +70908,10 @@
     "added": "2020-12-08",
     "source": "github-stars",
     "author": "gatsbyjs",
-    "stars": 55917,
+    "stars": 55916,
     "language": "JavaScript",
     "license": "MIT",
-    "pushed": "2026-11-20",
+    "pushed": "2026-11-30",
     "release": "gatsby@5.16.1"
   },
   {
@@ -70992,7 +70986,7 @@
     "added": "2017-07-18",
     "source": "github-stars",
     "author": "yakyak",
-    "stars": 3743,
+    "stars": 3742,
     "language": "CoffeeScript",
     "license": "MIT",
     "pushed": "2025-09-30",
@@ -71079,10 +71073,10 @@
     "added": "2017-04-26",
     "source": "github-stars",
     "author": "botpress",
-    "stars": 15006,
+    "stars": 15014,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v12.30.9"
   },
   {
@@ -71215,7 +71209,7 @@
     "added": "2015-10-06",
     "source": "github-stars",
     "author": "nylas",
-    "stars": 24725,
+    "stars": 24721,
     "language": "JavaScript",
     "license": "MIT",
     "pushed": "2026-06-25",
@@ -71933,10 +71927,10 @@
     "quote": "An open-source tool that captures real human movement using two or more ordinary cameras and turns it into 3D motion data.",
     "intent": "recommendation",
     "repo_url": "https://github.com/freemocap/freemocap",
-    "stars": 10888,
+    "stars": 10946,
     "language": "TypeScript",
     "license": "AGPL-3.0",
-    "pushed": "2026-11-14",
+    "pushed": "2026-11-30",
     "release": "v2.0.0-alpha.26"
   },
   {
@@ -71969,7 +71963,7 @@
     "quote": "A lightweight JavaScript library that helps you create, control and animate SVG graphics directly in your browser.",
     "intent": "reference",
     "repo_url": "https://github.com/svgdotjs/svg.js",
-    "stars": 11956,
+    "stars": 11975,
     "language": "JavaScript",
     "pushed": "2026-08-04",
     "release": "3.2.6"
@@ -72002,10 +71996,10 @@
     "quote": "A free visual-effects compositor that helps you combine footage, graphics and effects into polished shots.",
     "intent": "reference",
     "repo_url": "https://github.com/NatronGitHub/Natron",
-    "stars": 5765,
+    "stars": 5788,
     "language": "C++",
     "license": "GPL-2.0",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v2.5.0"
   },
   {
@@ -72197,7 +72191,7 @@
     "quote": "One topic in, a Vox-style explainer out. Runs on a third-party API.",
     "intent": "reference",
     "repo_url": "https://github.com/Alisa0808/vox-director",
-    "stars": 3056,
+    "stars": 3313,
     "language": "Python",
     "license": "MIT",
     "pushed": "2026-10-05"
@@ -72227,7 +72221,7 @@
     "quote": "Motion graphics in one HTML file: openers, promos, kinetic text.",
     "intent": "reference",
     "repo_url": "https://github.com/bangtutorial/bang-motion",
-    "stars": 2967,
+    "stars": 3336,
     "language": "HTML",
     "license": "MIT",
     "pushed": "2026-09-15"
@@ -72257,7 +72251,7 @@
     "quote": "can generate character movements at an incredible 15,000 frames per second with just 2ms latency",
     "intent": "reference",
     "repo_url": "https://github.com/NVlabs/motionbricks",
-    "stars": 1633,
+    "stars": 1767,
     "language": "Python",
     "pushed": "2026-10-26"
   },
@@ -72318,10 +72312,10 @@
     "quote": "35+ art styles where the paintings actually move. Written in code.",
     "intent": "reference",
     "repo_url": "https://github.com/alchaincyf/huashu-art-motion",
-    "stars": 7546,
+    "stars": 8008,
     "language": "JavaScript",
     "license": "MIT",
-    "pushed": "2026-11-18",
+    "pushed": "2026-11-28",
     "release": "v1.3.1"
   },
   {
@@ -72382,10 +72376,10 @@
     "quote": "Tracks hands, faces and full-body movement from camera feeds in real time using pre-trained models.",
     "intent": "reference",
     "repo_url": "https://github.com/google-ai-edge/mediapipe",
-    "stars": 37800,
+    "stars": 37960,
     "language": "C++",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-30",
     "release": "v1.2.3"
   },
   {
@@ -72418,7 +72412,7 @@
     "quote": "Detects human body poses in images and videos by identifying key points such as shoulders, elbows, knees and wrists.",
     "intent": "reference",
     "repo_url": "https://github.com/CMU-Perceptual-Computing-Lab/openpose",
-    "stars": 34612,
+    "stars": 34623,
     "language": "C++",
     "pushed": "2024-08-03",
     "release": "v1.7.0"
@@ -72453,7 +72447,7 @@
     "quote": "Provides models and tools to detect body keypoints, estimate human poses and explore whole-body or animal pose estimation.",
     "intent": "recommendation",
     "repo_url": "https://github.com/open-mmlab/mmpose",
-    "stars": 8077,
+    "stars": 8097,
     "language": "Python",
     "license": "Apache-2.0",
     "pushed": "2025-08-04",
@@ -72487,7 +72481,7 @@
     "quote": "Detects key points on the human body from images or video using a lightweight pose-estimation model.",
     "intent": "reference",
     "repo_url": "https://github.com/tensorflow/tfjs-models",
-    "stars": 14812,
+    "stars": 14815,
     "language": "TypeScript",
     "license": "Apache-2.0",
     "pushed": "2026-06-23",
@@ -72521,7 +72515,7 @@
     "quote": "Uses 2D body keypoints detected in video to estimate a person’s 3D body pose.",
     "intent": "reference",
     "repo_url": "https://github.com/facebookresearch/VideoPose3D",
-    "stars": 4062,
+    "stars": 4066,
     "language": "Python",
     "pushed": "2022-12-10",
     "archived": true
@@ -72553,7 +72547,7 @@
     "quote": "Estimates 3D human body shapes and poses from images, with tools for detecting and tracking people in video.",
     "intent": "reference",
     "repo_url": "https://github.com/shubham-goel/4D-Humans",
-    "stars": 1741,
+    "stars": 1748,
     "language": "Python",
     "license": "MIT",
     "pushed": "2026-02-07"
@@ -72585,7 +72579,7 @@
     "quote": "Provides tools to reconstruct 3D human motion from multiple camera views without requiring markers attached to the body.",
     "intent": "reference",
     "repo_url": "https://github.com/zju3dv/EasyMocap",
-    "stars": 4987,
+    "stars": 4996,
     "language": "Python",
     "pushed": "2026-09-15",
     "release": "v0.1"
@@ -72620,9 +72614,9 @@
     "quote": "Provides tools for building 3D models, rigging characters, creating animations, rendering scenes and producing complete 3D projects.",
     "intent": "reference",
     "repo_url": "https://github.com/blender/blender",
-    "stars": 22385,
+    "stars": 22844,
     "language": "C++",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-30"
   },
   {
     "id": "openseo",
@@ -72654,12 +72648,12 @@
     "quote": "A Semrush alternative your agent can use",
     "intent": "recommendation",
     "repo_url": "https://github.com/every-app/open-seo",
-    "stars": 28706,
+    "stars": 29349,
     "language": "TypeScript",
     "license": "MIT",
-    "pushed": "2026-11-20",
-    "release": "v0.1.31",
-    "release_at": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v0.1.32",
+    "release_at": "2026-11-30"
   },
   {
     "id": "magnitude",
@@ -72686,11 +72680,12 @@
     "quote": "Magnitude is an open source inference engine that tunes its kernels on your hardware to find the fastest way to run each model.",
     "intent": "recommendation",
     "repo_url": "https://github.com/magnitudedev/magnitude",
-    "stars": 8199,
+    "stars": 9311,
     "language": "Rust",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23",
-    "release": "@magnitudedev/cli@0.2.17"
+    "pushed": "2026-11-30",
+    "release": "@magnitudedev/cli@0.3.10",
+    "release_at": "2026-11-30"
   },
   {
     "id": "wedding-day",
@@ -73491,8 +73486,7 @@
     "verdict": "skip",
     "updated": "2026-11-20",
     "providers": [
-      "Hulu",
-      "Philo"
+      "Hulu"
     ],
     "runtime": 21
   },
@@ -74436,7 +74430,7 @@
     "providers": [
       "Netflix"
     ],
-    "runtime": 90,
+    "runtime": 91,
     "airing": true
   },
   {
@@ -75561,7 +75555,7 @@
       "Crunchyroll"
     ],
     "runtime": 24,
-    "next_air": "2026-11-27",
+    "next_air": "2026-12-04",
     "airing": true
   },
   {
@@ -75835,9 +75829,10 @@
     "added": "2026-11-23",
     "source": "github-stars",
     "author": "ankitjha67",
-    "stars": 26,
+    "stars": 78,
     "language": "Python",
-    "pushed": "2026-11-22"
+    "pushed": "2026-11-30",
+    "release": "v0.8.1"
   },
   {
     "id": "omnicontrol",
@@ -75862,10 +75857,11 @@
     "added": "2026-11-22",
     "source": "github-stars",
     "author": "cobhc95",
-    "stars": 31,
+    "stars": 34,
     "language": "C#",
     "license": "GPL-3.0",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v0.3.8"
   },
   {
     "id": "cat-bridge",
@@ -75887,7 +75883,8 @@
     "author": "hamzaibnzakir",
     "stars": 1,
     "language": "C#",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-26",
+    "release": "v2.3.0"
   },
   {
     "id": "grfs-recomp",
@@ -75912,9 +75909,10 @@
     "added": "2026-11-20",
     "source": "github-stars",
     "author": "alex-stampede",
-    "stars": 11,
+    "stars": 12,
     "language": "Swift",
-    "pushed": "2026-11-19"
+    "pushed": "2026-11-30",
+    "release": "v3.1.6"
   },
   {
     "id": "vesper-2",
@@ -75934,10 +75932,11 @@
     "added": "2026-11-20",
     "source": "github-stars",
     "author": "DjangoCustard225",
-    "stars": 62,
+    "stars": 64,
     "language": "Swift",
     "license": "MIT",
-    "pushed": "2026-11-22"
+    "pushed": "2026-11-22",
+    "release": "v0.5.4"
   },
   {
     "id": "equin",
@@ -75962,10 +75961,11 @@
     "added": "2026-11-19",
     "source": "github-stars",
     "author": "equinai",
-    "stars": 217,
+    "stars": 227,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v2026.11.27"
   },
   {
     "id": "estella",
@@ -75990,10 +75990,11 @@
     "added": "2026-11-17",
     "source": "github-stars",
     "author": "esengine",
-    "stars": 1307,
+    "stars": 1333,
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "pushed": "2026-11-23"
+    "pushed": "2026-11-30",
+    "release": "v0.121.1"
   },
   {
     "id": "fandom-bar",
@@ -76100,7 +76101,11 @@
     "format": "series",
     "tmdb_id": 305329,
     "quote": "I just watched Needy Girl Overdose and that's exactly what you are looking for. It has a great dub.",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Crunchyroll"
+    ],
+    "runtime": 24
   },
   {
     "id": "death-note",
@@ -76132,7 +76137,14 @@
     "tmdb_id": 13916,
     "quote": "its a classic at this point",
     "intent": "recommendation",
-    "same_title_works": 6
+    "same_title_works": 6,
+    "providers": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Hulu",
+      "Crunchyroll"
+    ],
+    "runtime": 22
   },
   {
     "id": "march-comes-in-like-a-lion",
@@ -76161,7 +76173,11 @@
     "format": "series",
     "tmdb_id": 65336,
     "intent": "recommendation",
-    "same_title_works": 3
+    "same_title_works": 3,
+    "providers": [
+      "Crunchyroll"
+    ],
+    "runtime": 25
   },
   {
     "id": "now-and-then-here-and-there",
@@ -76192,7 +76208,8 @@
     "screenshot": "42a5372f9ed6",
     "format": "series",
     "tmdb_id": 26340,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 25
   },
   {
     "id": "rumbling-hearts",
@@ -76220,7 +76237,11 @@
     "screenshot": "ccfe441ab9da",
     "format": "series",
     "tmdb_id": 42855,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Crunchyroll"
+    ],
+    "runtime": 24
   },
   {
     "id": "welcome-to-the-n-h-k",
@@ -76249,7 +76270,11 @@
     "screenshot": "ccfe441ab9da",
     "format": "series",
     "tmdb_id": 42821,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Crunchyroll"
+    ],
+    "runtime": 24
   },
   {
     "id": "re-zero-starting-life-in-another-world",
@@ -76281,7 +76306,13 @@
     "screenshot": "ccfe441ab9da",
     "format": "series",
     "tmdb_id": 65942,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Hulu",
+      "Crunchyroll"
+    ],
+    "runtime": 25,
+    "airing": true
   },
   {
     "id": "haibane-renmei",
@@ -76312,7 +76343,8 @@
     "format": "series",
     "tmdb_id": 34164,
     "quote": "The show doesnt seem super heavy initially. But by the end lots of themes of life, regret, death are explored.",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 24
   },
   {
     "id": "prisoner-of-war",
@@ -76343,7 +76375,15 @@
     "tmdb_id": 1328803,
     "quote": "it’s called “prisoner of war”",
     "intent": "reference",
-    "same_title_works": 3
+    "same_title_works": 3,
+    "providers": [
+      "Amazon Prime Video",
+      "Peacock Premium",
+      "ViX Premium",
+      "Peacock Premium Plus",
+      "Hi-YAH"
+    ],
+    "runtime": 113
   },
   {
     "id": "puella-magi-madoka-magica",
@@ -76373,7 +76413,13 @@
     "screenshot": "336ba6ef860a",
     "format": "series",
     "tmdb_id": 39218,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Netflix",
+      "Hulu",
+      "Crunchyroll"
+    ],
+    "runtime": 25
   },
   {
     "id": "the-promised-neverland",
@@ -76406,7 +76452,12 @@
     "tmdb_id": 83097,
     "quote": "But they butchered the 2nd season",
     "intent": "recommendation",
-    "same_title_works": 2
+    "same_title_works": 2,
+    "providers": [
+      "Crunchyroll",
+      "Tencent Video"
+    ],
+    "runtime": 23
   },
   {
     "id": "heavenly-delusion",
@@ -76462,7 +76513,12 @@
     "screenshot": "3eb4f718df90",
     "format": "series",
     "tmdb_id": 232230,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Crunchyroll"
+    ],
+    "runtime": 35,
+    "airing": true
   },
   {
     "id": "girls-last-tour",
@@ -76494,7 +76550,8 @@
     "screenshot": "3eb4f718df90",
     "format": "series",
     "tmdb_id": 74185,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 25
   },
   {
     "id": "delicious-in-dungeon",
@@ -76526,7 +76583,13 @@
     "screenshot": "3eb4f718df90",
     "format": "series",
     "tmdb_id": 207784,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Netflix"
+    ],
+    "runtime": 26,
+    "next_air": "2027-10-01",
+    "airing": true
   },
   {
     "id": "from-the-new-world",
@@ -76556,7 +76619,8 @@
     "format": "series",
     "tmdb_id": 53052,
     "intent": "recommendation",
-    "same_title_works": 2
+    "same_title_works": 2,
+    "runtime": 25
   },
   {
     "id": "mushishi",
@@ -76611,7 +76675,8 @@
     "screenshot": "3eb4f718df90",
     "format": "series",
     "tmdb_id": 42671,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 25
   },
   {
     "id": "devilman-crybaby",
@@ -76642,7 +76707,11 @@
     "screenshot": "3eb4f718df90",
     "format": "series",
     "tmdb_id": 75208,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Netflix"
+    ],
+    "runtime": 25
   },
   {
     "id": "katanagatari",
@@ -76672,7 +76741,8 @@
     "screenshot": "3eb4f718df90",
     "format": "series",
     "tmdb_id": 46374,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 50
   },
   {
     "id": "takopi-s-original-sin",
@@ -76702,7 +76772,11 @@
     "screenshot": "3eb4f718df90",
     "format": "series",
     "tmdb_id": 284445,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Crunchyroll"
+    ],
+    "runtime": 22
   },
   {
     "id": "house-iii-the-horror-show",
@@ -76783,7 +76857,11 @@
     "screenshot": "ee31091c41d1",
     "tmdb_id": 89844,
     "quote": "That is a great series.",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "HBO Max"
+    ],
+    "runtime": 57
   },
   {
     "id": "mirror-mirror-on-the-wall",
@@ -77195,7 +77273,11 @@
     "match_ok": true,
     "screenshot": "f8701e7c8801",
     "tmdb_id": 186929,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "OVID"
+    ],
+    "runtime": 113
   },
   {
     "id": "the-comfort-of-strangers",
@@ -77221,7 +77303,11 @@
     "match_ok": true,
     "screenshot": "f8701e7c8801",
     "tmdb_id": 41925,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Criterion Channel"
+    ],
+    "runtime": 107
   },
   {
     "id": "the-tunnel",
@@ -77250,7 +77336,13 @@
     "screenshot": "232fd9d1c607",
     "tmdb_id": 46221,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Amazon Prime Video",
+      "Shout! Factory",
+      "Howdy"
+    ],
+    "runtime": 90
   },
   {
     "id": "the-lesson",
@@ -77278,7 +77370,12 @@
     "screenshot": "f8701e7c8801",
     "tmdb_id": 977770,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Netflix",
+      "JustWatch TV Plus"
+    ],
+    "runtime": 103
   },
   {
     "id": "tell-no-one",
@@ -77308,7 +77405,12 @@
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 10795,
     "intent": "recommendation",
-    "same_title_works": 6
+    "same_title_works": 6,
+    "providers": [
+      "Amazon Prime Video",
+      "fuboTV"
+    ],
+    "runtime": 131
   },
   {
     "id": "blink-twice",
@@ -77336,7 +77438,14 @@
     "screenshot": "b8e51c68950f",
     "tmdb_id": 840705,
     "intent": "recommendation",
-    "same_title_works": 2
+    "same_title_works": 2,
+    "providers": [
+      "Amazon Prime Video",
+      "Paramount Plus Essential",
+      "Paramount+",
+      "Paramount+ Roku Premium Channel"
+    ],
+    "runtime": 103
   },
   {
     "id": "men",
@@ -77364,7 +77473,8 @@
     "match_ok": true,
     "screenshot": "232fd9d1c607",
     "tmdb_id": 780609,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 100
   },
   {
     "id": "martha-marcy-may-marlene",
@@ -77391,7 +77501,8 @@
     "match_ok": true,
     "screenshot": "232fd9d1c607",
     "tmdb_id": 50837,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 101
   },
   {
     "id": "images",
@@ -77421,7 +77532,8 @@
     "screenshot": "f8701e7c8801",
     "tmdb_id": 29449,
     "intent": "recommendation",
-    "same_title_works": 5
+    "same_title_works": 5,
+    "runtime": 101
   },
   {
     "id": "frailty",
@@ -77450,7 +77562,12 @@
     "screenshot": "b8e51c68950f",
     "tmdb_id": 12149,
     "intent": "recommendation",
-    "same_title_works": 2
+    "same_title_works": 2,
+    "providers": [
+      "Lionsgate+",
+      "Howdy"
+    ],
+    "runtime": 100
   },
   {
     "id": "unfaithful",
@@ -77479,7 +77596,11 @@
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 2251,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "runtime": 124
   },
   {
     "id": "infinity-pool",
@@ -77507,7 +77628,8 @@
     "match_ok": true,
     "screenshot": "b8e51c68950f",
     "tmdb_id": 667216,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 118
   },
   {
     "id": "the-strangers",
@@ -77534,7 +77656,11 @@
     "screenshot": "232fd9d1c607",
     "tmdb_id": 10665,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Netflix"
+    ],
+    "runtime": 86
   },
   {
     "id": "the-tenant",
@@ -77563,7 +77689,8 @@
     "screenshot": "f8701e7c8801",
     "tmdb_id": 11482,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "runtime": 126
   },
   {
     "id": "cure",
@@ -77592,7 +77719,11 @@
     "screenshot": "b8e51c68950f",
     "tmdb_id": 36095,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Criterion Channel"
+    ],
+    "runtime": 111
   },
   {
     "id": "breakdown",
@@ -77622,7 +77753,8 @@
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 2163,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "runtime": 93
   },
   {
     "id": "the-machinist",
@@ -77649,7 +77781,11 @@
     "match_ok": true,
     "screenshot": "f8701e7c8801",
     "tmdb_id": 4553,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Paramount Plus Essential"
+    ],
+    "runtime": 102
   },
   {
     "id": "decision-to-leave",
@@ -77677,7 +77813,11 @@
     "match_ok": true,
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 705996,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "MUBI"
+    ],
+    "runtime": 139
   },
   {
     "id": "the-celebration",
@@ -77704,7 +77844,11 @@
     "screenshot": "232fd9d1c607",
     "tmdb_id": 309,
     "intent": "recommendation",
-    "same_title_works": 5
+    "same_title_works": 5,
+    "providers": [
+      "Criterion Channel"
+    ],
+    "runtime": 101
   },
   {
     "id": "censor",
@@ -77732,7 +77876,13 @@
     "screenshot": "b8e51c68950f",
     "tmdb_id": 663866,
     "intent": "recommendation",
-    "same_title_works": 5
+    "same_title_works": 5,
+    "providers": [
+      "fuboTV",
+      "Magnolia Selects",
+      "Monsters and Nightmares"
+    ],
+    "runtime": 84
   },
   {
     "id": "bug",
@@ -77761,7 +77911,12 @@
     "screenshot": "f8701e7c8801",
     "tmdb_id": 12526,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Lionsgate+",
+      "Starz"
+    ],
+    "runtime": 98
   },
   {
     "id": "the-woman-in-cabin-10",
@@ -77789,7 +77944,11 @@
     "match_ok": true,
     "screenshot": "b8e51c68950f",
     "tmdb_id": 1290879,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Netflix"
+    ],
+    "runtime": 95
   },
   {
     "id": "a-perfect-murder",
@@ -77818,7 +77977,15 @@
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 1965,
     "intent": "recommendation",
-    "same_title_works": 3
+    "same_title_works": 3,
+    "providers": [
+      "fuboTV",
+      "Paramount Plus Premium",
+      "Paramount Plus Essential",
+      "Paramount+",
+      "Paramount+ Roku Premium Channel"
+    ],
+    "runtime": 107
   },
   {
     "id": "hush",
@@ -77846,7 +78013,15 @@
     "screenshot": "232fd9d1c607",
     "tmdb_id": 376570,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Netflix",
+      "Amazon Prime Video",
+      "fuboTV",
+      "Peacock Premium",
+      "Philo"
+    ],
+    "runtime": 82
   },
   {
     "id": "the-borderlands",
@@ -77872,7 +78047,12 @@
     "match_ok": true,
     "screenshot": "b8e51c68950f",
     "tmdb_id": 207774,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "BFI Player",
+      "MovieSphere+"
+    ],
+    "runtime": 89
   },
   {
     "id": "calibre",
@@ -77899,7 +78079,11 @@
     "match_ok": true,
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 474051,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Netflix"
+    ],
+    "runtime": 101
   },
   {
     "id": "it-follows",
@@ -77926,7 +78110,15 @@
     "match_ok": true,
     "screenshot": "232fd9d1c607",
     "tmdb_id": 270303,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "Philo",
+      "YouTube TV",
+      "MovieSphere+"
+    ],
+    "runtime": 101
   },
   {
     "id": "a-lonely-place-to-die",
@@ -77955,7 +78147,13 @@
     "match_ok": true,
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 81390,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Philo",
+      "AMC+",
+      "Sundance Now"
+    ],
+    "runtime": 99
   },
   {
     "id": "the-rental",
@@ -77982,7 +78180,15 @@
     "match_ok": true,
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 587496,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Philo",
+      "AMC+",
+      "AMC+ Roku Premium Channel",
+      "Shudder",
+      "Sundance Now"
+    ],
+    "runtime": 88
   },
   {
     "id": "the-interview",
@@ -78011,7 +78217,11 @@
     "screenshot": "f8701e7c8801",
     "tmdb_id": 19846,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "runtime": 104
   },
   {
     "id": "red-rock-west",
@@ -78038,7 +78248,8 @@
     "match_ok": true,
     "screenshot": "f8701e7c8801",
     "tmdb_id": 10427,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 98
   },
   {
     "id": "the-vanishing",
@@ -78066,7 +78277,11 @@
     "screenshot": "232fd9d1c607",
     "tmdb_id": 8740,
     "intent": "recommendation",
-    "same_title_works": 4
+    "same_title_works": 4,
+    "providers": [
+      "Criterion Channel"
+    ],
+    "runtime": 106
   },
   {
     "id": "the-bothersome-man",
@@ -78094,7 +78309,8 @@
     "match_ok": true,
     "screenshot": "f8701e7c8801",
     "tmdb_id": 13318,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "runtime": 95
   },
   {
     "id": "the-invitation",
@@ -78123,7 +78339,11 @@
     "screenshot": "f8701e7c8801",
     "tmdb_id": 202171,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Amazon Prime Video"
+    ],
+    "runtime": 85
   },
   {
     "id": "the-interior",
@@ -78150,7 +78370,8 @@
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 349028,
     "intent": "recommendation",
-    "same_title_works": 2
+    "same_title_works": 2,
+    "runtime": 80
   },
   {
     "id": "trapped",
@@ -78178,7 +78399,8 @@
     "screenshot": "232fd9d1c607",
     "tmdb_id": 9039,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "runtime": 106
   },
   {
     "id": "the-endless",
@@ -78206,7 +78428,15 @@
     "match_ok": true,
     "screenshot": "f8701e7c8801",
     "tmdb_id": 430231,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Amazon Prime Video",
+      "Peacock Premium",
+      "AMC+",
+      "Fandor",
+      "Shudder"
+    ],
+    "runtime": 111
   },
   {
     "id": "black-mountain-side",
@@ -78235,7 +78465,13 @@
     "match_ok": true,
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 267852,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Amazon Prime Video",
+      "Screambox",
+      "Midnight Pulp"
+    ],
+    "runtime": 99
   },
   {
     "id": "the-night-house",
@@ -78263,7 +78499,14 @@
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 547565,
     "intent": "recommendation",
-    "same_title_works": 2
+    "same_title_works": 2,
+    "providers": [
+      "Amazon Prime Video",
+      "fuboTV",
+      "YouTube TV",
+      "FXNow"
+    ],
+    "runtime": 107
   },
   {
     "id": "the-guest",
@@ -78292,7 +78535,13 @@
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 241848,
     "intent": "recommendation",
-    "same_title_works": 8
+    "same_title_works": 8,
+    "providers": [
+      "Peacock Premium",
+      "Darkroom",
+      "Peacock Premium Plus"
+    ],
+    "runtime": 101
   },
   {
     "id": "the-perfect-host",
@@ -78320,7 +78569,12 @@
     "match_ok": true,
     "screenshot": "d9dd7a140b8f",
     "tmdb_id": 66195,
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "providers": [
+      "Magnolia Selects",
+      "Monsters and Nightmares"
+    ],
+    "runtime": 93
   },
   {
     "id": "drakengard-3",
@@ -78506,10 +78760,11 @@
     "quote": "Tried out an open-source tool from GitHub called universal-gpu-unlock on my setup today and it actually works surprisingly well.",
     "intent": "recommendation",
     "repo_url": "https://github.com/BrightRaider/universal-gpu-unlock",
-    "stars": 65,
+    "stars": 67,
     "language": "C",
     "license": "GPL-2.0",
-    "pushed": "2026-11-29",
-    "release": "v2.1.2"
+    "pushed": "2026-11-30",
+    "release": "v2.1.3",
+    "release_at": "2026-11-30"
   }
 ]
