@@ -78475,5 +78475,41 @@
     "author": "ThreeSided Games",
     "quote": "Adult comedy visual novel",
     "intent": "reference"
+  },
+  {
+    "id": "universal-gpu-unlock",
+    "title": "universal-gpu-unlock",
+    "type": "repo",
+    "year": 2026,
+    "blurb": "Universal one-click UEFI pre-boot rate-limiter unlock for NVIDIA GeForce RTX 40 & 30 & 20 Series (Ada Lovelace & Ampere & Turing). Uncaps full tensor performance across Windows, PyTorch, CUDA, and WSL2.",
+    "summary": "",
+    "poster": "posters/universal-gpu-unlock.jpg",
+    "link": "https://www.igorslab.de/community/threads/community-projekt-universal-1-klick-uefi-booter-ada-4090-rate-limiter-unlock-40-tensor-compute-212-tflops-%E2%80%93-ram-only-kein-vbios-flash.15158/",
+    "status": "todo",
+    "tags": [
+      "Ada-Lovelace",
+      "Ampere",
+      "Artificial-Intelligence",
+      "Comfyui"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-11-30",
+    "source": "screenshot",
+    "source_context": "Facebook post by Christoph — The post says the open-source GitHub tool bypasses Nvidia's Tensor Core performance limits.",
+    "recommended_by": "Christoph",
+    "ai_confidence": 0.98,
+    "enriched_via": "GitHubRepo",
+    "match_ok": false,
+    "screenshot": "2cc509958bad",
+    "author": "BrightRaider",
+    "quote": "Tried out an open-source tool from GitHub called universal-gpu-unlock on my setup today and it actually works surprisingly well.",
+    "intent": "recommendation",
+    "repo_url": "https://github.com/BrightRaider/universal-gpu-unlock",
+    "stars": 65,
+    "language": "C",
+    "license": "GPL-2.0",
+    "pushed": "2026-11-29",
+    "release": "v2.1.2"
   }
 ]
