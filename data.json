@@ -78447,5 +78447,33 @@
     "screenshot": "97561829dd4f",
     "quote": "The only rpg that comes to mind is Magna Braban for the snes.",
     "intent": "recommendation"
+  },
+  {
+    "id": "ending-revoked",
+    "title": "Ending Revoked",
+    "type": "game",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "https://games.threesided.com/",
+    "status": "inbox",
+    "tags": [
+      "Visual Novel",
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-11-30",
+    "source": "screenshot",
+    "source_context": "games.threesided.com showcase — Featured browser visual novel on the studio showcase page.",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "d19bd5b2957b",
+    "author": "ThreeSided Games",
+    "quote": "Adult comedy visual novel",
+    "intent": "reference"
   }
 ]
