@@ -6371,6 +6371,18 @@
    ],
    "usd": 0.01181,
    "kind": "recommendation_thread"
+  },
+  "600b82862354d354151e99bd3ba2f9c2038251cc3d328d48c214aa7d367856cf": {
+   "at": "2026-12-01T09:57:36.686Z",
+   "outcome": "parsed",
+   "ids": [
+    "codeable",
+    "toptal",
+    "upwork",
+    "linkedin"
+   ],
+   "usd": 0.024631,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -6460,10 +6472,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 776,
-  "media": 484,
-  "added": 557,
+  "shots": 777,
+  "media": 485,
+  "added": 561,
   "inbox": 228,
-  "usd": 2.520163
+  "usd": 2.544794
  }
 }
