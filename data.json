@@ -76003,7 +76003,7 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/fandom-bar.jpg",
     "link": "https://www.google.com/maps/search/Fandom%20Bar",
     "status": "todo",
     "tags": [],
@@ -76018,7 +76018,8 @@
     "match_ok": false,
     "screenshot": "aabdc260619c",
     "quote": "It’s pretty laid back and always fun.",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "dragon-quest-iv-chapters-of-the-chosen",
@@ -76894,9 +76895,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/seedream-5-0-pro.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -76909,7 +76910,8 @@
     "match_ok": false,
     "screenshot": "42c787778d4f",
     "availability": "Higgsfield",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "nano-banana-pro",
@@ -76918,9 +76920,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/nano-banana-pro.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -76933,7 +76935,8 @@
     "match_ok": false,
     "screenshot": "42c787778d4f",
     "availability": "Higgsfield",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "nano-banana",
@@ -76966,9 +76969,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/seedream-4-5.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -76981,7 +76984,8 @@
     "match_ok": false,
     "screenshot": "42c787778d4f",
     "availability": "Higgsfield",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "seedream-5-0-lite",
@@ -76990,9 +76994,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/seedream-5-0-lite.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -77005,7 +77009,8 @@
     "match_ok": false,
     "screenshot": "42c787778d4f",
     "availability": "Higgsfield",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "kling-o1-image",
@@ -78683,9 +78688,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/magna-braban.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [
       "JRPG"
     ],
@@ -78700,7 +78705,8 @@
     "match_ok": false,
     "screenshot": "97561829dd4f",
     "quote": "The only rpg that comes to mind is Magna Braban for the snes.",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "ending-revoked",
