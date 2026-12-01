@@ -6343,6 +6343,24 @@
    ],
    "usd": 0.000738,
    "kind": "article_or_post"
+  },
+  "04a16b557661212972d3ad704beadc50662a1a5e529c35a52d20f2b05d7359b6": {
+   "at": "2026-12-01T08:20:39.518Z",
+   "outcome": "parsed",
+   "ids": [
+    "jeulia-hug-me-custom-heart-birthstone-otter-ring-with-star"
+   ],
+   "usd": 0.000605,
+   "kind": "store_or_product_page"
+  },
+  "ba0382463cf83c4372b1f613d91aa5435afe95bed41c2ec6611fac726ecbd342": {
+   "at": "2026-12-01T08:20:39.898Z",
+   "outcome": "parsed",
+   "ids": [
+    "jeulia-hug-me-custom-heart-birthstone-otter-ring-with-star"
+   ],
+   "usd": 0.000606,
+   "kind": "store_or_product_page"
   }
  },
  "dismissed": [
@@ -6432,10 +6450,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 773,
-  "media": 481,
-  "added": 556,
+  "shots": 775,
+  "media": 483,
+  "added": 557,
   "inbox": 228,
-  "usd": 2.507142
+  "usd": 2.508353
  }
 }

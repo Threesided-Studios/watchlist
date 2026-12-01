@@ -78977,5 +78977,29 @@
     "language": "TypeScript",
     "license": "MIT",
     "pushed": "2026-11-30"
+  },
+  {
+    "id": "jeulia-hug-me-custom-heart-birthstone-otter-ring-with-star",
+    "title": "Jeulia Hug Me Custom Heart Birthstone Otter Ring with Star",
+    "type": "product",
+    "year": null,
+    "blurb": "Designed with love, handcrafted by master artisan.",
+    "summary": "Designed with love, handcrafted by master artisan. Shop Jeulia for engagement rings, wedding sets, designer rings, necklaces, earrings, bracelets & gifts at great price.",
+    "poster": "",
+    "link": "https://jeulia.com/",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-01",
+    "source": "screenshot",
+    "source_context": "Jeulia.com product page",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "OpenGraph",
+    "match_ok": true,
+    "screenshot": "04a16b557661",
+    "author": "Jeulia",
+    "intent": "wishlist"
   }
 ]
