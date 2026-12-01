@@ -6383,6 +6383,13 @@
    ],
    "usd": 0.024631,
    "kind": "recommendation_thread"
+  },
+  "1d69e2d2b286383258e536bae5a6109e6d072d7bdb0ac8308fdd9e6718b945fc": {
+   "at": "2026-12-01T10:17:36.839Z",
+   "outcome": "not-media",
+   "ids": [],
+   "usd": 0.000073,
+   "kind": "system_or_app_ui"
   }
  },
  "dismissed": [
@@ -6472,10 +6479,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 777,
+  "shots": 778,
   "media": 485,
   "added": 561,
   "inbox": 228,
-  "usd": 2.544794
+  "usd": 2.544867
  }
 }
