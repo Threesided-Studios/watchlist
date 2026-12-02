@@ -6397,6 +6397,15 @@
    "ids": [],
    "usd": 0.000073,
    "kind": "receipt_or_finance"
+  },
+  "029748879717dcf98eff3208964cf608b0df73aae5c14296e2affbccc2f1240e": {
+   "at": "2026-12-02T08:36:19.430Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-hitchhiker"
+   ],
+   "usd": 0.000752,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -6486,10 +6495,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 779,
-  "media": 485,
-  "added": 561,
+  "shots": 780,
+  "media": 486,
+  "added": 562,
   "inbox": 228,
-  "usd": 2.54494
+  "usd": 2.545692
  }
 }

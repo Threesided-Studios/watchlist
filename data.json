@@ -79101,5 +79101,35 @@
     "art_via": "App Store",
     "quote": "Two projects from about 60 LinkedIn messages is already a working channel — much better than the 400 cold emails.",
     "intent": "recommendation"
+  },
+  {
+    "id": "the-hitchhiker",
+    "title": "The Hitchhiker",
+    "type": "show",
+    "year": 1983,
+    "blurb": "A young hitchhiker introduces characters who are about to experience a frightening and sometimes supernatural incident of some kind in this moody anthology series.",
+    "summary": "A young hitchhiker introduces characters who are about to experience a frightening and sometimes supernatural incident of some kind in this moody anthology series.",
+    "poster": "posters/the-hitchhiker.jpg",
+    "link": "https://www.themoviedb.org/tv/10370",
+    "status": "todo",
+    "tags": [
+      "Drama",
+      "Crime"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-02",
+    "source": "screenshot",
+    "source_context": "Creepy Catalog graphic about HBO’s The Hitchhiker — The graphic discusses the horror anthology and its early episodes.",
+    "recommended_by": "",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "029748879717",
+    "tmdb_id": 10370,
+    "quote": "Before Tales from the Crypt, HBO had The Hitchhiker: a horror anthology whose grisliest early episodes were later cut for syndication.",
+    "availability": "HBO",
+    "intent": "reference",
+    "same_title_works": 8
   }
 ]
