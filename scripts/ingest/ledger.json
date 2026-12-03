@@ -6415,6 +6415,24 @@
    ],
    "usd": 0.01091,
    "kind": "article_or_post"
+  },
+  "354d24118eb57554f10f423686011222341fad43df5d882ad094b7c721e16c81": {
+   "at": "2026-12-03T04:39:21.797Z",
+   "outcome": "parsed",
+   "ids": [
+    "rent-a-girlfriend"
+   ],
+   "usd": 0.011092,
+   "kind": "list_or_ranking"
+  },
+  "9a23f6f93a24db6cddacfff90c56d6e4162623e4c09bc888966e00b52604afca": {
+   "at": "2026-12-03T04:39:21.999Z",
+   "outcome": "parsed",
+   "ids": [
+    "magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy-to-become-the-strongest"
+   ],
+   "usd": 0.00062,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -6504,10 +6522,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 781,
-  "media": 487,
-  "added": 563,
+  "shots": 783,
+  "media": 489,
+  "added": 564,
   "inbox": 228,
-  "usd": 2.556602
+  "usd": 2.568314
  }
 }

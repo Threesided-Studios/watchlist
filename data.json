@@ -79164,5 +79164,34 @@
     "quote": "This anime really is quite the emotional nuke... \"Dark\" doesn't even cover it.",
     "availability": "Netflix",
     "intent": "recommendation"
+  },
+  {
+    "id": "rent-a-girlfriend",
+    "title": "Rent-a-Girlfriend",
+    "type": "anime",
+    "year": 2020,
+    "blurb": "Kinoshita Kazuya is a 20-year-old failure of a college student.",
+    "summary": "Kinoshita Kazuya is a 20-year-old failure of a college student. He managed to kiss his girlfriend once, but was dumped after a month. Completely spiteful, Kazuya uses a certain method to date a girl. He goes to their meeting place and a beautiful girl brushing her long, black hair behind her ear was there, smiling at him. Her name was Mizuhara Chizuru. Something real is born after just a single rental! A reckless rom-com filled with love and excitement is about to begin!",
+    "poster": "posters/rent-a-girlfriend.jpg",
+    "link": "https://www.themoviedb.org/tv/96316",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-03",
+    "source": "screenshot",
+    "source_context": "Instagram @boxtalksanime: “Top 5 Worst Anime” — Ranked #5 in a worst-anime list; season 5 is shown.",
+    "recommended_by": "boxtalksanime",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "354d24118eb5",
+    "format": "series",
+    "tmdb_id": 96316,
+    "availability": "Crunchyroll",
+    "intent": "reference"
   }
 ]
