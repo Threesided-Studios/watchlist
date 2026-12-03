@@ -6469,6 +6469,25 @@
    ],
    "usd": 0.011067,
    "kind": "system_or_app_ui"
+  },
+  "8782a5c42840377aa851b73b94df089d0c054dcb21767a2b259ac19785ff286e": {
+   "at": "2026-12-03T07:31:31.550Z",
+   "outcome": "parsed",
+   "ids": [
+    "fire-bolt"
+   ],
+   "usd": 0.000469,
+   "kind": "software_or_repo"
+  },
+  "97ca42007a3c5898e9789511e4e3c5e3fcb524e5b9d715985e865c83e7970fea": {
+   "at": "2026-12-03T07:31:31.583Z",
+   "outcome": "parsed",
+   "ids": [
+    "dnd-war",
+    "the-gilded-flagon"
+   ],
+   "usd": 0.004454,
+   "kind": "software_or_repo"
   }
  },
  "dismissed": [
@@ -6558,10 +6577,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 787,
-  "media": 493,
-  "added": 565,
-  "inbox": 229,
-  "usd": 2.592055
+  "shots": 789,
+  "media": 495,
+  "added": 566,
+  "inbox": 231,
+  "usd": 2.596978
  }
 }
