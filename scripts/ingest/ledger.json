@@ -6488,6 +6488,15 @@
    ],
    "usd": 0.004454,
    "kind": "software_or_repo"
+  },
+  "0a16bce2b304f6428d5371bd9f397ea9bb55f4b34520fca93a4adb2916a8d203": {
+   "at": "2026-12-03T07:34:36.277Z",
+   "outcome": "parsed",
+   "ids": [
+    "dnd-war"
+   ],
+   "usd": 0.008181,
+   "kind": "software_or_repo"
   }
  },
  "dismissed": [
@@ -6577,10 +6586,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 789,
-  "media": 495,
+  "shots": 790,
+  "media": 496,
   "added": 566,
   "inbox": 231,
-  "usd": 2.596978
+  "usd": 2.605159
  }
 }
