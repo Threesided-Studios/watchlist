@@ -6497,6 +6497,16 @@
    ],
    "usd": 0.008181,
    "kind": "software_or_repo"
+  },
+  "8dc2d23f27892b25c076d04c18b7a116ad3ef65d8aa67b10a4af60b85b2f62d2": {
+   "at": "2026-12-03T11:05:12.500Z",
+   "outcome": "parsed",
+   "ids": [
+    "threesided",
+    "google-business-profile"
+   ],
+   "usd": 0.005483,
+   "kind": "software_or_repo"
   }
  },
  "dismissed": [
@@ -6586,10 +6596,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 790,
-  "media": 496,
-  "added": 566,
-  "inbox": 231,
-  "usd": 2.605159
+  "shots": 791,
+  "media": 497,
+  "added": 567,
+  "inbox": 232,
+  "usd": 2.610642
  }
 }
