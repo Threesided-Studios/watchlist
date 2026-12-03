@@ -6451,6 +6451,24 @@
    ],
    "usd": 0.011337,
    "kind": "system_or_app_ui"
+  },
+  "cb28bd383d5bc3173f02b39d30d82fa716d9cafc63e3fac9f6c726fa13c7ad41": {
+   "at": "2026-12-03T07:09:29.425Z",
+   "outcome": "parsed",
+   "ids": [
+    "plotjack"
+   ],
+   "usd": 0.000652,
+   "kind": "other"
+  },
+  "4146216cd45b121a78f3c1a876d0a347cfcc2c3aea1c06db15ab14f757089392": {
+   "at": "2026-12-03T07:09:29.502Z",
+   "outcome": "parsed",
+   "ids": [
+    "plotjack"
+   ],
+   "usd": 0.011067,
+   "kind": "system_or_app_ui"
   }
  },
  "dismissed": [
@@ -6540,10 +6558,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 785,
-  "media": 491,
+  "shots": 787,
+  "media": 493,
   "added": 565,
   "inbox": 229,
-  "usd": 2.580336
+  "usd": 2.592055
  }
 }
