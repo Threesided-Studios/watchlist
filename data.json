@@ -79131,5 +79131,38 @@
     "availability": "HBO",
     "intent": "reference",
     "same_title_works": 8
+  },
+  {
+    "id": "fool-night",
+    "title": "Fool Night",
+    "type": "anime",
+    "year": 2026,
+    "blurb": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+    "summary": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+    "poster": "posters/fool-night.jpg",
+    "link": "https://www.themoviedb.org/tv/326247",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Drama",
+      "Sci-Fi",
+      "Fantasy",
+      "Mystery"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-03",
+    "source": "screenshot",
+    "source_context": "Facebook post sharing Midnight Anime’s Fool Night release announcement — Described as an emotional, very dark anime.",
+    "recommended_by": "",
+    "ai_confidence": 0.96,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "4d49e68df769",
+    "format": "series",
+    "tmdb_id": 326247,
+    "quote": "This anime really is quite the emotional nuke... \"Dark\" doesn't even cover it.",
+    "availability": "Netflix",
+    "intent": "recommendation"
   }
 ]

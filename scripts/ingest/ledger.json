@@ -6406,6 +6406,15 @@
    ],
    "usd": 0.000752,
    "kind": "media_page_or_poster"
+  },
+  "4d49e68df769a86343aa11992ea082ae4398485dc630755e2f0ab1a3b335d176": {
+   "at": "2026-12-03T01:55:09.447Z",
+   "outcome": "parsed",
+   "ids": [
+    "fool-night"
+   ],
+   "usd": 0.01091,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -6495,10 +6504,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 780,
-  "media": 486,
-  "added": 562,
+  "shots": 781,
+  "media": 487,
+  "added": 563,
   "inbox": 228,
-  "usd": 2.545692
+  "usd": 2.556602
  }
 }
