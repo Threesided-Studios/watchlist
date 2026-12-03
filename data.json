@@ -79222,5 +79222,29 @@
     "tmdb_id": 68188,
     "intent": "reference",
     "same_title_works": 2
+  },
+  {
+    "id": "plotjack",
+    "title": "Plotjack",
+    "type": "game",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "https://plotjack.dev/",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-03",
+    "source": "screenshot",
+    "source_context": "plotjack.dev: Plotjack, Chapter 1, page 4 — Interactive illustrated story with choices.",
+    "recommended_by": "",
+    "ai_confidence": 0.88,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "02eab6f6361e",
+    "quote": "He is an etiquette bat. He will chaperone you. He takes it very seriously.",
+    "intent": "in_progress"
   }
 ]

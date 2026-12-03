@@ -6442,6 +6442,15 @@
    ],
    "usd": 0.000685,
    "kind": "video"
+  },
+  "02eab6f6361ee5d0d34454e8930dcb3c0c6a341b09302fbdb091f9938e830b65": {
+   "at": "2026-12-03T06:59:38.921Z",
+   "outcome": "parsed",
+   "ids": [
+    "plotjack"
+   ],
+   "usd": 0.011337,
+   "kind": "system_or_app_ui"
   }
  },
  "dismissed": [
@@ -6531,10 +6540,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 784,
-  "media": 490,
+  "shots": 785,
+  "media": 491,
   "added": 565,
-  "inbox": 228,
-  "usd": 2.568999
+  "inbox": 229,
+  "usd": 2.580336
  }
 }
