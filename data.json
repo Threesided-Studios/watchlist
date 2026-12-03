@@ -79193,5 +79193,34 @@
     "tmdb_id": 96316,
     "availability": "Crunchyroll",
     "intent": "reference"
+  },
+  {
+    "id": "kiss-him-not-me",
+    "title": "Kiss Him, Not Me",
+    "type": "anime",
+    "year": 2016,
+    "blurb": "Kae Serinuma is a second year high school student and an avid fujoshi who secretly ships her classmates, Igarashi and Nanashima.",
+    "summary": "Kae Serinuma is a second year high school student and an avid fujoshi who secretly ships her classmates, Igarashi and Nanashima. The death of her favorite anime character causes her to become stressed and lose weight rapidly. Now that Serinuma has become an attractive girl to her classmates, snarky junior Shinomiya and senior Mutsumi, how is she going to deal with them with her constant BL-filled fujoshi mind?",
+    "poster": "posters/kiss-him-not-me.jpg",
+    "link": "https://www.themoviedb.org/tv/68188",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-03",
+    "source": "screenshot",
+    "source_context": "Instagram feed: animewavenews_in post — Named in the caption beneath the anime clip.",
+    "recommended_by": "",
+    "ai_confidence": 0.94,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "503ed9ee89a8",
+    "format": "series",
+    "tmdb_id": 68188,
+    "intent": "reference",
+    "same_title_works": 2
   }
 ]
