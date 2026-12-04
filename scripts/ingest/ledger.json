@@ -6514,6 +6514,39 @@
    "ids": [],
    "usd": 0.000073,
    "kind": "system_or_app_ui"
+  },
+  "d44eb65deb9fdfb1f01aea82baf9ad0f07918f0ca02c38b3329a03336df22677": {
+   "at": "2026-12-04T09:34:35.213Z",
+   "outcome": "parsed",
+   "ids": [
+    "1337x",
+    "1fichier",
+    "avito-ru",
+    "baidu-wangpan",
+    "cuevana",
+    "ddos-guard",
+    "dhgate",
+    "douyin-mall",
+    "fire-video-player",
+    "fitgirl-repacks",
+    "flokinet",
+    "geniptv",
+    "hianime",
+    "indiamart",
+    "krakenfiles",
+    "library-genesis",
+    "magistv",
+    "megacloud",
+    "mig-flash",
+    "myflixerz",
+    "pinduoduo",
+    "private-layer",
+    "rapidgator",
+    "rutracker",
+    "savefrom"
+   ],
+   "usd": 0.143079,
+   "kind": "list_or_ranking"
   }
  },
  "dismissed": [
@@ -6603,10 +6636,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 792,
-  "media": 497,
-  "added": 567,
-  "inbox": 232,
-  "usd": 2.610715
+  "shots": 793,
+  "media": 498,
+  "added": 577,
+  "inbox": 247,
+  "usd": 2.753794
  }
 }
