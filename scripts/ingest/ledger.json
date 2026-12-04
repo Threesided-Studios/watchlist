@@ -6547,6 +6547,19 @@
    ],
    "usd": 0.143079,
    "kind": "list_or_ranking"
+  },
+  "5984abf69a0012967967db7d96c81b9a2f9b1ec1d6cb41a4252fa0829d233ce9": {
+   "at": "2026-12-04T10:10:28.510Z",
+   "outcome": "parsed",
+   "ids": [
+    "steins-gate",
+    "angel-beats",
+    "anohana-the-flower-we-saw-that-day",
+    "puella-magi-madoka-magica",
+    "kamen-rider-ryuki"
+   ],
+   "usd": 0.014725,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -6636,10 +6649,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 793,
-  "media": 498,
-  "added": 577,
+  "shots": 794,
+  "media": 499,
+  "added": 580,
   "inbox": 247,
-  "usd": 2.753794
+  "usd": 2.768519
  }
 }
