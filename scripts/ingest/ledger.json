@@ -6560,6 +6560,27 @@
    ],
    "usd": 0.014725,
    "kind": "recommendation_thread"
+  },
+  "c6811ae8a9f5a1a54dbc3747bedd69425e8d2f0fd1ce7af2706d0f438d926d75": {
+   "at": "2026-12-04T11:24:32.156Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-apothecary-diaries",
+    "spice-and-wolf",
+    "how-a-realist-hero-rebuilt-the-kingdom"
+   ],
+   "usd": 0.013291,
+   "kind": "recommendation_thread"
+  },
+  "2e5d7c14ef5c7cf94dca100039be0532a02e31035105194f87e67590299daee7": {
+   "at": "2026-12-04T11:24:31.928Z",
+   "outcome": "parsed",
+   "ids": [
+    "dr-stone",
+    "ascendance-of-a-bookworm"
+   ],
+   "usd": 0.012053,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -6649,10 +6670,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 794,
-  "media": 499,
-  "added": 580,
+  "shots": 796,
+  "media": 501,
+  "added": 582,
   "inbox": 247,
-  "usd": 2.768519
+  "usd": 2.793863
  }
 }
