@@ -6581,6 +6581,24 @@
    ],
    "usd": 0.012053,
    "kind": "recommendation_thread"
+  },
+  "ac7f36f340723065548a6ba57977b1566fd981f429b7231d51faf1b8ee9c56f0": {
+   "at": "2026-12-05T08:43:50.565Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-lives-of-others",
+    "the-bourne-trilogy",
+    "argo",
+    "bridge-of-spies",
+    "enemy-of-the-state",
+    "state-of-play",
+    "spy-game",
+    "the-night-manager",
+    "the-ipcress-file",
+    "three-days-of-the-condor"
+   ],
+   "usd": 0.02103,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -6670,10 +6688,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 796,
-  "media": 501,
-  "added": 582,
-  "inbox": 247,
-  "usd": 2.793863
+  "shots": 797,
+  "media": 502,
+  "added": 591,
+  "inbox": 248,
+  "usd": 2.814893
  }
 }
