@@ -6784,6 +6784,24 @@
    "ids": [],
    "usd": 0.009771,
    "kind": "article_or_post"
+  },
+  "e8ed41cf684cf77e44f64487423cf23f602d4ecd335b7be008eae97f61028e91": {
+   "at": "2026-12-07T12:36:39.181Z",
+   "outcome": "parsed",
+   "ids": [
+    "classroom-of-the-elite"
+   ],
+   "usd": 0.01066,
+   "kind": "recommendation_thread"
+  },
+  "877031a426296a243eb4873531d79be7680e0847594409756688c253c0c5b92e": {
+   "at": "2026-12-07T12:36:39.152Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-fake-alchemist"
+   ],
+   "usd": 0.010961,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -6873,10 +6891,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 818,
-  "media": 522,
-  "added": 602,
+  "shots": 820,
+  "media": 524,
+  "added": 603,
   "inbox": 249,
-  "usd": 2.838583
+  "usd": 2.860204
  }
 }

@@ -80750,5 +80750,36 @@
     "season_episode": "Episode 16",
     "intent": "recommendation",
     "same_title_works": 3
+  },
+  {
+    "id": "the-fake-alchemist",
+    "title": "The Fake Alchemist",
+    "type": "anime",
+    "year": null,
+    "blurb": "One young man transported to another world.",
+    "summary": "One young man transported to another world. One young woman taken from home and put up for sale. One way forward: alchemy and a can-do attitude. Life’s tough in a dark fantasy world when you don’t have any combat powers. Life’s tougher when you’re a slave. But together—and with the right doses of analysis and patience—Paracelsus and Nora might just be able to make it work…",
+    "poster": "posters/the-fake-alchemist.jpg",
+    "link": "https://www.themoviedb.org/tv/325800",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Drama",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Instagram reel by aricyo52 — The reel asks whether viewers plan to watch it when it comes out.",
+    "recommended_by": "",
+    "ai_confidence": 0.78,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "877031a42629",
+    "format": "series",
+    "tmdb_id": 325800,
+    "quote": "Are you going to watch this new anime when it comes out?",
+    "intent": "wishlist"
   }
 ]
