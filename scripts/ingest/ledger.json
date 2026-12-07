@@ -6820,6 +6820,24 @@
    ],
    "usd": 0.00321,
    "kind": "video"
+  },
+  "f2000fc9aef0703a91bfad6360e76480dfff7f1ab4b520ac10c2053c1b581acc": {
+   "at": "2026-12-07T12:44:18.987Z",
+   "outcome": "parsed",
+   "ids": [
+    "dagashi-kashi"
+   ],
+   "usd": 0.000618,
+   "kind": "media_page_or_poster"
+  },
+  "77a5b22fdc10ae177265e456ce9b53803468e0fb2166e85e065c63db628a867f": {
+   "at": "2026-12-07T12:44:19.047Z",
+   "outcome": "parsed",
+   "ids": [
+    "hagure-idol-jigoku-hen"
+   ],
+   "usd": 0.012856,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -6909,10 +6927,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 822,
-  "media": 526,
-  "added": 604,
+  "shots": 824,
+  "media": 528,
+  "added": 606,
   "inbox": 250,
-  "usd": 2.876893
+  "usd": 2.890367
  }
 }
