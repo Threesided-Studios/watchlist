@@ -80781,5 +80781,31 @@
     "tmdb_id": 325800,
     "quote": "Are you going to watch this new anime when it comes out?",
     "intent": "wishlist"
+  },
+  {
+    "id": "my-female-sword-master-who-i-live-with-is-so-cute-that-i-m-happy-every-day",
+    "title": "My Female Sword Master Who I Live With Is So Cute That I'm Happy Every Day",
+    "type": "anime",
+    "year": 2027,
+    "blurb": "",
+    "summary": "",
+    "poster": "posters/my-female-sword-master-who-i-live-with-is-so-cute-that-i-m-happy-every-day.jpg",
+    "link": "https://anilist.co/anime/206798",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Instagram post by otaku_news01 — Upcoming TV anime with a new visual and promotional video unveiled.",
+    "recommended_by": "",
+    "ai_confidence": 0.96,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "3315951f00f7",
+    "format": "series",
+    "art_via": "AniList",
+    "quote": "Eugene still enjoys each day with his adorable mentor.",
+    "intent": "wishlist"
   }
 ]

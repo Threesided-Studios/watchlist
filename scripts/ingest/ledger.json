@@ -6802,6 +6802,15 @@
    ],
    "usd": 0.010961,
    "kind": "video"
+  },
+  "3315951f00f774727890a6a645522e84d8aa71aa887b27b56db4fa9b0a501a97": {
+   "at": "2026-12-07T12:41:50.854Z",
+   "outcome": "parsed",
+   "ids": [
+    "my-female-sword-master-who-i-live-with-is-so-cute-that-i-m-happy-every-day"
+   ],
+   "usd": 0.013479,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -6891,10 +6900,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 820,
-  "media": 524,
-  "added": 603,
+  "shots": 821,
+  "media": 525,
+  "added": 604,
   "inbox": 249,
-  "usd": 2.860204
+  "usd": 2.873683
  }
 }
