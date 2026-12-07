@@ -80807,5 +80807,32 @@
     "art_via": "AniList",
     "quote": "Eugene still enjoys each day with his adorable mentor.",
     "intent": "wishlist"
+  },
+  {
+    "id": "one-more-life",
+    "title": "One More Life",
+    "type": "anime",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Instagram post by watch.aby — Promoted as a new anime; the post shows Episode 2.",
+    "recommended_by": "watch.aby",
+    "ai_confidence": 0.94,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "a325d9aef1fe",
+    "format": "series",
+    "quote": "Five hundred crowns. One very bad decision.",
+    "season_episode": "Episode 2",
+    "intent": "recommendation",
+    "tmdb_id": 520527
   }
 ]
