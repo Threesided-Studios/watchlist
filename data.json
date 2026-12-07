@@ -80890,5 +80890,32 @@
     "art_via": "AniList",
     "quote": "She gets tricked into being a gravure idol who wears lewd clothing",
     "intent": "reference"
+  },
+  {
+    "id": "when-trying-to-get-back-at-the-hometown-bullies-another-battle-began",
+    "title": "When Trying to Get Back at the Hometown Bullies, Another Battle Began",
+    "type": "anime",
+    "year": null,
+    "blurb": "Returning to his hometown in high school to exact revenge on the three childhood \"boys\" who relentlessly bullied him, Kotarou Hinode discovers they are actually attractive girls.",
+    "summary": "Returning to his hometown in high school to exact revenge on the three childhood \"boys\" who relentlessly bullied him, Kotarou Hinode discovers they are actually attractive girls. Determined to defeat them, he remains completely oblivious that their past teasing stemmed from hidden crushes that still persist today.",
+    "poster": "posters/when-trying-to-get-back-at-the-hometown-bullies-another-battle-began.jpg",
+    "link": "https://www.themoviedb.org/tv/343014",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Instagram post by natally.fox — The post announces its upcoming TV teaser and describes the story.",
+    "recommended_by": "",
+    "ai_confidence": 0.96,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "20781308e167",
+    "format": "series",
+    "author": "Gekkou",
+    "tmdb_id": 343014,
+    "quote": "Local bullies tormented Kotaro when he was a youngster.",
+    "intent": "recommendation"
   }
 ]

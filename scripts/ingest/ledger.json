@@ -6838,6 +6838,24 @@
    ],
    "usd": 0.012856,
    "kind": "article_or_post"
+  },
+  "20781308e16762804286cbdad8038cf7891eab0371968fb7a577b6ca4717ab9b": {
+   "at": "2026-12-07T12:47:07.369Z",
+   "outcome": "parsed",
+   "ids": [
+    "when-trying-to-get-back-at-the-hometown-bullies-another-battle-began"
+   ],
+   "usd": 0.000621,
+   "kind": "article_or_post"
+  },
+  "e4d6c32e9a089286aa9cdbacdc3a38a104db4c0e479a032e4b6ec5c226b74ea2": {
+   "at": "2026-12-07T12:47:07.385Z",
+   "outcome": "parsed",
+   "ids": [
+    "get-out"
+   ],
+   "usd": 0.011191,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -6927,10 +6945,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 824,
-  "media": 528,
-  "added": 606,
+  "shots": 826,
+  "media": 530,
+  "added": 607,
   "inbox": 250,
-  "usd": 2.890367
+  "usd": 2.902179
  }
 }
