@@ -6856,6 +6856,15 @@
    ],
    "usd": 0.011191,
    "kind": "video"
+  },
+  "c461d1360df846baadc92e7dba576da70380480684b21c9b89b0c1e55e0c56a6": {
+   "at": "2026-12-07T12:47:42.887Z",
+   "outcome": "parsed",
+   "ids": [
+    "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
+   ],
+   "usd": 0.011262,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -6945,10 +6954,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 826,
-  "media": 530,
-  "added": 607,
+  "shots": 827,
+  "media": 531,
+  "added": 608,
   "inbox": 250,
-  "usd": 2.902179
+  "usd": 2.913441
  }
 }

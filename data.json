@@ -80917,5 +80917,39 @@
     "tmdb_id": 343014,
     "quote": "Local bullies tormented Kotaro when he was a youngster.",
     "intent": "recommendation"
+  },
+  {
+    "id": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+    "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+    "type": "anime",
+    "year": 2026,
+    "blurb": "When office worker Takahiro Satou awakens inside his favorite sci-fi game, he finds himself commanding a powerful spaceship.",
+    "summary": "When office worker Takahiro Satou awakens inside his favorite sci-fi game, he finds himself commanding a powerful spaceship. He takes to the stars as Hiro the mercenary, battling enemies and gathering allies along the way. But he soon faces a big problem: he has no home and, more importantly, no carbonated drinks! There's only one thing to do…buy himself a house on a planet!",
+    "poster": "posters/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship.jpg",
+    "link": "https://www.themoviedb.org/tv/283692",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Threads post by aniplusasia — Post announces a recap and episode 9 broadcast.",
+    "recommended_by": "aniplusasia",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "c461d1360df8",
+    "format": "series",
+    "tmdb_id": 283692,
+    "quote": "It's time for a luxurious vacation—on an island all to themselves",
+    "availability": "ANIPLUS Channel",
+    "season_episode": "E9",
+    "intent": "recommendation"
   }
 ]
