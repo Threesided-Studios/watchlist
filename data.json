@@ -80951,5 +80951,36 @@
     "availability": "ANIPLUS Channel",
     "season_episode": "E9",
     "intent": "recommendation"
+  },
+  {
+    "id": "phony",
+    "title": "Phony",
+    "type": "show",
+    "year": 2026,
+    "blurb": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+    "summary": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+    "poster": "posters/phony.jpg",
+    "link": "https://www.themoviedb.org/tv/275139",
+    "status": "todo",
+    "tags": [
+      "Comedy",
+      "Drama",
+      "Mystery"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Instagram post by movietv.foryou about Phony (2026) — The post describes it as a darkly comedic mystery series.",
+    "recommended_by": "movietv.foryou",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "25425b6f82df",
+    "author": "Nick Paley",
+    "tmdb_id": 275139,
+    "quote": "When high school student Sonny Cooke wakes up in the hospital following a serious car accident, he makes a chilling discovery.",
+    "intent": "recommendation",
+    "same_title_works": 4
   }
 ]
