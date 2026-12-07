@@ -6750,6 +6750,15 @@
    ],
    "usd": 0.000614,
    "kind": "media_page_or_poster"
+  },
+  "8163f0a8c19309ae876a8a7c905e81e3b353a7dd829fe41849028631c7aa2e0e": {
+   "at": "2026-12-07T12:18:03.632Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-gangster-lady-and-the-nerd"
+   ],
+   "usd": 0.002435,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -6839,10 +6848,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 814,
-  "media": 518,
+  "shots": 815,
+  "media": 519,
   "added": 601,
-  "inbox": 248,
-  "usd": 2.825008
+  "inbox": 249,
+  "usd": 2.827443
  }
 }

@@ -80692,5 +80692,29 @@
     "format": "series",
     "tmdb_id": 63330,
     "intent": "recommendation"
+  },
+  {
+    "id": "the-gangster-lady-and-the-nerd",
+    "title": "The Gangster Lady and the Nerd",
+    "type": "anime",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Instagram comments on an anime video post — Named in the post caption and author comment as an anime.",
+    "recommended_by": "",
+    "ai_confidence": 0.91,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "8163f0a8c193",
+    "format": "series",
+    "quote": "Anime: The Gangster lady and the nerd"
   }
 ]
