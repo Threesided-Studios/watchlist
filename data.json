@@ -80413,5 +80413,35 @@
     "steam_appid": 2347440,
     "quote": "a medieval card strategy game with text quests",
     "intent": "reference"
+  },
+  {
+    "id": "mother-of-the-goddess-dormitory",
+    "title": "Mother of the Goddess' Dormitory",
+    "type": "anime",
+    "year": 2021,
+    "blurb": "Down-on-his-luck Koushi Nagumo wanders the streets unemployed, homeless and in search of his next meal.",
+    "summary": "Down-on-his-luck Koushi Nagumo wanders the streets unemployed, homeless and in search of his next meal. His fortunes improve after a chance meeting with a vivacious young woman whose proposition seemingly solves nearly all his problems. Thanks to her, Koushi enters the welcoming halls of a dormitory at a women’s college… only this particular assignment is no stuffy, sleepy affair. The Goddess’ Dormitory is known for housing the college’s most unruly students! If he wants to keep a roof over his head, Koushi must become the “Dormitory Mother” charged with maintaining order and good discipline. But doing his job and keeping his sanity are no small feat with characters as endearingly eccentric and untamable as these!",
+    "poster": "posters/mother-of-the-goddess-dormitory.jpg",
+    "link": "https://www.themoviedb.org/tv/103962",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Instagram Reel by boxtalksanime: “Anime that EXIST But You …” — Featured as an anime that exists; the Reel shows its series details.",
+    "recommended_by": "boxtalksanime",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "293344773bde",
+    "adult": true,
+    "format": "series",
+    "tmdb_id": 103962,
+    "availability": "HIDIVE",
+    "intent": "recommendation"
   }
 ]

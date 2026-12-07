@@ -6615,6 +6615,24 @@
    ],
    "usd": 0.000624,
    "kind": "article_or_post"
+  },
+  "add757773fe461fb1ea72b8cbf4671482abc02e490a90a616790f1a80a7198f7": {
+   "at": "2026-12-07T12:09:20.690Z",
+   "outcome": "parsed",
+   "ids": [
+    "immoral-guild"
+   ],
+   "usd": 0.000612,
+   "kind": "video"
+  },
+  "293344773bde8465c2e1e2320efec78eb43f001b4d9c64384c02912e8c3dea91": {
+   "at": "2026-12-07T12:09:20.455Z",
+   "outcome": "parsed",
+   "ids": [
+    "mother-of-the-goddess-dormitory"
+   ],
+   "usd": 0.000624,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -6704,10 +6722,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 799,
-  "media": 503,
-  "added": 592,
+  "shots": 801,
+  "media": 505,
+  "added": 593,
   "inbox": 248,
-  "usd": 2.815592
+  "usd": 2.816828
  }
 }
