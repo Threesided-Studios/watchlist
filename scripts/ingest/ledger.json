@@ -6633,6 +6633,123 @@
    ],
    "usd": 0.000624,
    "kind": "video"
+  },
+  "21162fad89b812a22899674761cbe9251cb9207c8603aa4624f88ffd21d86798": {
+   "at": "2026-12-07T12:14:05.202Z",
+   "outcome": "parsed",
+   "ids": [
+    "kampfer"
+   ],
+   "usd": 0.000619,
+   "kind": "media_page_or_poster"
+  },
+  "57e29242eb1c3412a38c3897931e3a5f1997fba78c04f6c13d171741a439fcc5": {
+   "at": "2026-12-07T12:14:05.175Z",
+   "outcome": "parsed",
+   "ids": [
+    "heaven-s-lost-property"
+   ],
+   "usd": 0.000606,
+   "kind": "media_page_or_poster"
+  },
+  "b4b61e528294aa4b2ac191decfd29b08922d1e07f85a532eaa7961d38ca5431f": {
+   "at": "2026-12-07T12:14:05.194Z",
+   "outcome": "parsed",
+   "ids": [
+    "demon-king-daimao"
+   ],
+   "usd": 0.000605,
+   "kind": "media_page_or_poster"
+  },
+  "924f00528b2460226ac1976e95543e1e43810290f94d030a71c4a4f70a8fcbda": {
+   "at": "2026-12-07T12:14:05.163Z",
+   "outcome": "parsed",
+   "ids": [
+    "freezing"
+   ],
+   "usd": 0.000648,
+   "kind": "media_page_or_poster"
+  },
+  "8fd8b98ca7a47cb33687446fd47bfed1497de6f644bfd9881bc70da6d50daa50": {
+   "at": "2026-12-07T12:14:09.202Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-fruit-of-grisaia"
+   ],
+   "usd": 0.000612,
+   "kind": "media_page_or_poster"
+  },
+  "e6a0a80b3a641f3b0123d66b1d8784f0ce2b4e443c25a3b3463265a2c9092763": {
+   "at": "2026-12-07T12:14:09.073Z",
+   "outcome": "parsed",
+   "ids": [
+    "mysterious-girlfriend-x"
+   ],
+   "usd": 0.000612,
+   "kind": "media_page_or_poster"
+  },
+  "d4678b02df4a9273e5ca1d770ce17676720a6f1ff722e1f8e1eb4038804e5724": {
+   "at": "2026-12-07T12:14:09.235Z",
+   "outcome": "parsed",
+   "ids": [
+    "sankarea-undying-love"
+   ],
+   "usd": 0.000668,
+   "kind": "media_page_or_poster"
+  },
+  "d909f86ce8d7ed442d9d2eca4fd4962ad8442e643f564c94d95b98c53c6e3fc0": {
+   "at": "2026-12-07T12:14:10.093Z",
+   "outcome": "parsed",
+   "ids": [
+    "kissxsis"
+   ],
+   "usd": 0.000609,
+   "kind": "media_page_or_poster"
+  },
+  "c40cd7b591f7684cce31b9e95e457620cd79ce93ba180a6c3547c099454ded6d": {
+   "at": "2026-12-07T12:14:12.673Z",
+   "outcome": "parsed",
+   "ids": [
+    "yamada-s-first-time-b-gata-h-kei"
+   ],
+   "usd": 0.000621,
+   "kind": "media_page_or_poster"
+  },
+  "28a46a91cf261ea2847e9f1b3fb58328379611a5ced7f2bd795a0fe9244d5009": {
+   "at": "2026-12-07T12:14:12.524Z",
+   "outcome": "parsed",
+   "ids": [
+    "golden-boy"
+   ],
+   "usd": 0.000612,
+   "kind": "media_page_or_poster"
+  },
+  "4e081ee9306fc3345e723ad319f9badc28c8272c65639e179b4d36aaed6a526a": {
+   "at": "2026-12-07T12:14:13.529Z",
+   "outcome": "parsed",
+   "ids": [
+    "gantz"
+   ],
+   "usd": 0.000692,
+   "kind": "media_page_or_poster"
+  },
+  "61b46f4171d7a29e19e7b0f0d0f338678249c27ec5b5156d7931bf4d7faf006e": {
+   "at": "2026-12-07T12:14:14.143Z",
+   "outcome": "parsed",
+   "ids": [
+    "rosario-vampire"
+   ],
+   "usd": 0.000662,
+   "kind": "media_page_or_poster"
+  },
+  "0259b0d2f17e2bf45a9639bc0f6f93ea1593ad21b0666d3a1fc766665ef4a449": {
+   "at": "2026-12-07T12:14:16.486Z",
+   "outcome": "parsed",
+   "ids": [
+    "my-wife-is-the-student-council-president"
+   ],
+   "usd": 0.000614,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -6722,10 +6839,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 801,
-  "media": 505,
-  "added": 593,
+  "shots": 814,
+  "media": 518,
+  "added": 601,
   "inbox": 248,
-  "usd": 2.816828
+  "usd": 2.825008
  }
 }
