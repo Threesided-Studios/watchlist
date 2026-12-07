@@ -80385,5 +80385,33 @@
     "screenshot": "ac7f36f34072",
     "tmdb_id": 11963,
     "intent": "recommendation"
+  },
+  {
+    "id": "the-feudal",
+    "title": "The Feudal",
+    "type": "game",
+    "year": null,
+    "blurb": "It is a card game in the medieval setting, where you play a role of a feudal, manage your settlement, protect it and help the peasants resolve their problems.",
+    "summary": "",
+    "poster": "posters/the-feudal.jpg",
+    "link": "https://store.steampowered.com/app/2347440/",
+    "status": "todo",
+    "tags": [
+      "Strategy",
+      "Card Game"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Reddit r/textadventures: “I'm making a medieval game where text quests unfold on the pages of an old book.” — The developer describes the game and shares a screenshot of its gameplay while seeking feedback.",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "880694d87369",
+    "steam_appid": 2347440,
+    "quote": "a medieval card strategy game with text quests",
+    "intent": "reference"
   }
 ]
