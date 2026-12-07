@@ -80716,5 +80716,39 @@
     "screenshot": "8163f0a8c193",
     "format": "series",
     "quote": "Anime: The Gangster lady and the nerd"
+  },
+  {
+    "id": "witchblade",
+    "title": "Witchblade",
+    "type": "anime",
+    "year": 2006,
+    "blurb": "Masane Amaha and her daughter Rihoko are on the run from a government child welfare agency that wants to take Rihoko away from her mother.",
+    "summary": "Masane Amaha and her daughter Rihoko are on the run from a government child welfare agency that wants to take Rihoko away from her mother. They are caught and Rihoko is taken away. Meanwhile, Masane is attacked by an advanced weapon that can disguise itself as a human being. When faced with the danger, a strange light emits from her wrist and she transforms into a powerful being. She becomes involved in a power struggle between powerful organizations, with her at the center of their attention because she holds the greatest power of them all, the legendary Witchblade.",
+    "poster": "posters/witchblade.jpg",
+    "link": "https://www.themoviedb.org/tv/20450",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Drama",
+      "Comedy",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-07",
+    "source": "screenshot",
+    "source_context": "Instagram @gonzoanime: “Throwback Thursday” post about Witchblade episode 16 — The post revisits episode 16 and describes its beach outing plot.",
+    "recommended_by": "gonzoanime",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "9794f9e158e8",
+    "format": "series",
+    "tmdb_id": 20450,
+    "quote": "Do you remember episode 16 of #Witchblade?",
+    "season_episode": "Episode 16",
+    "intent": "recommendation",
+    "same_title_works": 3
   }
 ]

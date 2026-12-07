@@ -6759,6 +6759,24 @@
    ],
    "usd": 0.002435,
    "kind": "video"
+  },
+  "74f8b06eee680011f91340c6e360e8cab452da65a542d7a6ddd01f57a8a77ae2": {
+   "at": "2026-12-07T12:29:49.949Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-exiled-heavy-knight-knows-how-to-game-the-system"
+   ],
+   "usd": 0.000663,
+   "kind": "video"
+  },
+  "9794f9e158e8ca1fbaa71e0b3100b953db7802fc36af6cb516c6c51d1263c34c": {
+   "at": "2026-12-07T12:29:50.200Z",
+   "outcome": "parsed",
+   "ids": [
+    "witchblade"
+   ],
+   "usd": 0.000706,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -6848,10 +6866,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 815,
-  "media": 519,
-  "added": 601,
+  "shots": 817,
+  "media": 521,
+  "added": 602,
   "inbox": 249,
-  "usd": 2.827443
+  "usd": 2.828812
  }
 }
