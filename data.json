@@ -73427,7 +73427,7 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/i-reincarnated-as-a-trash-demon.jpg",
     "link": "",
     "status": "todo",
     "tags": [
@@ -73447,7 +73447,8 @@
     "format": "series",
     "quote": "The greatest hero is betrayed and killed by his own apprentice, then reincarnates as the weakest demon alive.",
     "availability": "mochi.tv",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "dungeon-master",
@@ -74980,14 +74981,15 @@
     "tags": [],
     "summary": "",
     "blurb": "",
-    "poster": "",
+    "poster": "posters/gpt.jpg",
     "verdict": null,
-    "status": "inbox",
+    "status": "todo",
     "source": "screenshot",
     "link": "",
     "notes": "",
     "rating": null,
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "gpt-5-6-terra",
@@ -79056,7 +79058,7 @@
     "year": null,
     "blurb": "Designed with love, handcrafted by master artisan.",
     "summary": "Designed with love, handcrafted by master artisan. Shop Jeulia for engagement rings, wedding sets, designer rings, necklaces, earrings, bracelets & gifts at great price.",
-    "poster": "",
+    "poster": "posters/jeulia-hug-me-custom-heart-birthstone-otter-ring-with-star.jpg",
     "link": "https://jeulia.com/",
     "status": "todo",
     "tags": [],
@@ -79071,7 +79073,8 @@
     "match_ok": true,
     "screenshot": "04a16b557661",
     "author": "Jeulia",
-    "intent": "wishlist"
+    "intent": "wishlist",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "codeable",
@@ -79315,9 +79318,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/plotjack.jpg",
     "link": "https://plotjack.dev/",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79330,7 +79333,8 @@
     "match_ok": false,
     "screenshot": "02eab6f6361e",
     "quote": "He is an etiquette bat. He will chaperone you. He takes it very seriously.",
-    "intent": "in_progress"
+    "intent": "in_progress",
+    "art_via": "page preview"
   },
   {
     "id": "fire-bolt",
@@ -79438,9 +79442,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/google-business-profile.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79452,7 +79456,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "8dc2d23f2789",
-    "quote": "I would like to talk about Google Business Profile care."
+    "quote": "I would like to talk about Google Business Profile care.",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "1337x",
@@ -79485,9 +79490,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/1fichier.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79499,7 +79504,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "avito-ru",
@@ -79508,9 +79514,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/avito-ru.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79522,7 +79528,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "baidu-wangpan",
@@ -79584,9 +79591,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/ddos-guard.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79598,7 +79605,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "dhgate",
@@ -79631,9 +79639,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/douyin-mall.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79645,7 +79653,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "fire-video-player",
@@ -79678,9 +79687,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/fitgirl-repacks.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79692,7 +79701,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "flokinet",
@@ -79725,9 +79735,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/geniptv.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79739,7 +79749,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "hianime",
@@ -79842,9 +79853,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/magistv.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79856,7 +79867,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "megacloud",
@@ -79865,9 +79877,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/megacloud.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79879,7 +79891,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "mig-flash",
@@ -79888,7 +79901,7 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/mig-flash.jpg",
     "link": "https://duckduckgo.com/?q=Mig%20Flash%20Reddit",
     "status": "todo",
     "tags": [],
@@ -79902,7 +79915,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "myflixerz",
@@ -79958,9 +79972,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/private-layer.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79972,7 +79986,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "rapidgator",
@@ -79981,9 +79996,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/rapidgator.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79995,7 +80010,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "rutracker",
@@ -80004,9 +80020,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/rutracker.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -80018,7 +80034,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "savefrom",
@@ -80027,9 +80044,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/savefrom.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -80041,7 +80058,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "angel-beats",
@@ -80259,9 +80277,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/the-bourne-trilogy.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -80273,7 +80291,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "ac7f36f34072",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "argo",
