@@ -6901,6 +6901,24 @@
    ],
    "usd": 0.000467,
    "kind": "media_page_or_poster"
+  },
+  "0a0409f22362c8ae12646dbbcc6357a2489847100b26a039fc45a049167bf3fe": {
+   "at": "2026-12-08T18:37:00.334Z",
+   "outcome": "parsed",
+   "ids": [
+    "temtem-swarm"
+   ],
+   "usd": 0.000463,
+   "kind": "media_page_or_poster"
+  },
+  "9104f66d9a183ac3efbd30c028827d8cff45a6a548d4d172825c361e2c1cfd6c": {
+   "at": "2026-12-08T18:37:00.459Z",
+   "outcome": "parsed",
+   "ids": [
+    "cairn"
+   ],
+   "usd": 0.000474,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -6990,10 +7008,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 831,
-  "media": 535,
-  "added": 610,
+  "shots": 833,
+  "media": 537,
+  "added": 612,
   "inbox": 251,
-  "usd": 2.917779
+  "usd": 2.918716
  }
 }
