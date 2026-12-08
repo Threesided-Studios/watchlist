@@ -6937,6 +6937,16 @@
    ],
    "usd": 0.000472,
    "kind": "media_page_or_poster"
+  },
+  "b7689fa53a2dd47e859cb64d6064ea08eb487d506ecd2044a20a744d6400556a": {
+   "at": "2026-12-08T18:46:50.085Z",
+   "outcome": "parsed",
+   "ids": [
+    "15-exciting-nintendo-switch-2-games-coming-early-2027",
+    "grave-season"
+   ],
+   "usd": 0.002744,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7026,10 +7036,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 835,
-  "media": 539,
-  "added": 614,
+  "shots": 836,
+  "media": 540,
+  "added": 616,
   "inbox": 251,
-  "usd": 2.919648
+  "usd": 2.922392
  }
 }
