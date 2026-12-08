@@ -6874,6 +6874,15 @@
    ],
    "usd": 0.000707,
    "kind": "article_or_post"
+  },
+  "e3c242cffb995974cc6a2345dcb18ce5c696437bacd1a766fb5d8eac9fee2a43": {
+   "at": "2026-12-08T03:57:40.760Z",
+   "outcome": "parsed",
+   "ids": [
+    "final-girl-weekend"
+   ],
+   "usd": 0.002705,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -6963,10 +6972,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 828,
-  "media": 532,
+  "shots": 829,
+  "media": 533,
   "added": 609,
-  "inbox": 250,
-  "usd": 2.914148
+  "inbox": 251,
+  "usd": 2.916853
  }
 }

@@ -81319,5 +81319,33 @@
     "language": "Python",
     "license": "AGPL-3.0",
     "pushed": "2026-12-05"
+  },
+  {
+    "id": "final-girl-weekend",
+    "title": "Final Girl Weekend",
+    "type": "book",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "",
+    "status": "inbox",
+    "tags": [
+      "Horror",
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-08",
+    "source": "screenshot",
+    "source_context": "Plotjack · Book Five · After Dark — The page offers options to continue reading or open the book.",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "e3c242cffb99",
+    "adult": true,
+    "quote": "A summer camp closing for the season, seven grown-up counselors, one masked handyman who wants a good review, and a deck of cards that decides who goes and how.",
+    "intent": "in_progress"
   }
 ]
