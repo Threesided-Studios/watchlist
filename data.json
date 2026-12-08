@@ -81347,5 +81347,32 @@
     "adult": true,
     "quote": "A summer camp closing for the season, seven grown-up counselors, one masked handyman who wants a good review, and a deck of cards that decides who goes and how.",
     "intent": "in_progress"
+  },
+  {
+    "id": "aliens-fireteam-elite-2",
+    "title": "Aliens: Fireteam Elite 2",
+    "type": "game",
+    "year": 2026,
+    "blurb": "This is a fight for survival. Xenomorphs swarm in overwhelming numbers. Every room could be your last.",
+    "summary": "",
+    "poster": "posters/aliens-fireteam-elite-2.jpg",
+    "link": "https://store.steampowered.com/app/3448650/",
+    "status": "todo",
+    "tags": [
+      "Action"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-08",
+    "source": "screenshot",
+    "source_context": "",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "b79d278ad4e9",
+    "steam_appid": 3448650,
+    "availability": "Switch 2",
+    "intent": "wishlist"
   }
 ]
