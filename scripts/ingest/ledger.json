@@ -6919,6 +6919,24 @@
    ],
    "usd": 0.000474,
    "kind": "video"
+  },
+  "f470bb1c5e4ad38c2a6fff65e7526d4667804d5cf51336f1325a640366b36588": {
+   "at": "2026-12-08T18:41:48.519Z",
+   "outcome": "parsed",
+   "ids": [
+    "muramasa-revenant-blades"
+   ],
+   "usd": 0.00046,
+   "kind": "video"
+  },
+  "c3a4bcae3f85e9ba142228f023c954eb59f3e20a1f5283479877b7c2d92a4b5b": {
+   "at": "2026-12-08T18:41:48.545Z",
+   "outcome": "parsed",
+   "ids": [
+    "yu-gi-oh-tag-force-gx"
+   ],
+   "usd": 0.000472,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -7008,10 +7026,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 833,
-  "media": 537,
-  "added": 612,
+  "shots": 835,
+  "media": 539,
+  "added": 614,
   "inbox": 251,
-  "usd": 2.918716
+  "usd": 2.919648
  }
 }
