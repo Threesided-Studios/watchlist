@@ -81527,5 +81527,28 @@
     "art_via": "Steam",
     "availability": "Nintendo Switch 2 & Nintendo Switch",
     "intent": "reference"
+  },
+  {
+    "id": "snailboop",
+    "title": "Snailboop",
+    "type": "software",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-09",
+    "source": "screenshot",
+    "source_context": "Snailboop lesson-selection screen — Named app shown on its start screen.",
+    "recommended_by": "",
+    "ai_confidence": 0.91,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "bb107d936f68",
+    "quote": "Tap Go, or pick a lesson."
   }
 ]

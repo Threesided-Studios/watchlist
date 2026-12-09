@@ -6947,6 +6947,15 @@
    ],
    "usd": 0.002744,
    "kind": "video"
+  },
+  "bb107d936f6841228c90a0962705eeba5b45adfa06ba5174bdaa949136af3730": {
+   "at": "2026-12-09T09:03:08.858Z",
+   "outcome": "parsed",
+   "ids": [
+    "snailboop"
+   ],
+   "usd": 0.003008,
+   "kind": "system_or_app_ui"
   }
  },
  "dismissed": [
@@ -7036,10 +7045,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 836,
-  "media": 540,
+  "shots": 837,
+  "media": 541,
   "added": 616,
-  "inbox": 251,
-  "usd": 2.922392
+  "inbox": 252,
+  "usd": 2.9254
  }
 }
