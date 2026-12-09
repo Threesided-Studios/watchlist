@@ -81550,5 +81550,30 @@
     "match_ok": false,
     "screenshot": "bb107d936f68",
     "quote": "Tap Go, or pick a lesson."
+  },
+  {
+    "id": "snailboop-2",
+    "title": "Snailboop",
+    "type": "game",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "",
+    "status": "inbox",
+    "tags": [
+      "Children",
+      "Educational"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-09",
+    "source": "screenshot",
+    "source_context": "Snailboop start screen",
+    "recommended_by": "",
+    "ai_confidence": 0.91,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "d03cdf87817a"
   }
 ]
