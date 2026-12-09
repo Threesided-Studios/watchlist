@@ -6965,6 +6965,15 @@
    ],
    "usd": 0.000463,
    "kind": "system_or_app_ui"
+  },
+  "7e6444a1444bc772964726157d093f5c396ce88385fc6b5bc8cad4935af20b9a": {
+   "at": "2026-12-09T14:17:27.043Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-excavation-of-hob-s-barrow"
+   ],
+   "usd": 0.011312,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7054,10 +7063,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 838,
-  "media": 542,
+  "shots": 839,
+  "media": 543,
   "added": 616,
   "inbox": 253,
-  "usd": 2.925863
+  "usd": 2.937175
  }
 }
