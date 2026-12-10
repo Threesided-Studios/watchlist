@@ -6981,6 +6981,33 @@
    "ids": [],
    "usd": 0.007236,
    "kind": "video"
+  },
+  "242e73bc6d46287080341c44a834a0c6481d6692ba130a94b7cba7b0a50448d2": {
+   "at": "2026-12-10T10:19:23.025Z",
+   "outcome": "parsed",
+   "ids": [
+    "christmas-lights-at-742-barnegat-bay-street"
+   ],
+   "usd": 0.000482,
+   "kind": "video"
+  },
+  "26a68c60b036605c1a3e8152acda8a7687b976320359d30afdb6ede7310d3edb": {
+   "at": "2026-12-10T10:19:23.020Z",
+   "outcome": "parsed",
+   "ids": [
+    "(pending)"
+   ],
+   "usd": 0.000468,
+   "kind": "video"
+  },
+  "c981a3b2af88a6664422b28172755f443794ff1909a9cf86bee1390ae1538d29": {
+   "at": "2026-12-10T10:19:23.006Z",
+   "outcome": "parsed",
+   "ids": [
+    "rosallie-le-french-cafe"
+   ],
+   "usd": 0.00047,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7070,10 +7097,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 840,
-  "media": 544,
-  "added": 616,
+  "shots": 843,
+  "media": 547,
+  "added": 618,
   "inbox": 253,
-  "usd": 2.944411
+  "usd": 2.945831
  }
 }
