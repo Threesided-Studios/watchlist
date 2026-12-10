@@ -81713,5 +81713,27 @@
     "quote": "Underkeep is one of my personal favorites on this list.",
     "availability": "PC",
     "intent": "recommendation"
+  },
+  {
+    "id": "d-and-d-cards",
+    "title": "D&D Cards",
+    "type": "software",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "https://dndcards.com/",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-10",
+    "source": "screenshot",
+    "source_context": "dndcards.com: Demo Deck page — The site is being used to manage a deck.",
+    "recommended_by": "",
+    "ai_confidence": 0.91,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "5c8f5ef11663"
   }
 ]
