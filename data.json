@@ -81630,5 +81630,60 @@
     "quote": "Comfy, cozy & festive vibes all...",
     "location": "Las Vegas, Nevada",
     "intent": "wishlist"
+  },
+  {
+    "id": "the-best-turn-based-rpgs-and-strategy-games-of-2026-goty",
+    "title": "The Best Turn-Based RPGs And Strategy Games Of 2026 - GOTY",
+    "type": "video",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.youtube.com/results?search_query=The%20Best%20Turn-Based%20RPGs%20And%20Strategy%20Games%20Of%202026%20-%20GOTY%20TurnBasedLovers",
+    "status": "todo",
+    "tags": [
+      "Video Games"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-10",
+    "source": "screenshot",
+    "source_context": "YouTube: “The Best Turn-Based RPGs And Strategy Games Of 2026 - GOTY” by @TurnBasedLovers — Video about turn-based RPGs and strategy games.",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "3330b34d3f42",
+    "author": "TurnBasedLovers",
+    "availability": "YouTube",
+    "intent": "recommendation"
+  },
+  {
+    "id": "ledgerbound",
+    "title": "Ledgerbound",
+    "type": "game",
+    "year": 2026,
+    "blurb": "Deny an insurance claim, save the world. Ledgerbound is a hilarious, narrative-driven tactical RPG/dating sim filled with all your favorite epic fantasy activities: battling evil enemies, filling out paperwork, rescuing your company from financial ruin, pursuing HR-approved relationships, and more!",
+    "summary": "",
+    "poster": "posters/ledgerbound.jpg",
+    "link": "https://store.steampowered.com/app/3315060/",
+    "status": "todo",
+    "tags": [
+      "tactical RPG"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-10",
+    "source": "screenshot",
+    "source_context": "YouTube: “The Best Turn-Based RPGs And Strategy Games Of 2026 - GOTY” by @TurnBasedLovers — The video discusses Ledgerbound and says to put it near the top of your list to try.",
+    "recommended_by": "TurnBasedLovers",
+    "ai_confidence": 0.98,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "3330b34d3f42",
+    "steam_appid": 3315060,
+    "quote": "If it did, I'd put it near the top of your list to try.",
+    "availability": "PC, Mac",
+    "intent": "recommendation"
   }
 ]

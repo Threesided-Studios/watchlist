@@ -7008,6 +7008,32 @@
    ],
    "usd": 0.00047,
    "kind": "video"
+  },
+  "3330b34d3f42492df458dbcc5261a7e343ea91bee832b2cd43c36481b96c7681": {
+   "at": "2026-12-10T10:39:30.531Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-best-turn-based-rpgs-and-strategy-games-of-2026-goty",
+    "ledgerbound"
+   ],
+   "usd": 0.000546,
+   "kind": "video"
+  },
+  "c70fe24518b38dcc6a0e21f5a7cec6733ef2452842f5cd31aa16761026fac3ba": {
+   "at": "2026-12-10T10:39:30.407Z",
+   "outcome": "parsed",
+   "ids": [
+    "monster-hunter-stories-3-twisted-reflection"
+   ],
+   "usd": 0.000466,
+   "kind": "video"
+  },
+  "c19fb3e7347308c46c6ba38f8cb784c41ecdbef8078b98576ec7a4bf8b28e117": {
+   "at": "2026-12-10T10:39:30.207Z",
+   "outcome": "no-titles",
+   "ids": [],
+   "usd": 0.00821,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7097,10 +7123,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 843,
-  "media": 547,
-  "added": 618,
+  "shots": 846,
+  "media": 550,
+  "added": 620,
   "inbox": 253,
-  "usd": 2.945831
+  "usd": 2.955053
  }
 }
