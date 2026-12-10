@@ -81735,5 +81735,28 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "5c8f5ef11663"
+  },
+  {
+    "id": "plotjack-after-dark",
+    "title": "Plotjack: After Dark",
+    "type": "game",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-10",
+    "source": "screenshot",
+    "source_context": "Plotjack: After Dark game screen",
+    "recommended_by": "",
+    "ai_confidence": 0.98,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "97f6b5867e01",
+    "intent": "in_progress"
   }
 ]

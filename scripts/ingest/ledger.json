@@ -7062,6 +7062,15 @@
    ],
    "usd": 0.00436,
    "kind": "software_or_repo"
+  },
+  "97f6b5867e014150d6f34c72fb767ee6f0f1d56603cb576c73138d4da6cf6c53": {
+   "at": "2026-12-10T20:30:21.894Z",
+   "outcome": "parsed",
+   "ids": [
+    "plotjack-after-dark"
+   ],
+   "usd": 0.000455,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -7151,10 +7160,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 849,
-  "media": 553,
+  "shots": 850,
+  "media": 554,
   "added": 621,
-  "inbox": 254,
-  "usd": 2.960485
+  "inbox": 255,
+  "usd": 2.96094
  }
 }
