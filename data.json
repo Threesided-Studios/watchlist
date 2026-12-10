@@ -81685,5 +81685,33 @@
     "quote": "If it did, I'd put it near the top of your list to try.",
     "availability": "PC, Mac",
     "intent": "recommendation"
+  },
+  {
+    "id": "underkeep",
+    "title": "Underkeep",
+    "type": "game",
+    "year": 2026,
+    "blurb": "Explore a dangerous fantasy world in this role-playing dungeon crawler with tactical, turn-based combat. Assemble a party of adventurers, upgrade your gear, and explore a fully handcrafted world.",
+    "summary": "",
+    "poster": "posters/underkeep.jpg",
+    "link": "https://store.steampowered.com/app/2411200/",
+    "status": "todo",
+    "tags": [
+      "RPG"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-10",
+    "source": "screenshot",
+    "source_context": "YouTube video: “The Best Turn-Based RPGs And Strategy Games Of 2026 - GOTY” by @TurnBasedLovers — Shown in gameplay and called one of the creator’s personal favorites on the list.",
+    "recommended_by": "TurnBasedLovers",
+    "ai_confidence": 0.98,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "61f9e69eca37",
+    "steam_appid": 2411200,
+    "quote": "Underkeep is one of my personal favorites on this list.",
+    "availability": "PC",
+    "intent": "recommendation"
   }
 ]
