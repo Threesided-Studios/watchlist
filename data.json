@@ -81898,5 +81898,29 @@
     "map_url": "https://www.google.com/maps/search/Shall%20We%20Play%2C%20North%20Vegas",
     "lat": 36.2899026,
     "lon": -115.1321026
+  },
+  {
+    "id": "you-re-my-little-latke",
+    "title": "You're My Little Latke",
+    "type": "book",
+    "year": 2021,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "https://openlibrary.org/works/OL25483659W",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-11",
+    "source": "screenshot",
+    "source_context": "",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "OpenLibrary",
+    "match_ok": true,
+    "screenshot": "3fddd6fdc3bb",
+    "author": "Natalie Marshall",
+    "intent": "reference"
   }
 ]
