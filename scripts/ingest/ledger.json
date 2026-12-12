@@ -7121,6 +7121,15 @@
    ],
    "usd": 0.000625,
    "kind": "video"
+  },
+  "2721c527d34c53a9bf20e63f191976f7f76b42ecb540f1a64c624e6fdc7deee1": {
+   "at": "2026-12-12T12:36:37.595Z",
+   "outcome": "parsed",
+   "ids": [
+    "no-longer-allowed-in-another-world"
+   ],
+   "usd": 0.010942,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7210,10 +7219,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 855,
-  "media": 559,
+  "shots": 856,
+  "media": 560,
   "added": 629,
   "inbox": 256,
-  "usd": 2.980903
+  "usd": 2.991845
  }
 }
