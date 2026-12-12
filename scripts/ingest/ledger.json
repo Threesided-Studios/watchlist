@@ -7103,6 +7103,24 @@
    ],
    "usd": 0.000624,
    "kind": "video"
+  },
+  "fe9b5df9e164ac0bca20755a7d2f8f1a54bd619298dd81d49c2bd9aa2f222c4b": {
+   "at": "2026-12-12T11:51:53.626Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-eternal-life-of-goldman"
+   ],
+   "usd": 0.000613,
+   "kind": "video"
+  },
+  "3db0c01c938cf350bd80769d1a2a5d49270cfc02a0ebe306ed74fbfcc0b84192": {
+   "at": "2026-12-12T11:51:53.494Z",
+   "outcome": "parsed",
+   "ids": [
+    "sharky-s-woodfired-mexican-grill"
+   ],
+   "usd": 0.000625,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7192,10 +7210,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 853,
-  "media": 557,
-  "added": 627,
+  "shots": 855,
+  "media": 559,
+  "added": 629,
   "inbox": 256,
-  "usd": 2.979665
+  "usd": 2.980903
  }
 }
