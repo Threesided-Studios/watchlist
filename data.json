@@ -81922,5 +81922,30 @@
     "screenshot": "3fddd6fdc3bb",
     "author": "Natalie Marshall",
     "intent": "reference"
+  },
+  {
+    "id": "significant-other-kitchen-and-cocktails",
+    "title": "Significant Other Kitchen & Cocktails",
+    "type": "place",
+    "year": null,
+    "blurb": "Las Vegas, Nevada",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.google.com/maps/search/Significant%20Other%20Kitchen%20%26%20Cocktails%2C%20Las%20Vegas%2C%20Nevada",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-12",
+    "source": "screenshot",
+    "source_context": "TikTok: “New Local Restaurant Alert Significant Other Kitchen & Cocktails | Las Vegas Restaurant” — The reviewer says they would return and order the same dinner.",
+    "recommended_by": "Foodie Dhillon",
+    "ai_confidence": 0.99,
+    "enriched_via": "Nominatim",
+    "match_ok": false,
+    "screenshot": "9207930002d5",
+    "quote": "I’d go back to Significant Other and order the exact same dinner. Every dish.",
+    "location": "Las Vegas, Nevada",
+    "intent": "recommendation"
   }
 ]
