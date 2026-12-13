@@ -82216,5 +82216,34 @@
     "availability": "Castle app",
     "price": "Free",
     "intent": "recommendation"
+  },
+  {
+    "id": "shimoneta-a-boring-world-where-the-concept-of-dirty-jokes-doesn-t-exist",
+    "title": "SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn't Exist",
+    "type": "anime",
+    "year": 2015,
+    "blurb": "Sixteen years after the \"Law for Public Order and Morals in Healthy Child-Raising\" banned coarse language in the country, Tanukichi Okuma enrolls in the country's leading elite public morals school and is soon invited into the Anti-Societal Organization (SOX) by its founder, Ayame Kajou.",
+    "summary": "Sixteen years after the \"Law for Public Order and Morals in Healthy Child-Raising\" banned coarse language in the country, Tanukichi Okuma enrolls in the country's leading elite public morals school and is soon invited into the Anti-Societal Organization (SOX) by its founder, Ayame Kajou. As a member blackmailed into joining by Ayame, Tanukichi ends up taking part in obscene acts of terrorism against the talented student council president Anna (for whom Tanukichi has a crush on).",
+    "poster": "posters/shimoneta-a-boring-world-where-the-concept-of-dirty-jokes-doesn-t-exist.jpg",
+    "link": "https://www.themoviedb.org/tv/63323",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram anime clip comments — Comment identifies the anime in the clip.",
+    "recommended_by": "anime_day_senpai",
+    "ai_confidence": 0.96,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "2cdb0c2612dc",
+    "format": "series",
+    "tmdb_id": 63323,
+    "availability": "Prime Video, Crunchyroll",
+    "intent": "reference"
   }
 ]
