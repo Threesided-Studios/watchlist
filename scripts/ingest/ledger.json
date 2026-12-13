@@ -7241,6 +7241,24 @@
    ],
    "usd": 0.000717,
    "kind": "video"
+  },
+  "66a3395575f8ad3b8ae7066f97eb2d2cd748abd6c0624afbfd92d80b30981273": {
+   "at": "2026-12-13T09:53:43.194Z",
+   "outcome": "parsed",
+   "ids": [
+    "unnamed-memory"
+   ],
+   "usd": 0.010672,
+   "kind": "recommendation_thread"
+  },
+  "6299a297c36bcd836afaceb57424a3769383969e759e871285cab4c45aac02b5": {
+   "at": "2026-12-13T09:53:43.259Z",
+   "outcome": "parsed",
+   "ids": [
+    "don-t-move"
+   ],
+   "usd": 0.000711,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -7330,10 +7348,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 869,
-  "media": 572,
-  "added": 638,
+  "shots": 871,
+  "media": 574,
+  "added": 640,
   "inbox": 256,
-  "usd": 3.054111
+  "usd": 3.065494
  }
 }
