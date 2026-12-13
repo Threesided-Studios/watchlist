@@ -7139,6 +7139,15 @@
    ],
    "usd": 0.000636,
    "kind": "video"
+  },
+  "8e11b9a4415d8ed16800c743502888fa3f77926e16176152bee901fbe2d04417": {
+   "at": "2026-12-13T09:12:36.716Z",
+   "outcome": "parsed",
+   "ids": [
+    "reign-of-the-seven-spellblades"
+   ],
+   "usd": 0.000627,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7228,10 +7237,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 857,
-  "media": 561,
-  "added": 630,
+  "shots": 858,
+  "media": 562,
+  "added": 631,
   "inbox": 256,
-  "usd": 2.992481
+  "usd": 2.993108
  }
 }

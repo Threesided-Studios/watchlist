@@ -82024,5 +82024,37 @@
     "quote": "Looking for a new place to eat in Las Vegas? Meet Wise Ox Butcher & Deli at UnCommons!",
     "location": "UnCommons, Las Vegas",
     "intent": "recommendation"
+  },
+  {
+    "id": "reign-of-the-seven-spellblades",
+    "title": "Reign of the Seven Spellblades",
+    "type": "anime",
+    "year": 2023,
+    "blurb": "It’s springtime at Kimberly Magic Academy, and new students are beginning their first year.",
+    "summary": "It’s springtime at Kimberly Magic Academy, and new students are beginning their first year. Among them are a skilled and studious boy, Oliver, and a headstrong samurai girl, Nanao. They soon form a unique bond in the halls of Kimberly, but this picturesque school isn’t what it seems. Dark secrets and endless danger lurk behind every corner. Can these wizards make it to graduation alive?!",
+    "poster": "posters/reign-of-the-seven-spellblades.jpg",
+    "link": "https://www.themoviedb.org/tv/153337",
+    "status": "todo",
+    "tags": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram Reels: boxtalksanime, “Anime where the MC Acts Weak but is …” — Featured anime in the Reel; shown with action, fantasy, and school genres.",
+    "recommended_by": "boxtalksanime",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "8e11b9a4415d",
+    "format": "series",
+    "tmdb_id": 153337,
+    "availability": "Crunchyroll",
+    "intent": "recommendation"
   }
 ]
