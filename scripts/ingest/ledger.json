@@ -7164,6 +7164,33 @@
    ],
    "usd": 0.011844,
    "kind": "recommendation_thread"
+  },
+  "d84441b86af384907d00a5626bc496286f996e2c6f095859eeb54eaa904ce80d": {
+   "at": "2026-12-13T09:37:14.010Z",
+   "outcome": "parsed",
+   "ids": [
+    "magical-girl-site"
+   ],
+   "usd": 0.000617,
+   "kind": "video"
+  },
+  "f8ded17acd9ba60a59b6e9a87d3af094e8a5174b2050c45b6e2700a6f6b34c4b": {
+   "at": "2026-12-13T09:37:13.936Z",
+   "outcome": "parsed",
+   "ids": [
+    "happy-sugar-life"
+   ],
+   "usd": 0.000614,
+   "kind": "video"
+  },
+  "241eb6d38eaad46c33d85cc94e36ca479dabe0668641888cd5ee9fd6bbf0f256": {
+   "at": "2026-12-13T09:37:14.033Z",
+   "outcome": "parsed",
+   "ids": [
+    "school-live"
+   ],
+   "usd": 0.000703,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7253,10 +7280,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 860,
-  "media": 564,
-  "added": 632,
+  "shots": 863,
+  "media": 567,
+  "added": 635,
   "inbox": 256,
-  "usd": 3.015161
+  "usd": 3.017095
  }
 }
