@@ -7332,6 +7332,15 @@
    ],
    "usd": 0.01227,
    "kind": "video"
+  },
+  "4177744c75bea42bc700a11038b167e4aec715f1a6de2ad738fefd047545a7d7": {
+   "at": "2026-12-13T10:47:29.363Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-woman-in-the-house-across-the-street-from-the-girl-in-the-window"
+   ],
+   "usd": 0.010821,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7421,10 +7430,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 879,
-  "media": 582,
-  "added": 649,
+  "shots": 880,
+  "media": 583,
+  "added": 650,
   "inbox": 256,
-  "usd": 3.135389
+  "usd": 3.14621
  }
 }

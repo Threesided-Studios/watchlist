@@ -82605,5 +82605,35 @@
     "format": "series",
     "art_via": "AniList",
     "intent": "recommendation"
+  },
+  {
+    "id": "the-woman-in-the-house-across-the-street-from-the-girl-in-the-window",
+    "title": "The Woman in the House Across the Street from the Girl in the Window",
+    "type": "show",
+    "year": 2022,
+    "blurb": "For Anna, every day is the same.",
+    "summary": "For Anna, every day is the same. She sits with her wine, staring out the window, watching life go by without her. But when a handsome neighbor moves in across the street, Anna starts to see a light at the end of the tunnel. That is until she witnesses a gruesome murder… Or did she?",
+    "poster": "posters/the-woman-in-the-house-across-the-street-from-the-girl-in-the-window.jpg",
+    "link": "https://www.themoviedb.org/tv/111838",
+    "status": "todo",
+    "tags": [
+      "Mystery",
+      "Crime",
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram post by interestingg_movies, comments — Commenter says it is very good.",
+    "recommended_by": "golfking64",
+    "ai_confidence": 0.94,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "4177744c75be",
+    "tmdb_id": 111838,
+    "quote": "SOOOOO GOOD!!!!",
+    "availability": "Netflix",
+    "intent": "recommendation"
   }
 ]
