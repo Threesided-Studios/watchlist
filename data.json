@@ -82184,5 +82184,37 @@
     "availability": "HIDIVE",
     "intent": "recommendation",
     "same_title_works": 2
+  },
+  {
+    "id": "along-with-the-gods-the-last-49-days",
+    "title": "Along with the Gods: The Last 49 Days",
+    "type": "movie",
+    "year": 2018,
+    "blurb": "As the deceased soul Ja-hong and his three afterlife guardians prepare for their remaining trials for reincarnation, the guardians soon come face to face with the truth of their tragic time on Earth 1,000 years earlier.",
+    "summary": "As the deceased soul Ja-hong and his three afterlife guardians prepare for their remaining trials for reincarnation, the guardians soon come face to face with the truth of their tragic time on Earth 1,000 years earlier.",
+    "poster": "posters/along-with-the-gods-the-last-49-days.jpg",
+    "link": "https://www.themoviedb.org/movie/518068",
+    "status": "todo",
+    "tags": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Thriller"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram comments on a post by fixx.ol — Comment says to watch it on the Castle app.",
+    "recommended_by": "s_chahal_90",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "d8f40b866fce",
+    "tmdb_id": 518068,
+    "quote": "watch Along with the Gods: The Last 49 Days k drama on castle app free",
+    "availability": "Castle app",
+    "price": "Free",
+    "intent": "recommendation"
   }
 ]

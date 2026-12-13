@@ -7191,6 +7191,15 @@
    ],
    "usd": 0.000703,
    "kind": "video"
+  },
+  "d8f40b866fcef251657cb3769e33416ef9a02ec9d71329c50c9e11ba1902084a": {
+   "at": "2026-12-13T09:40:49.890Z",
+   "outcome": "parsed",
+   "ids": [
+    "along-with-the-gods-the-last-49-days"
+   ],
+   "usd": 0.011962,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7280,10 +7289,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 863,
-  "media": 567,
-  "added": 635,
+  "shots": 864,
+  "media": 568,
+  "added": 636,
   "inbox": 256,
-  "usd": 3.017095
+  "usd": 3.029057
  }
 }
