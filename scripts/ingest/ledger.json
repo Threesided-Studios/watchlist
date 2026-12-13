@@ -7314,6 +7314,24 @@
    ],
    "usd": 0.000677,
    "kind": "video"
+  },
+  "b1f4ffe4f87b2ae06713ff26a9b39098634063587173700c01a8dce83084c123": {
+   "at": "2026-12-13T10:43:24.381Z",
+   "outcome": "parsed",
+   "ids": [
+    "spare-me-great-lord"
+   ],
+   "usd": 0.010872,
+   "kind": "recommendation_thread"
+  },
+  "0a6c228f4e696fe1afe969d851b7941dc25810c311405aa1084585e4dd95c952": {
+   "at": "2026-12-13T10:43:24.538Z",
+   "outcome": "parsed",
+   "ids": [
+    "muramata-san-no-aijou"
+   ],
+   "usd": 0.01227,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7403,10 +7421,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 877,
-  "media": 580,
-  "added": 647,
+  "shots": 879,
+  "media": 582,
+  "added": 649,
   "inbox": 256,
-  "usd": 3.112247
+  "usd": 3.135389
  }
 }
