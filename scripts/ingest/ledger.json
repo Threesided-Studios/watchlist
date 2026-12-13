@@ -7148,6 +7148,22 @@
    ],
    "usd": 0.000627,
    "kind": "video"
+  },
+  "8cb84d8b073a4dcf06e19d493bc73c8e10ad8358b5041b6e8205282da8bf1252": {
+   "at": "2026-12-13T09:29:50.055Z",
+   "outcome": "no-titles",
+   "ids": [],
+   "usd": 0.010209,
+   "kind": "video"
+  },
+  "ab2b63a0140eb303c88c377c141a4b95060c649b27a80c3065c678ee06d9030a": {
+   "at": "2026-12-13T09:29:50.028Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-daily-life-of-a-middle-aged-online-shopper-in-another-world"
+   ],
+   "usd": 0.011844,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7237,10 +7253,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 858,
-  "media": 562,
-  "added": 631,
+  "shots": 860,
+  "media": 564,
+  "added": 632,
   "inbox": 256,
-  "usd": 2.993108
+  "usd": 3.015161
  }
 }

@@ -82056,5 +82056,39 @@
     "tmdb_id": 153337,
     "availability": "Crunchyroll",
     "intent": "recommendation"
+  },
+  {
+    "id": "the-daily-life-of-a-middle-aged-online-shopper-in-another-world",
+    "title": "The Daily Life of a Middle-Aged Online Shopper in Another World",
+    "type": "anime",
+    "year": 2025,
+    "blurb": "Kenichi Hamada is just a regular, middle-aged man working as an illustrator in Japan.",
+    "summary": "Kenichi Hamada is just a regular, middle-aged man working as an illustrator in Japan. One day, he is transported to another world and wakes to find himself in the middle of a dangerous forest filled with ravenous monsters. He quickly discovers a massive online shopping site that can deliver him exactly what he needs. Join Kenichi on his search for relaxation in a new world!",
+    "poster": "posters/the-daily-life-of-a-middle-aged-online-shopper-in-another-world.jpg",
+    "link": "https://www.themoviedb.org/tv/261745",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy",
+      "Drama"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram anime clip comments — The post author identifies the anime shown in the clip.",
+    "recommended_by": "anime_day_senpai",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "ab2b63a0140e",
+    "format": "series",
+    "tmdb_id": 261745,
+    "quote": "I liked this anime because it was realistic",
+    "availability": "Prime Video",
+    "intent": "wishlist"
   }
 ]
