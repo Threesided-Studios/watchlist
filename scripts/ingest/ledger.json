@@ -7296,6 +7296,24 @@
    ],
    "usd": 0.010901,
    "kind": "video"
+  },
+  "9d1acf44f51078ab2cabfc3b12a0cd6ce2c175b0d78a2d8577cb9984d731360c": {
+   "at": "2026-12-13T10:37:59.983Z",
+   "outcome": "parsed",
+   "ids": [
+    "myriad-colors-phantom-world"
+   ],
+   "usd": 0.0117,
+   "kind": "recommendation_thread"
+  },
+  "482388205b220cc76cad7450dd2047d3e63d2faf375fc5129281627926a3d73e": {
+   "at": "2026-12-13T10:37:59.836Z",
+   "outcome": "parsed",
+   "ids": [
+    "beyond-a-reasonable-doubt"
+   ],
+   "usd": 0.000677,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7385,10 +7403,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 875,
-  "media": 578,
-  "added": 645,
+  "shots": 877,
+  "media": 580,
+  "added": 647,
   "inbox": 256,
-  "usd": 3.09987
+  "usd": 3.112247
  }
 }
