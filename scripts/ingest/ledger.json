@@ -7278,6 +7278,24 @@
    ],
    "usd": 0.011863,
    "kind": "video"
+  },
+  "1439d4c5dcb88a0abdd30af859e945d61a4bad4007559dba4de56ac3b465edf3": {
+   "at": "2026-12-13T10:28:35.176Z",
+   "outcome": "parsed",
+   "ids": [
+    "expelled-from-paradise"
+   ],
+   "usd": 0.010852,
+   "kind": "recommendation_thread"
+  },
+  "5f38e8dcc34be6ec40c00910a5f62cb11aea06e90c1d3aa31263f66ddb661132": {
+   "at": "2026-12-13T10:28:35.225Z",
+   "outcome": "parsed",
+   "ids": [
+    "uq-holder"
+   ],
+   "usd": 0.010901,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7367,10 +7385,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 873,
-  "media": 576,
-  "added": 643,
+  "shots": 875,
+  "media": 578,
+  "added": 645,
   "inbox": 256,
-  "usd": 3.078117
+  "usd": 3.09987
  }
 }
