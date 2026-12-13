@@ -82367,5 +82367,61 @@
     "season_episode": "S1E8",
     "intent": "reference",
     "same_title_works": 4
+  },
+  {
+    "id": "stuart-fails-to-save-the-universe",
+    "title": "Stuart Fails to Save the Universe",
+    "type": "show",
+    "year": 2026,
+    "blurb": "After accidentally creating a new multiverse, comic book store owner Stuart Bloom must locate a quantum-interference device to restore reality.",
+    "summary": "After accidentally creating a new multiverse, comic book store owner Stuart Bloom must locate a quantum-interference device to restore reality.",
+    "poster": "posters/stuart-fails-to-save-the-universe.jpg",
+    "link": "https://www.themoviedb.org/tv/287620",
+    "status": "todo",
+    "tags": [
+      "Comedy",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram video comments — Comment identifies the show in the video.",
+    "recommended_by": "seb_cookiezz",
+    "ai_confidence": 0.94,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "7fa21f80ce63",
+    "tmdb_id": 287620,
+    "quote": "show is called Stuart Fails To Save The Universe",
+    "intent": "recommendation"
+  },
+  {
+    "id": "the-big-bang-theory",
+    "title": "The Big Bang Theory",
+    "type": "show",
+    "year": 2007,
+    "blurb": "Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
+    "summary": "Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
+    "poster": "posters/the-big-bang-theory.jpg",
+    "link": "https://www.themoviedb.org/tv/1418",
+    "status": "todo",
+    "tags": [
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram video comments — Mentioned as the related show and preferred in comparison.",
+    "recommended_by": "seb_cookiezz",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "7fa21f80ce63",
+    "tmdb_id": 1418,
+    "quote": "it's from the show The Big Bang Theory but not as good",
+    "intent": "recommendation"
   }
 ]

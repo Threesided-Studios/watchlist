@@ -7268,6 +7268,16 @@
    ],
    "usd": 0.00076,
    "kind": "media_page_or_poster"
+  },
+  "7fa21f80ce63ee3fc24332f5f5dd25ee633b95e59ef69b93eb761a15fe058236": {
+   "at": "2026-12-13T10:23:45.645Z",
+   "outcome": "parsed",
+   "ids": [
+    "stuart-fails-to-save-the-universe",
+    "the-big-bang-theory"
+   ],
+   "usd": 0.011863,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7357,10 +7367,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 872,
-  "media": 575,
-  "added": 641,
+  "shots": 873,
+  "media": 576,
+  "added": 643,
   "inbox": 256,
-  "usd": 3.066254
+  "usd": 3.078117
  }
 }
