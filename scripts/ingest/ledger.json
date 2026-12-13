@@ -7259,6 +7259,15 @@
    ],
    "usd": 0.000711,
    "kind": "article_or_post"
+  },
+  "6cb4a274049895c4e35f6296d1b0b9a8244318c43e438638190c4496107a3d05": {
+   "at": "2026-12-13T10:09:41.112Z",
+   "outcome": "parsed",
+   "ids": [
+    "1923"
+   ],
+   "usd": 0.00076,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -7348,10 +7357,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 871,
-  "media": 574,
-  "added": 640,
+  "shots": 872,
+  "media": 575,
+  "added": 641,
   "inbox": 256,
-  "usd": 3.065494
+  "usd": 3.066254
  }
 }
