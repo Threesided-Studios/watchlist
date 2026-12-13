@@ -7223,6 +7223,24 @@
    ],
    "usd": 0.012401,
    "kind": "recommendation_thread"
+  },
+  "7b53c696038a0d2572357d98eff939a6b199683ab0e82ae29eb69e4291be6019": {
+   "at": "2026-12-13T09:47:11.796Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-brilliant-healer-s-new-life-in-the-shadows"
+   ],
+   "usd": 0.00062,
+   "kind": "video"
+  },
+  "a9810b923b3a82a2d7f948a2bac538c496eed3bff7b720a3719623dcb4a466bc": {
+   "at": "2026-12-13T09:47:11.721Z",
+   "outcome": "parsed",
+   "ids": [
+    "ragna-crimson"
+   ],
+   "usd": 0.000717,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7312,10 +7330,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 867,
-  "media": 570,
-  "added": 637,
+  "shots": 869,
+  "media": 572,
+  "added": 638,
   "inbox": 256,
-  "usd": 3.052774
+  "usd": 3.054111
  }
 }

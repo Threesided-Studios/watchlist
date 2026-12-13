@@ -82245,5 +82245,37 @@
     "tmdb_id": 63323,
     "availability": "Prime Video, Crunchyroll",
     "intent": "reference"
+  },
+  {
+    "id": "ragna-crimson",
+    "title": "Ragna Crimson",
+    "type": "anime",
+    "year": 2023,
+    "blurb": "Ragna teams up with the enigmatic Crimson to stand against the dragons menacing the world.",
+    "summary": "Ragna teams up with the enigmatic Crimson to stand against the dragons menacing the world. Although Crimson's motivations are mysterious, his goal and Ragna's perfectly align, and together they'll vanquish the dragons once and for all.",
+    "poster": "posters/ragna-crimson.jpg",
+    "link": "https://www.themoviedb.org/tv/195459",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram Reel by anieflix_ — The Reel identifies it as the anime shown.",
+    "recommended_by": "anieflix_",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "a9810b923b3a",
+    "format": "series",
+    "tmdb_id": 195459,
+    "quote": "Even time-stop magic can't stop him",
+    "intent": "recommendation"
   }
 ]
