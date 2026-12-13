@@ -81999,5 +81999,30 @@
     "quote": "GIANT CRISPY CHEESE TACOS for under $10?",
     "location": "Las Vegas, Nevada",
     "intent": "recommendation"
+  },
+  {
+    "id": "the-wise-ox-butcher-and-deli",
+    "title": "The Wise Ox Butcher & Deli",
+    "type": "place",
+    "year": null,
+    "blurb": "UnCommons, Las Vegas",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.google.com/maps/search/The%20Wise%20Ox%20Butcher%20%26%20Deli%2C%20UnCommons%2C%20Las%20Vegas",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-13",
+    "source": "screenshot",
+    "source_context": "Instagram video by Vegas: “Meet Wise Ox Butcher & Deli at UnCommons!” — The post invites viewers to visit this deli as a new place to eat in Las Vegas.",
+    "recommended_by": "Vegas",
+    "ai_confidence": 0.98,
+    "enriched_via": "Nominatim",
+    "match_ok": false,
+    "screenshot": "92b5fc7c34f6",
+    "quote": "Looking for a new place to eat in Las Vegas? Meet Wise Ox Butcher & Deli at UnCommons!",
+    "location": "UnCommons, Las Vegas",
+    "intent": "recommendation"
   }
 ]

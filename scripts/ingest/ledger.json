@@ -7130,6 +7130,15 @@
    ],
    "usd": 0.010942,
    "kind": "recommendation_thread"
+  },
+  "92b5fc7c34f6674e93d2b9e2a223e6f3509cbf9e124d4679621e2c00b9b7a8ae": {
+   "at": "2026-12-13T09:01:43.917Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-wise-ox-butcher-and-deli"
+   ],
+   "usd": 0.000636,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7219,10 +7228,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 856,
-  "media": 560,
-  "added": 629,
+  "shots": 857,
+  "media": 561,
+  "added": 630,
   "inbox": 256,
-  "usd": 2.991845
+  "usd": 2.992481
  }
 }
