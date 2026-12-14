@@ -7456,6 +7456,31 @@
    "ids": [],
    "usd": 0.011343,
    "kind": "store_or_product_page"
+  },
+  "092030fddc7788d8162e20682ea7f4784b9e056f97a3a4d4b9ccb54628d675e3": {
+   "at": "2026-12-14T19:43:14.340Z",
+   "outcome": "parsed",
+   "ids": [
+    "minishoot-adventures"
+   ],
+   "usd": 0.000464,
+   "kind": "video"
+  },
+  "81d04ce4386d248c31827a2e8efd3684f6a330bf388274e29c6b9c0b752aa304": {
+   "at": "2026-12-14T19:43:13.689Z",
+   "outcome": "no-titles",
+   "ids": [],
+   "usd": 0.008248,
+   "kind": "video"
+  },
+  "72d816bf45840a0b87e9a941f2f9dd9c399f2aef73651d3eb61054229856e7a3": {
+   "at": "2026-12-14T19:43:14.024Z",
+   "outcome": "parsed",
+   "ids": [
+    "blue-prince"
+   ],
+   "usd": 0.008311,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7545,10 +7570,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 889,
-  "media": 592,
-  "added": 677,
+  "shots": 892,
+  "media": 595,
+  "added": 679,
   "inbox": 256,
-  "usd": 3.239423
+  "usd": 3.256446
  }
 }
