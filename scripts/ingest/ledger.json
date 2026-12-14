@@ -7370,6 +7370,15 @@
    ],
    "usd": 0.000531,
    "kind": "video"
+  },
+  "7d16584c3dde5b83d60d43615b2deb77e29ac5deda5f21af7a711828b5794187": {
+   "at": "2026-12-14T05:40:30.027Z",
+   "outcome": "parsed",
+   "ids": [
+    "terrinoth-heroes-of-descent"
+   ],
+   "usd": 0.000513,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7459,10 +7468,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 883,
-  "media": 586,
-  "added": 653,
+  "shots": 884,
+  "media": 587,
+  "added": 654,
   "inbox": 256,
-  "usd": 3.147731
+  "usd": 3.148244
  }
 }

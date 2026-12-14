@@ -82714,5 +82714,30 @@
     "steam_appid": 5322830,
     "quote": "home world is destroyed by the dark forces of the Grimm, you'll chase them",
     "intent": "reference"
+  },
+  {
+    "id": "terrinoth-heroes-of-descent",
+    "title": "Terrinoth: Heroes of Descent",
+    "type": "game",
+    "year": 2026,
+    "blurb": "Step into the epic world of Descent with the first fantasy co-op tactical RPG forged from the legendary dungeon crawling board game. Lead a company of fearless heroes across Terrinoth®, survive against epic boss battles in turn-based combat, and settle the fate of a world facing unending darkness.",
+    "summary": "",
+    "poster": "posters/terrinoth-heroes-of-descent.jpg",
+    "link": "https://store.steampowered.com/app/3929630/",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-14",
+    "source": "screenshot",
+    "source_context": "",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "7d16584c3dde",
+    "steam_appid": 3929630,
+    "availability": "PC, PS5, Xbox Series X/S",
+    "intent": "wishlist"
   }
 ]
