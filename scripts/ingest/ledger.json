@@ -7360,6 +7360,16 @@
    ],
    "usd": 0.000516,
    "kind": "video"
+  },
+  "ad2737d15c660224ce9b529e1055ad62f739e7a3b5dbdad00d7db6c439ab1f0f": {
+   "at": "2026-12-14T05:36:55.899Z",
+   "outcome": "parsed",
+   "ids": [
+    "top-10-co-op-games-of-2026",
+    "dawnfire"
+   ],
+   "usd": 0.000531,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7449,10 +7459,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 882,
-  "media": 585,
-  "added": 651,
+  "shots": 883,
+  "media": 586,
+  "added": 653,
   "inbox": 256,
-  "usd": 3.1472
+  "usd": 3.147731
  }
 }

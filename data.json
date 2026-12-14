@@ -82660,5 +82660,59 @@
     "steam_appid": 958520,
     "quote": "I don't think we deliberated more on any other placement on this list than for 33",
     "intent": "reference"
+  },
+  {
+    "id": "top-10-co-op-games-of-2026",
+    "title": "Top 10 Co-Op Games of 2026",
+    "type": "video",
+    "year": 2026,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.youtube.com/results?search_query=Top%2010%20Co-Op%20Games%20of%202026%20TheCoOpBros",
+    "status": "todo",
+    "tags": [
+      "Gaming"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-14",
+    "source": "screenshot",
+    "source_context": "YouTube video by @TheCoOpBros",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "ad2737d15c66",
+    "author": "TheCoOpBros",
+    "availability": "YouTube",
+    "intent": "reference"
+  },
+  {
+    "id": "dawnfire",
+    "title": "Dawnfire",
+    "type": "game",
+    "year": null,
+    "blurb": "Dawnfire is a solo or co-op fantasy RPG where you are the last of the Runeguard awakened to defeat the monstrous Grim and save the magical world of Kalon. Master runic combat, sharpen your sword, and drive back the darkness before it consumes yet another world.",
+    "summary": "",
+    "poster": "posters/dawnfire.jpg",
+    "link": "https://store.steampowered.com/app/5322830/",
+    "status": "todo",
+    "tags": [
+      "Co-Op"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-14",
+    "source": "screenshot",
+    "source_context": "YouTube video by @TheCoOpBros — Shown during the co-op games video; subtitle describes its story.",
+    "recommended_by": "TheCoOpBros",
+    "ai_confidence": 0.88,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "ad2737d15c66",
+    "steam_appid": 5322830,
+    "quote": "home world is destroyed by the dark forces of the Grimm, you'll chase them",
+    "intent": "reference"
   }
 ]
