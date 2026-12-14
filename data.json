@@ -83486,5 +83486,34 @@
     "availability": "Physical release, full cartridge",
     "price": "$29.99",
     "intent": "wishlist"
+  },
+  {
+    "id": "mio-memories-in-orbit",
+    "title": "MIO: Memories in Orbit",
+    "type": "game",
+    "year": 2026,
+    "blurb": "Play as android MIO in this mesmerizing metroidvania where you explore the Vessel, an enormous technological ark overgrown with machines gone rogue. Uncover its secrets, enhance MIO's abilities, and save the spaceship and its residents from oblivion.",
+    "summary": "",
+    "poster": "posters/mio-memories-in-orbit.jpg",
+    "link": "https://store.steampowered.com/app/1672810/",
+    "status": "todo",
+    "tags": [
+      "Metroidvania"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-14",
+    "source": "screenshot",
+    "source_context": "Game trailer or promotional video — Featured as a digital release.",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "89a02da72bd5",
+    "steam_appid": 1672810,
+    "quote": "Memories in Orbit is a visually breathtaking 2.5D Metroidvania",
+    "availability": "Digital Release",
+    "price": "$19.99",
+    "intent": "wishlist"
   }
 ]
