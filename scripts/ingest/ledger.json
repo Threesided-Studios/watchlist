@@ -7379,6 +7379,76 @@
    ],
    "usd": 0.000513,
    "kind": "video"
+  },
+  "70a8fa3b53de8df97c836afdb7dc7a73ea10e47de866fe41e4350ece6b797337": {
+   "at": "2026-12-14T08:05:10.810Z",
+   "outcome": "parsed",
+   "ids": [
+    "erased",
+    "heavenly-delusion"
+   ],
+   "usd": 0.011974,
+   "kind": "recommendation_thread"
+  },
+  "0b83d20fcf6d5a3d859af54922057e4b138c24256761d71b188f0da8184dd0bd": {
+   "at": "2026-12-14T08:05:10.755Z",
+   "outcome": "parsed",
+   "ids": [
+    "orb-on-the-movements-of-the-earth",
+    "wolf-s-rain",
+    "neon-genesis-evangelion",
+    "gurren-lagann",
+    "attack-on-titan",
+    "land-of-the-lustrous"
+   ],
+   "usd": 0.016254,
+   "kind": "recommendation_thread"
+  },
+  "75e4a3ccba0495f2fcd361c881bbbfd51bc968b2d748519369a1e2bae025e692": {
+   "at": "2026-12-14T08:05:10.780Z",
+   "outcome": "parsed",
+   "ids": [
+    "code-geass",
+    "liar-game",
+    "steins-gate",
+    "the-melancholy-of-haruhi-suzumiya",
+    "baccano",
+    "grimgar-of-fantasy-and-ash",
+    "dr-stone",
+    "no-game-no-life",
+    "vinland-saga",
+    "made-in-abyss",
+    "trigun"
+   ],
+   "usd": 0.0214,
+   "kind": "recommendation_thread"
+  },
+  "3667b8a9f0222e130c4f05d3222f45e9667014d69971e97876af3c838cb9925c": {
+   "at": "2026-12-14T08:05:10.775Z",
+   "outcome": "parsed",
+   "ids": [
+    "mob-psycho-100",
+    "scissor-seven",
+    "link-click",
+    "blades-of-the-guardians",
+    "dragon-raja",
+    "lord-of-the-mysteries",
+    "grandmaster-of-demonic-cultivation",
+    "to-be-hero-x",
+    "heavenly-delusion",
+    "wind-breaker",
+    "charlotte",
+    "hyouka",
+    "a-will-eternal",
+    "monster",
+    "hell-s-paradise",
+    "summer-time-rendering",
+    "the-saga-of-tanya-the-evil",
+    "shangri-la-frontier",
+    "false-memory"
+   ],
+   "usd": 0.030208,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7468,10 +7538,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 884,
-  "media": 587,
-  "added": 654,
+  "shots": 888,
+  "media": 591,
+  "added": 677,
   "inbox": 256,
-  "usd": 3.148244
+  "usd": 3.22808
  }
 }
