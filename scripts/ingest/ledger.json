@@ -7341,6 +7341,15 @@
    ],
    "usd": 0.010821,
    "kind": "recommendation_thread"
+  },
+  "6c4faf571c4a8ace096e7563618db3ccdfaa581c17e010e3e745a5e4cb163b77": {
+   "at": "2026-12-14T05:29:41.285Z",
+   "outcome": "parsed",
+   "ids": [
+    "33-immortals"
+   ],
+   "usd": 0.000474,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7430,10 +7439,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 880,
-  "media": 583,
-  "added": 650,
+  "shots": 881,
+  "media": 584,
+  "added": 651,
   "inbox": 256,
-  "usd": 3.14621
+  "usd": 3.146684
  }
 }

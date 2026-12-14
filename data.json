@@ -82635,5 +82635,30 @@
     "quote": "SOOOOO GOOD!!!!",
     "availability": "Netflix",
     "intent": "recommendation"
+  },
+  {
+    "id": "33-immortals",
+    "title": "33 Immortals",
+    "type": "game",
+    "year": 2026,
+    "blurb": "33 Immortals is a co-op action-roguelike for 33 players. Jump straight into runs, solo or with friends. Battle hordes of monsters, defeat massive bosses, and grow stronger each run. Use in-game emotes to coordinate and combine powers with your fellow rebels, and face the Wrath of God, together.",
+    "summary": "",
+    "poster": "posters/33-immortals.jpg",
+    "link": "https://store.steampowered.com/app/958520/",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-14",
+    "source": "screenshot",
+    "source_context": "Gameplay ranking video: “33 Immortals” — The gameplay clip discusses its placement on a ranking list.",
+    "recommended_by": "",
+    "ai_confidence": 0.98,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "6c4faf571c4a",
+    "steam_appid": 958520,
+    "quote": "I don't think we deliberated more on any other placement on this list than for 33",
+    "intent": "reference"
   }
 ]
