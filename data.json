@@ -72969,14 +72969,15 @@
     ],
     "summary": "",
     "blurb": "",
-    "poster": "",
+    "poster": "posters/grave-buster.jpg",
     "verdict": null,
     "status": "todo",
     "source": "screenshot",
     "link": "",
     "notes": "",
     "rating": null,
-    "added": "2026-11-16"
+    "added": "2026-11-16",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "grim-fandango",
@@ -73674,7 +73675,7 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/i-ll-rule-hell-s-academy.jpg",
     "link": "",
     "status": "todo",
     "tags": [
@@ -73694,7 +73695,8 @@
     "screenshot": "d22174557420",
     "quote": "Vincent, a delinquent killed by his own family, wakes up at Hell's Academy, a school for monsters",
     "availability": "mochi.to",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "my-demon-wife-can-t-be-this-cute",
@@ -77110,9 +77112,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/flux-2-pro.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -77125,7 +77127,8 @@
     "match_ok": false,
     "screenshot": "42c787778d4f",
     "availability": "Higgsfield",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "cosmos-point",
@@ -79799,9 +79802,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/krakenfiles.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79813,7 +79816,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "library-genesis",
@@ -79822,9 +79826,9 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/library-genesis.jpg",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -79836,7 +79840,8 @@
     "enriched_via": "",
     "match_ok": false,
     "screenshot": "d44eb65deb9f",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "magistv",
@@ -81578,7 +81583,7 @@
     "year": null,
     "blurb": "742 Barnegat Bay Street, Henderson, NV",
     "summary": "",
-    "poster": "",
+    "poster": "posters/christmas-lights-at-742-barnegat-bay-street.jpg",
     "link": "https://www.google.com/maps/search/Christmas%20lights%20at%20742%20Barnegat%20Bay%20Street%2C%20742%20Barnegat%20Bay%20Street%2C%20Henderson%2C%20NV",
     "status": "todo",
     "tags": [],
@@ -81599,7 +81604,8 @@
     "lon": -115.097013,
     "address": "742 Barnegat Bay St, Henderson, NV 89052",
     "map_url": "https://www.google.com/maps/search/?api=1&query=Christmas%20lights%20at%20742%20Barnegat%20Bay%20Street%2C%20742%20Barnegat%20Bay%20St%2C%20Henderson%2C%20NV%2089052",
-    "geocoded_via": "address"
+    "geocoded_via": "address",
+    "art_via": "map"
   },
   {
     "id": "rosallie-le-french-cafe",
@@ -81608,7 +81614,7 @@
     "year": null,
     "blurb": "Las Vegas, Nevada",
     "summary": "",
-    "poster": "",
+    "poster": "posters/rosallie-le-french-cafe.jpg",
     "link": "https://www.google.com/maps/search/Rosallie%20Le%20French%20Cafe%2C%20Las%20Vegas%2C%20Nevada",
     "status": "todo",
     "tags": [],
@@ -81624,7 +81630,8 @@
     "screenshot": "c981a3b2af88",
     "quote": "Comfy, cozy & festive vibes all...",
     "location": "Las Vegas, Nevada",
-    "intent": "wishlist"
+    "intent": "wishlist",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "the-best-turn-based-rpgs-and-strategy-games-of-2026-goty",
@@ -81633,7 +81640,7 @@
     "year": null,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/the-best-turn-based-rpgs-and-strategy-games-of-2026-goty.jpg",
     "link": "https://www.youtube.com/results?search_query=The%20Best%20Turn-Based%20RPGs%20And%20Strategy%20Games%20Of%202026%20-%20GOTY%20TurnBasedLovers",
     "status": "todo",
     "tags": [
@@ -81651,7 +81658,8 @@
     "screenshot": "3330b34d3f42",
     "author": "TurnBasedLovers",
     "availability": "YouTube",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "ledgerbound",
@@ -81761,7 +81769,7 @@
     "year": null,
     "blurb": "cafe · O'Bannon Drive, Rancho Charleston, Las Vegas, Nevada",
     "summary": "",
-    "poster": "",
+    "poster": "posters/meepleville.jpg",
     "link": "https://www.google.com/maps/search/Meepleville%2C%20Las%20Vegas",
     "status": "todo",
     "tags": [],
@@ -81780,7 +81788,8 @@
     "intent": "recommendation",
     "map_url": "https://www.google.com/maps/search/Meepleville%2C%20Las%20Vegas",
     "lat": 36.147523,
-    "lon": -115.205849
+    "lon": -115.205849,
+    "art_via": "map"
   },
   {
     "id": "red-dwarf",
@@ -81789,7 +81798,7 @@
     "year": null,
     "blurb": "restaurant · 1305 Vegas Valley Drive, Las Vegas, Nevada",
     "summary": "",
-    "poster": "",
+    "poster": "posters/red-dwarf.jpg",
     "link": "https://reddwarflv.com/",
     "status": "todo",
     "tags": [],
@@ -81808,7 +81817,8 @@
     "intent": "recommendation",
     "map_url": "https://www.google.com/maps/search/Red%20Dwarf%2C%20Las%20Vegas",
     "lat": 36.1366447,
-    "lon": -115.1357918
+    "lon": -115.1357918,
+    "art_via": "map"
   },
   {
     "id": "d21-tavern",
@@ -81817,7 +81827,7 @@
     "year": null,
     "blurb": "Las Vegas",
     "summary": "",
-    "poster": "",
+    "poster": "posters/d21-tavern.jpg",
     "link": "https://www.google.com/maps/search/D21%20Tavern%2C%20Las%20Vegas",
     "status": "todo",
     "tags": [],
@@ -81839,7 +81849,8 @@
     "address": "Las Vegas, Nevada",
     "map_url": "https://www.google.com/maps/search/?api=1&query=The%20Tavern%2C%20Las%20Vegas%2C%20Nevada",
     "place_kind": "retail",
-    "geocoded_via": "nominatim"
+    "geocoded_via": "nominatim",
+    "art_via": "map"
   },
   {
     "id": "knight-and-day-gaming",
@@ -81848,7 +81859,7 @@
     "year": null,
     "blurb": "Las Vegas",
     "summary": "",
-    "poster": "",
+    "poster": "posters/knight-and-day-gaming.jpg",
     "link": "https://www.google.com/maps/search/Knight%20and%20Day%20Gaming%2C%20Las%20Vegas",
     "status": "todo",
     "tags": [],
@@ -81864,7 +81875,8 @@
     "screenshot": "3a1dc4afb714",
     "quote": "Probably at Knight and Day Gaming as well.",
     "location": "Las Vegas",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "shall-we-play",
@@ -81873,7 +81885,7 @@
     "year": null,
     "blurb": "commercial · Bruce Woodbury Beltway, The Villages at Tule Springs, North Las Vegas, Nevada",
     "summary": "",
-    "poster": "",
+    "poster": "posters/shall-we-play.jpg",
     "link": "https://www.google.com/maps/search/Shall%20We%20Play%2C%20North%20Vegas",
     "status": "todo",
     "tags": [],
@@ -81892,7 +81904,8 @@
     "intent": "recommendation",
     "map_url": "https://www.google.com/maps/search/Shall%20We%20Play%2C%20North%20Vegas",
     "lat": 36.2899026,
-    "lon": -115.1321026
+    "lon": -115.1321026,
+    "art_via": "map"
   },
   {
     "id": "you-re-my-little-latke",
@@ -81901,9 +81914,9 @@
     "year": 2021,
     "blurb": "",
     "summary": "",
-    "poster": "",
+    "poster": "posters/you-re-my-little-latke.jpg",
     "link": "https://openlibrary.org/works/OL25483659W",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -81916,7 +81929,8 @@
     "match_ok": true,
     "screenshot": "3fddd6fdc3bb",
     "author": "Natalie Marshall",
-    "intent": "reference"
+    "intent": "reference",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "significant-other-kitchen-and-cocktails",
@@ -81925,7 +81939,7 @@
     "year": null,
     "blurb": "Las Vegas, Nevada",
     "summary": "",
-    "poster": "",
+    "poster": "posters/significant-other-kitchen-and-cocktails.jpg",
     "link": "https://www.google.com/maps/search/Significant%20Other%20Kitchen%20%26%20Cocktails%2C%20Las%20Vegas%2C%20Nevada",
     "status": "todo",
     "tags": [],
@@ -81941,7 +81955,8 @@
     "screenshot": "9207930002d5",
     "quote": "I’d go back to Significant Other and order the exact same dinner. Every dish.",
     "location": "Las Vegas, Nevada",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "the-eternal-life-of-goldman",
@@ -81977,7 +81992,7 @@
     "year": null,
     "blurb": "Las Vegas, Nevada",
     "summary": "",
-    "poster": "",
+    "poster": "posters/sharky-s-woodfired-mexican-grill.jpg",
     "link": "https://www.google.com/maps/search/Sharky's%20Woodfired%20Mexican%20Grill%2C%20Las%20Vegas%2C%20Nevada",
     "status": "todo",
     "tags": [],
@@ -81993,7 +82008,8 @@
     "screenshot": "3db0c01c938c",
     "quote": "GIANT CRISPY CHEESE TACOS for under $10?",
     "location": "Las Vegas, Nevada",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "the-wise-ox-butcher-and-deli",
