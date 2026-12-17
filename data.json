@@ -83918,5 +83918,34 @@
     "match_ok": false,
     "screenshot": "fd01cf5c03de",
     "author": "The Boiis"
+  },
+  {
+    "id": "gigantic",
+    "title": "Gigantic",
+    "type": "movie",
+    "year": 2008,
+    "blurb": "Young mattress salesman Brian decides to adopt a baby from China but is distracted when he forms a relationship with quirky, wealthy Harriet whom he meets at his mattress store.",
+    "summary": "Young mattress salesman Brian decides to adopt a baby from China but is distracted when he forms a relationship with quirky, wealthy Harriet whom he meets at his mattress store. As their relationship flourishes, unbeknownst to them, a hitman is trying to kill Brian.",
+    "poster": "posters/gigantic.jpg",
+    "link": "https://www.themoviedb.org/movie/14940",
+    "status": "todo",
+    "tags": [
+      "Comedy",
+      "Romance"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-17",
+    "source": "screenshot",
+    "source_context": "Instagram post by @marqueepictures — The post describes its unusual romantic encounter.",
+    "recommended_by": "marqueepictures",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "0c3ead856e36",
+    "tmdb_id": 14940,
+    "quote": "Sometimes, the most unexpected connections begin with a strange favor.",
+    "intent": "recommendation",
+    "same_title_works": 3
   }
 ]
