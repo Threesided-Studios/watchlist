@@ -7612,6 +7612,15 @@
    ],
    "usd": 0.00062,
    "kind": "video"
+  },
+  "35e7e81734bcc46bdeae61d951815287b9d0c53bad613f7892a505cd9072ce02": {
+   "at": "2026-12-17T21:25:44.778Z",
+   "outcome": "parsed",
+   "ids": [
+    "angel-and-the-badman"
+   ],
+   "usd": 0.000702,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -7701,10 +7710,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 906,
-  "media": 608,
-  "added": 691,
+  "shots": 907,
+  "media": 609,
+  "added": 692,
   "inbox": 256,
-  "usd": 3.355241
+  "usd": 3.355943
  }
 }

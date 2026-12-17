@@ -84006,5 +84006,36 @@
     "quote": "A solar-powered robot develops a deep bond with a seriously ill teenage girl and sets out to save her",
     "availability": "Prime Video, Apple TV",
     "intent": "recommendation"
+  },
+  {
+    "id": "angel-and-the-badman",
+    "title": "Angel and the Badman",
+    "type": "movie",
+    "year": 2026,
+    "blurb": "A wounded outlaw finds unexpected mercy in the care of a rancher's daughter.",
+    "summary": "A wounded outlaw finds unexpected mercy in the care of a rancher's daughter. The hope of love pulls him toward a different life until the law, and his violent past, close in on his new home. Now he must choose the kind of man he'll become.",
+    "poster": "posters/angel-and-the-badman.jpg",
+    "link": "https://www.themoviedb.org/movie/1669915",
+    "status": "todo",
+    "tags": [
+      "Western",
+      "Action",
+      "Adventure",
+      "Romance"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-17",
+    "source": "screenshot",
+    "source_context": "Instagram post by nex.flicks.1 — The post says one scene was enough to watch the whole movie.",
+    "recommended_by": "nex.flicks.1",
+    "ai_confidence": 0.96,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "35e7e81734bc",
+    "tmdb_id": 1669915,
+    "quote": "The single scene was enough to watch the whole movie",
+    "intent": "recommendation",
+    "same_title_works": 3
   }
 ]
