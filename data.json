@@ -84037,5 +84037,36 @@
     "quote": "The single scene was enough to watch the whole movie",
     "intent": "recommendation",
     "same_title_works": 3
+  },
+  {
+    "id": "the-space-between-us",
+    "title": "The Space Between Us",
+    "type": "movie",
+    "year": 2017,
+    "blurb": "A young man raised by scientists on Mars returns to Earth to find his father.",
+    "summary": "A young man raised by scientists on Mars returns to Earth to find his father.",
+    "poster": "posters/the-space-between-us.jpg",
+    "link": "https://www.themoviedb.org/movie/365942",
+    "status": "todo",
+    "tags": [
+      "Romance",
+      "Sci-Fi",
+      "Drama"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-17",
+    "source": "screenshot",
+    "source_context": "Instagram post by evangelinedelys about a scene from The Space Between Us — The post discusses a scene and gives the movie credits.",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "24b5e5bdd401",
+    "author": "Peter Chelsom",
+    "tmdb_id": 365942,
+    "quote": "Honesty isn't a weakness; it's the ultimate cheat code.",
+    "intent": "recommendation",
+    "same_title_works": 8
   }
 ]
