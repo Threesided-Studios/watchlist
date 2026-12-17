@@ -83977,5 +83977,34 @@
     "format": "series",
     "tmdb_id": 335790,
     "intent": "recommendation"
+  },
+  {
+    "id": "klara-and-the-sun",
+    "title": "Klara and the Sun",
+    "type": "movie",
+    "year": 2026,
+    "blurb": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other.",
+    "summary": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+    "poster": "posters/klara-and-the-sun.jpg",
+    "link": "https://www.themoviedb.org/movie/858035",
+    "status": "todo",
+    "tags": [
+      "Sci-Fi",
+      "Drama"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-17",
+    "source": "screenshot",
+    "source_context": "Instagram post by netflixnmovies — The post describes the film and where to watch it.",
+    "recommended_by": "netflixnmovies",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "085211eae4da",
+    "tmdb_id": 858035,
+    "quote": "A solar-powered robot develops a deep bond with a seriously ill teenage girl and sets out to save her",
+    "availability": "Prime Video, Apple TV",
+    "intent": "recommendation"
   }
 ]

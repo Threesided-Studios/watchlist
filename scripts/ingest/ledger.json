@@ -7594,6 +7594,24 @@
    ],
    "usd": 0.000607,
    "kind": "article_or_post"
+  },
+  "7659c39cccad53c16e8425b88ccaef7f05180b481e9e936a220528cc4d7f72c7": {
+   "at": "2026-12-17T21:21:03.711Z",
+   "outcome": "parsed",
+   "ids": [
+    "myriad-colors-phantom-world"
+   ],
+   "usd": 0.010653,
+   "kind": "video"
+  },
+  "085211eae4daa6497227d3338ff0f94d242867eaeb5bb0882d08170f0b90193f": {
+   "at": "2026-12-17T21:21:04.089Z",
+   "outcome": "parsed",
+   "ids": [
+    "klara-and-the-sun"
+   ],
+   "usd": 0.00062,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7683,10 +7701,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 904,
-  "media": 606,
-  "added": 690,
+  "shots": 906,
+  "media": 608,
+  "added": 691,
   "inbox": 256,
-  "usd": 3.343968
+  "usd": 3.355241
  }
 }
