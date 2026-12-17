@@ -7569,6 +7569,13 @@
    ],
    "usd": 0.000664,
    "kind": "video"
+  },
+  "0a634c645dc9516796d41173eb0862a14c394a416bb348fb7359d6d537b62e68": {
+   "at": "2026-12-17T21:01:05.413Z",
+   "outcome": "no-titles",
+   "ids": [],
+   "usd": 0.010407,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -7658,10 +7665,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 901,
-  "media": 603,
+  "shots": 902,
+  "media": 604,
   "added": 688,
   "inbox": 256,
-  "usd": 3.322069
+  "usd": 3.332476
  }
 }
