@@ -7526,6 +7526,20 @@
    ],
    "usd": 0.015323,
    "kind": "recommendation_thread"
+  },
+  "d63175470d5b63921e8f499372869d37183f7f7df27a30179dfdb1dc941df5a5": {
+   "at": "2026-12-17T10:29:32.822Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-apothecary-diaries",
+    "wolf-children",
+    "journal-with-witch",
+    "frieren-beyond-journey-s-end",
+    "nana",
+    "lord-of-mysteries"
+   ],
+   "usd": 0.016857,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7615,10 +7629,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 897,
-  "media": 599,
-  "added": 683,
+  "shots": 898,
+  "media": 600,
+  "added": 685,
   "inbox": 256,
-  "usd": 3.290782
+  "usd": 3.307639
  }
 }
