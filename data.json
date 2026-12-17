@@ -83679,5 +83679,35 @@
     "availability": "Digital Release",
     "price": "$19.99",
     "intent": "wishlist"
+  },
+  {
+    "id": "nutcracker-fantasy",
+    "title": "Nutcracker Fantasy",
+    "type": "movie",
+    "year": 1979,
+    "blurb": "Based on the novel \"The Nutcracker and the Mouse King\" and the ballet \"The Nutcracker,\" Sanrio gives their take on the classic story in a stop-motion animated film.",
+    "summary": "Based on the novel \"The Nutcracker and the Mouse King\" and the ballet \"The Nutcracker,\" Sanrio gives their take on the classic story in a stop-motion animated film.",
+    "poster": "posters/nutcracker-fantasy.jpg",
+    "link": "https://www.themoviedb.org/movie/165644",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Fantasy",
+      "Family"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-17",
+    "source": "screenshot",
+    "source_context": "Instagram post by itsjustcinema: “12 days of Christmas” — Named as the day 2 Christmas film in the series.",
+    "recommended_by": "itsjustcinema",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "12d4f0afccf6",
+    "author": "Takeo Nakamura",
+    "tmdb_id": 165644,
+    "quote": "one of the strangest adaptations of a Christmas fairytale ever put on film.",
+    "intent": "recommendation"
   }
 ]

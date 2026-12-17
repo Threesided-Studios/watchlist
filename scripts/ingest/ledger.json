@@ -7504,6 +7504,15 @@
    "ids": [],
    "usd": 0.000073,
    "kind": "personal_photo"
+  },
+  "12d4f0afccf63929d31cfe801508e75d84a0e426aa353c5fe4cccf0e26c7349d": {
+   "at": "2026-12-17T00:57:06.879Z",
+   "outcome": "parsed",
+   "ids": [
+    "nutcracker-fantasy"
+   ],
+   "usd": 0.000622,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7593,10 +7602,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 895,
-  "media": 597,
-  "added": 680,
+  "shots": 896,
+  "media": 598,
+  "added": 681,
   "inbox": 256,
-  "usd": 3.274837
+  "usd": 3.275459
  }
 }
