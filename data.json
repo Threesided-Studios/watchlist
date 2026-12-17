@@ -83892,5 +83892,31 @@
     "tmdb_id": 62715,
     "quote": "not a full freeze, a 0.1s \"Time-Skip\" leap to attack from blind spots",
     "intent": "reference"
+  },
+  {
+    "id": "reze-s-special-drink",
+    "title": "Reze’s Special Drink",
+    "type": "video",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.youtube.com/results?search_query=Reze%E2%80%99s%20Special%20Drink%20The%20Boiis",
+    "status": "todo",
+    "tags": [
+      "Comedy",
+      "Anime"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-17",
+    "source": "screenshot",
+    "source_context": "Facebook video by The Boiis: “Reze’s Special Drink | Chainsaw Man Abridged Shorts”",
+    "recommended_by": "",
+    "ai_confidence": 0.96,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "fd01cf5c03de",
+    "author": "The Boiis"
   }
 ]

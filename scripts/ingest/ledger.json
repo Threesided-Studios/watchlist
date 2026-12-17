@@ -7560,6 +7560,15 @@
    ],
    "usd": 0.013103,
    "kind": "list_or_ranking"
+  },
+  "fd01cf5c03dea208c4c25cc6b72f25636fd0c60a2fa180ef0d5619c09e35dc28": {
+   "at": "2026-12-17T18:18:08.931Z",
+   "outcome": "parsed",
+   "ids": [
+    "reze-s-special-drink"
+   ],
+   "usd": 0.000664,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7649,10 +7658,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 900,
-  "media": 602,
-  "added": 687,
+  "shots": 901,
+  "media": 603,
+  "added": 688,
   "inbox": 256,
-  "usd": 3.321405
+  "usd": 3.322069
  }
 }
