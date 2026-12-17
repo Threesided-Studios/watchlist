@@ -83835,5 +83835,30 @@
     "tmdb_id": 253476,
     "quote": "this is the one I think will work well as an entry point",
     "intent": "recommendation"
+  },
+  {
+    "id": "forest-express-at-opportunity-village",
+    "title": "Forest Express at Opportunity Village",
+    "type": "place",
+    "year": null,
+    "blurb": "Opportunity Village, Las Vegas",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.google.com/maps/search/Forest%20Express%20at%20Opportunity%20Village%2C%20Opportunity%20Village%2C%20Las%20Vegas",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-17",
+    "source": "screenshot",
+    "source_context": "Meta AI: “Las Vegas Christmas tr…” — Described as an immersive light-tunnel train through Magical Forest.",
+    "recommended_by": "",
+    "ai_confidence": 0.98,
+    "enriched_via": "Nominatim",
+    "match_ok": false,
+    "screenshot": "f7ebb49b4693",
+    "quote": "Visitors call it \"like Disneyland but cheaper\"",
+    "location": "Opportunity Village, Las Vegas",
+    "intent": "recommendation"
   }
 ]

@@ -7540,6 +7540,15 @@
    ],
    "usd": 0.016857,
    "kind": "recommendation_thread"
+  },
+  "f7ebb49b46937f943c6cba47db82881e3bbc46964624fc449cd08e7c2c8531ca": {
+   "at": "2026-12-17T16:01:03.123Z",
+   "outcome": "parsed",
+   "ids": [
+    "forest-express-at-opportunity-village"
+   ],
+   "usd": 0.000663,
+   "kind": "list_or_ranking"
   }
  },
  "dismissed": [
@@ -7629,10 +7638,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 898,
-  "media": 600,
-  "added": 685,
+  "shots": 899,
+  "media": 601,
+  "added": 686,
   "inbox": 256,
-  "usd": 3.307639
+  "usd": 3.308302
  }
 }
