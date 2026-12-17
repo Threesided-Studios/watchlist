@@ -83947,5 +83947,35 @@
     "quote": "Sometimes, the most unexpected connections begin with a strange favor.",
     "intent": "recommendation",
     "same_title_works": 3
+  },
+  {
+    "id": "i-m-dating-a-dark-summoner",
+    "title": "I'm Dating a Dark Summoner",
+    "type": "anime",
+    "year": 2026,
+    "blurb": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party.",
+    "summary": "Amona, a dark summoner and demi-human girl who's too weak to resist her desires, and Roni, an overly serious priest! Roni welcomes Amona as a new member to his adventuring party. Everyone expected the two would clash and become sworn enemies. But, to their surprise and on their first day together, they have a one-night stand...!",
+    "poster": "posters/i-m-dating-a-dark-summoner.jpg",
+    "link": "https://www.themoviedb.org/tv/335790",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-17",
+    "source": "screenshot",
+    "source_context": "Instagram post by animewavenews_in — Named in the post's comment as the anime shown.",
+    "recommended_by": "animewavenews_in",
+    "ai_confidence": 0.91,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "ad7584621ea9",
+    "format": "series",
+    "tmdb_id": 335790,
+    "intent": "recommendation"
   }
 ]

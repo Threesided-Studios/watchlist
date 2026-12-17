@@ -7585,6 +7585,15 @@
    ],
    "usd": 0.010885,
    "kind": "article_or_post"
+  },
+  "ad7584621ea926ad99838329bf4180d1576d908e84d456210af54e4fc24c4359": {
+   "at": "2026-12-17T21:09:23.490Z",
+   "outcome": "parsed",
+   "ids": [
+    "i-m-dating-a-dark-summoner"
+   ],
+   "usd": 0.000607,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -7674,10 +7683,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 903,
-  "media": 605,
-  "added": 689,
+  "shots": 904,
+  "media": 606,
+  "added": 690,
   "inbox": 256,
-  "usd": 3.343361
+  "usd": 3.343968
  }
 }
