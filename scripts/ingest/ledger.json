@@ -7513,6 +7513,19 @@
    ],
    "usd": 0.000622,
    "kind": "video"
+  },
+  "486a3a7a3be1ae6a4743fcfc2f0497f167aaa5873dc24819ba22f4c4254edf62": {
+   "at": "2026-12-17T09:40:49.089Z",
+   "outcome": "parsed",
+   "ids": [
+    "samurai-champloo",
+    "noragami",
+    "parasyte-the-maxim",
+    "death-parade",
+    "erased"
+   ],
+   "usd": 0.015323,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7602,10 +7615,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 896,
-  "media": 598,
-  "added": 681,
+  "shots": 897,
+  "media": 599,
+  "added": 683,
   "inbox": 256,
-  "usd": 3.275459
+  "usd": 3.290782
  }
 }
