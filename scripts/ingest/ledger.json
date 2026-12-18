@@ -7630,6 +7630,15 @@
    ],
    "usd": 0.000727,
    "kind": "video"
+  },
+  "4fbc3d673fc02f66fb6a999dc1abef7e6a36da16640b1eb94c62241399be10f9": {
+   "at": "2026-12-18T05:25:59.578Z",
+   "outcome": "parsed",
+   "ids": [
+    "surveillance-investigator-course"
+   ],
+   "usd": 0.011071,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -7719,10 +7728,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 908,
-  "media": 610,
+  "shots": 909,
+  "media": 611,
   "added": 693,
-  "inbox": 256,
-  "usd": 3.35667
+  "inbox": 257,
+  "usd": 3.367741
  }
 }

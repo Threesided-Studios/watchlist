@@ -84068,5 +84068,30 @@
     "quote": "Honesty isn't a weakness; it's the ultimate cheat code.",
     "intent": "recommendation",
     "same_title_works": 8
+  },
+  {
+    "id": "surveillance-investigator-course",
+    "title": "Surveillance Investigator Course",
+    "type": "article",
+    "year": null,
+    "blurb": "12-hour California surveillance investigator course: 8 hours of classroom instruction and a 4-hour supervised field exercise.",
+    "summary": "12-hour California surveillance investigator course: 8 hours of classroom instruction and a 4-hour supervised field exercise. $449. Starts January 12, 2027.",
+    "poster": "posters/surveillance-investigator-course.jpg",
+    "link": "https://www.whitestargroup.net/training/surveillance-investigator-course/",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-18",
+    "source": "screenshot",
+    "source_context": "Facebook post by Bryan: “Career Advancement Or Change Alert” — Shared as a career-training opportunity in a reply.",
+    "recommended_by": "Bryan",
+    "ai_confidence": 0.78,
+    "enriched_via": "OpenGraph",
+    "match_ok": false,
+    "screenshot": "4fbc3d673fc0",
+    "author": "Whitestar Group",
+    "quote": "My buddy know his stuff and his firm is the place to train.",
+    "intent": "reference"
   }
 ]
