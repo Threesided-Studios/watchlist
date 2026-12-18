@@ -7639,6 +7639,49 @@
    ],
    "usd": 0.011071,
    "kind": "article_or_post"
+  },
+  "11f555f7a6da9c7b2f73ea8d9e8fab192a5fb31cf432fc179286c48be6ea97eb": {
+   "at": "2026-12-18T08:41:04.878Z",
+   "outcome": "parsed",
+   "ids": [
+    "otherworldly-munchkin-let-s-speedrun-the-dungeon-with-only-1-hp",
+    "shangri-la-frontier",
+    "spice-and-wolf-merchant-meets-the-wise-wolf",
+    "sss-class-revival-hunter",
+    "the-eternal-fool-s-words-of-wisdom-a-pawsitively-fantastic-adventure",
+    "the-fledgling-demon-lord-s-starter-shop",
+    "the-guy-she-was-interested-in-wasn-t-a-guy-at-all",
+    "the-world-s-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat",
+    "welcome-to-demon-school-iruma-kun-irumafia-edition",
+    "red-riding-hood-a-detective-story",
+    "now-that-we-draw",
+    "isshiki-san-wants-to-know-love"
+   ],
+   "usd": 0.022871,
+   "kind": "recommendation_thread"
+  },
+  "e25c1fa4ad06a91526e52c7c12fa7d9bf0f89adc1d43a115bb1b6c40f11d0478": {
+   "at": "2026-12-18T08:41:04.869Z",
+   "outcome": "parsed",
+   "ids": [
+    "because-i-the-true-saint-was-banished-that-country-is-done-for",
+    "bless",
+    "dengeki-daisy",
+    "dragon-ball-super-beerus",
+    "i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too",
+    "lord-of-mysteries",
+    "magic-knight-rayearth",
+    "magical-buffs-the-support-caster-is-stronger-than-he-realized",
+    "marriagetoxin",
+    "mashle-magic-and-muscles",
+    "medaka-kuroiwa-is-impervious-to-my-charms",
+    "multi-mind-mayhem",
+    "otherworldly-munchkin-let-s-speedrun-the-dungeon-with-only-1-hp",
+    "sekiro-no-defeat",
+    "shangri-la-frontier"
+   ],
+   "usd": 0.024575,
+   "kind": "list_or_ranking"
   }
  },
  "dismissed": [
@@ -7728,10 +7771,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 909,
-  "media": 611,
-  "added": 693,
+  "shots": 911,
+  "media": 613,
+  "added": 716,
   "inbox": 257,
-  "usd": 3.367741
+  "usd": 3.415187
  }
 }
