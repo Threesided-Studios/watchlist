@@ -7756,6 +7756,30 @@
    ],
    "usd": 0.01514,
    "kind": "recommendation_thread"
+  },
+  "09324f37857c44e33449f3b02c55752a3a053fc08d18969801fda59b65e2aee7": {
+   "at": "2026-12-19T12:34:51.763Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-wind-that-shakes-the-barley",
+    "the-edukators",
+    "popstar-never-stop-never-stopping",
+    "the-ritual"
+   ],
+   "usd": 0.013814,
+   "kind": "recommendation_thread"
+  },
+  "f6570e33441197475030477f7e676875dcf0482181e2e7c4a0801a906ce3e1df": {
+   "at": "2026-12-19T12:34:52.076Z",
+   "outcome": "parsed",
+   "ids": [
+    "breakdown",
+    "smoke",
+    "city-island",
+    "miracle-mile"
+   ],
+   "usd": 0.013594,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7845,10 +7869,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 919,
-  "media": 621,
-  "added": 724,
+  "shots": 921,
+  "media": 623,
+  "added": 730,
   "inbox": 258,
-  "usd": 3.47836
+  "usd": 3.505768
  }
 }
