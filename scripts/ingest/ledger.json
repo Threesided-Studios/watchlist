@@ -7700,6 +7700,15 @@
    ],
    "usd": 0.013361,
    "kind": "video"
+  },
+  "15e4b19c70ea90e4791b3af8fa1a8d4c82963b109d624cf279115d082d2b8c22": {
+   "at": "2026-12-19T04:51:33.152Z",
+   "outcome": "parsed",
+   "ids": [
+    "humint"
+   ],
+   "usd": 0.000667,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7789,10 +7798,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 913,
-  "media": 615,
-  "added": 716,
+  "shots": 914,
+  "media": 616,
+  "added": 717,
   "inbox": 258,
-  "usd": 3.439379
+  "usd": 3.440046
  }
 }

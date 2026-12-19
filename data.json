@@ -84818,5 +84818,34 @@
     "screenshot": "f5d8e6fe108d",
     "format": "series",
     "intent": "wishlist"
+  },
+  {
+    "id": "humint",
+    "title": "Humint",
+    "type": "movie",
+    "year": 2026,
+    "blurb": "A South Korean agent hunts a drug ring in Russia and goes head-to-head with a North Korean operative — pulling both into peril and tangled secrets.",
+    "summary": "A South Korean agent hunts a drug ring in Russia and goes head-to-head with a North Korean operative — pulling both into peril and tangled secrets.",
+    "poster": "posters/humint.jpg",
+    "link": "https://www.themoviedb.org/movie/1268127",
+    "status": "todo",
+    "tags": [
+      "Thriller",
+      "Action",
+      "Drama"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-19",
+    "source": "screenshot",
+    "source_context": "Instagram Reel by Re-Sound Studio: “HUMINT (2026) Apparently the...” — The Reel features a clip and names the film in its caption.",
+    "recommended_by": "",
+    "ai_confidence": 0.91,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "15e4b19c70ea",
+    "tmdb_id": 1268127,
+    "quote": "Korean Action Cinema Never Disappoints",
+    "intent": "recommendation"
   }
 ]
