@@ -84907,5 +84907,40 @@
     "steam_appid": 1105670,
     "quote": "It’s a mix of tactics, RPG character progression, Equipment min/maxing, base building, and base defense.",
     "intent": "recommendation"
+  },
+  {
+    "id": "excel-saga",
+    "title": "Excel Saga",
+    "type": "anime",
+    "year": 1999,
+    "blurb": "Hyperactive Excel does anything and everything to try to please her lord, Il Palazzo, who wants to take over the planet.",
+    "summary": "Hyperactive Excel does anything and everything to try to please her lord, Il Palazzo, who wants to take over the planet. Excel’s misadventures takes her and her partner, the ever-dying Hyatt, all over the world, meeting several strange people as they go. Everything is bizarre and goofy, as any kind of anime or entertainment genre gets mocked and spoofed.",
+    "poster": "posters/excel-saga.jpg",
+    "link": "https://www.themoviedb.org/tv/9519",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy",
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-19",
+    "source": "screenshot",
+    "source_context": "Facebook post by Anime… — The post discusses its finale.",
+    "recommended_by": "",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "c11b0d374cfe",
+    "format": "series",
+    "author": "Shinichi Watanabe",
+    "tmdb_id": 9519,
+    "quote": "Director Shinichi Watanabe says going past the limits of a TV series felt good.",
+    "availability": "DVD",
+    "intent": "reference"
   }
 ]
