@@ -7725,6 +7725,15 @@
    "ids": [],
    "usd": 0.011235,
    "kind": "video"
+  },
+  "dbc29dc3a08b66e0030a05d5f09131b06165bd189a05fb5dfca0838af31e3928": {
+   "at": "2026-12-19T09:50:30.389Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-last-spell"
+   ],
+   "usd": 0.000622,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7814,10 +7823,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 916,
-  "media": 618,
-  "added": 718,
+  "shots": 917,
+  "media": 619,
+  "added": 719,
   "inbox": 258,
-  "usd": 3.461931
+  "usd": 3.462553
  }
 }

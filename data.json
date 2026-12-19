@@ -84879,5 +84879,33 @@
     "tmdb_id": 64140,
     "quote": "Heavy Object is peak",
     "intent": "recommendation"
+  },
+  {
+    "id": "the-last-spell",
+    "title": "The Last Spell",
+    "type": "game",
+    "year": 2023,
+    "blurb": "Defend the last bastion of humanity with your squad of heroes! Exterminate fiendish monsters with magic and brute force by night and re-build your battered city defenses by day in this tactical RPG with rogue-lite mechanics.",
+    "summary": "",
+    "poster": "posters/the-last-spell.jpg",
+    "link": "https://store.steampowered.com/app/1105670/",
+    "status": "todo",
+    "tags": [
+      "Tactics",
+      "RPG"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-19",
+    "source": "screenshot",
+    "source_context": "Facebook group RPG Sanctuary: “Passing along the recommendation!” — Recommended as a deep mix of tactics, RPG progression, base building, and defense.",
+    "recommended_by": "Patrick",
+    "ai_confidence": 0.99,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "dbc29dc3a08b",
+    "steam_appid": 1105670,
+    "quote": "It’s a mix of tactics, RPG character progression, Equipment min/maxing, base building, and base defense.",
+    "intent": "recommendation"
   }
 ]
