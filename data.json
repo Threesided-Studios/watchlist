@@ -84847,5 +84847,37 @@
     "tmdb_id": 1268127,
     "quote": "Korean Action Cinema Never Disappoints",
     "intent": "recommendation"
+  },
+  {
+    "id": "heavy-object",
+    "title": "Heavy Object",
+    "type": "anime",
+    "year": 2015,
+    "blurb": "\"Objects\" are powerful, massive weapons that change the course of warfare and are manned by Elite Object pilots.",
+    "summary": "\"Objects\" are powerful, massive weapons that change the course of warfare and are manned by Elite Object pilots. An odd Elite girl named Milinda meets Quenser, a student who aims to become a Object mechanic, with the soldier-in-training Heivia on a snowy battlefield.",
+    "poster": "posters/heavy-object.jpg",
+    "link": "https://www.themoviedb.org/tv/64140",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-19",
+    "source": "screenshot",
+    "source_context": "Instagram comments on a post by kazukithanako — Praised in a comment.",
+    "recommended_by": "kriegvenner",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "7b371b0cad84",
+    "format": "series",
+    "tmdb_id": 64140,
+    "quote": "Heavy Object is peak",
+    "intent": "recommendation"
   }
 ]
