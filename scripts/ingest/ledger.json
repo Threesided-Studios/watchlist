@@ -7691,6 +7691,15 @@
    ],
    "usd": 0.010831,
    "kind": "recommendation_thread"
+  },
+  "f5d8e6fe108df6d1349487faa1486071d1a474da121d75efa76c914c0ce9aae3": {
+   "at": "2026-12-19T04:47:05.061Z",
+   "outcome": "parsed",
+   "ids": [
+    "shinigami-s-human-life"
+   ],
+   "usd": 0.013361,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7780,10 +7789,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 912,
-  "media": 614,
+  "shots": 913,
+  "media": 615,
   "added": 716,
-  "inbox": 257,
-  "usd": 3.426018
+  "inbox": 258,
+  "usd": 3.439379
  }
 }

@@ -84794,5 +84794,29 @@
     "tmdb_id": 298754,
     "intent": "reference",
     "same_title_works": 2
+  },
+  {
+    "id": "shinigami-s-human-life",
+    "title": "Shinigami's Human Life",
+    "type": "anime",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-19",
+    "source": "screenshot",
+    "source_context": "TikTok video by Linguine Lin — Named in the caption and watch-search prompt.",
+    "recommended_by": "Linguine Lin",
+    "ai_confidence": 0.55,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "f5d8e6fe108d",
+    "format": "series",
+    "intent": "wishlist"
   }
 ]
