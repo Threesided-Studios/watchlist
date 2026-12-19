@@ -7743,6 +7743,19 @@
    ],
    "usd": 0.000667,
    "kind": "media_page_or_poster"
+  },
+  "38f96af169ae2f4b26e2c5354cf25af370bed49d6a57bb436f0af6f81e831639": {
+   "at": "2026-12-19T10:42:26.645Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-silent-sea",
+    "utopia",
+    "homecoming",
+    "the-lost-room",
+    "shining-girls"
+   ],
+   "usd": 0.01514,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7832,10 +7845,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 918,
-  "media": 620,
-  "added": 720,
+  "shots": 919,
+  "media": 621,
+  "added": 724,
   "inbox": 258,
-  "usd": 3.46322
+  "usd": 3.47836
  }
 }
