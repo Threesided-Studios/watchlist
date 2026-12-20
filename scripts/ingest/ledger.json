@@ -7780,6 +7780,20 @@
    ],
    "usd": 0.013594,
    "kind": "recommendation_thread"
+  },
+  "5b5351c25f6073c16a0b229eb32c96476fbf3079b6249e22989d8e8c00ac60b5": {
+   "at": "2026-12-20T09:15:33.839Z",
+   "outcome": "parsed",
+   "ids": [
+    "calibre",
+    "i-don-t-feel-at-home-in-this-world-anymore",
+    "the-king",
+    "orion-and-the-dark",
+    "i-lost-my-body",
+    "the-night-comes-for-us"
+   ],
+   "usd": 0.01557,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7869,10 +7883,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 921,
-  "media": 623,
-  "added": 730,
+  "shots": 922,
+  "media": 624,
+  "added": 734,
   "inbox": 258,
-  "usd": 3.505768
+  "usd": 3.521338
  }
 }
