@@ -7830,6 +7830,15 @@
    ],
    "usd": 0.000691,
    "kind": "media_page_or_poster"
+  },
+  "b1ee14727c6b52f516cbe53b1c92e919cd1b93a5f911418fccc94d724aa36634": {
+   "at": "2026-12-21T14:11:05.011Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-genius-prince-s-guide-to-raising-a-nation-out-of-debt"
+   ],
+   "usd": 0.010683,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7919,10 +7928,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 926,
-  "media": 628,
-  "added": 736,
+  "shots": 927,
+  "media": 629,
+  "added": 737,
   "inbox": 259,
-  "usd": 3.53823
+  "usd": 3.548913
  }
 }

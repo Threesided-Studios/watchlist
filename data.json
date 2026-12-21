@@ -85428,5 +85428,35 @@
     "quote": "Watch the director’s cut of this faithful Stephen King adaptation",
     "intent": "recommendation",
     "same_title_works": 3
+  },
+  {
+    "id": "the-genius-prince-s-guide-to-raising-a-nation-out-of-debt",
+    "title": "The Genius Prince's Guide to Raising a Nation Out of Debt",
+    "type": "anime",
+    "year": 2022,
+    "blurb": "Prince Wein is ready to commit treason.",
+    "summary": "Prince Wein is ready to commit treason. And who can blame him? Faced with the impossible task of ruling his pathetic little kingdom, this poor guy just can't catch a break! But with his brilliant idea of auctioning off his country, this lazy prince should be able to retire once and for all. Or that was the plan...until his treasonous schemes lead to disastrous consequences-namely, accidental victories and the favor of his people!",
+    "poster": "posters/the-genius-prince-s-guide-to-raising-a-nation-out-of-debt.jpg",
+    "link": "https://www.themoviedb.org/tv/117880",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-21",
+    "source": "screenshot",
+    "source_context": "Instagram anime clip comments — Comment identifies the anime shown in the clip.",
+    "recommended_by": "angelmercado328",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "b1ee14727c6b",
+    "format": "series",
+    "tmdb_id": 117880,
+    "intent": "reference"
   }
 ]
