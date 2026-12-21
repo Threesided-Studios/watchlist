@@ -7839,6 +7839,15 @@
    ],
    "usd": 0.010683,
    "kind": "recommendation_thread"
+  },
+  "6637812237caee7ba9b15b9c1df95ff08441902d997d0ed3008d60b020c29fb0": {
+   "at": "2026-12-21T14:21:09.760Z",
+   "outcome": "parsed",
+   "ids": [
+    "princess-lover"
+   ],
+   "usd": 0.010961,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7928,10 +7937,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 927,
-  "media": 629,
-  "added": 737,
+  "shots": 928,
+  "media": 630,
+  "added": 738,
   "inbox": 259,
-  "usd": 3.548913
+  "usd": 3.559874
  }
 }

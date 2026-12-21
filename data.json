@@ -85458,5 +85458,35 @@
     "format": "series",
     "tmdb_id": 117880,
     "intent": "reference"
+  },
+  {
+    "id": "princess-lover",
+    "title": "Princess Lover!",
+    "type": "anime",
+    "year": 2009,
+    "blurb": "Teppei Arima, who lost both of his parents in a car accident is attending the second year of high school.",
+    "summary": "Teppei Arima, who lost both of his parents in a car accident is attending the second year of high school. After being adopted by his grandfather Isshin Arima, the mightiest man in japanese economy, he is forced into the position as his grandfather’s successor, the head of the Arima Group. To be prepared for life in high society he has to attend an elite accademy for children of the higher social classes.",
+    "poster": "posters/princess-lover.jpg",
+    "link": "https://www.themoviedb.org/tv/34188",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy",
+      "Drama"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-21",
+    "source": "screenshot",
+    "source_context": "Instagram reel by _.navneetdwivediii369 — The caption identifies and describes the anime shown in the clip.",
+    "recommended_by": "_.navneetdwivediii369",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "6637812237ca",
+    "format": "series",
+    "tmdb_id": 34188,
+    "quote": "a series that combines romance, comedy, and the glamorous world of high society",
+    "intent": "recommendation"
   }
 ]
