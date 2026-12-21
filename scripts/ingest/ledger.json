@@ -7794,6 +7794,15 @@
    ],
    "usd": 0.01557,
    "kind": "recommendation_thread"
+  },
+  "050ef2d03cdc0873090e834b6339e9925c2672bb23f63df3a149d6a5ccf20a0f": {
+   "at": "2026-12-21T13:55:03.023Z",
+   "outcome": "parsed",
+   "ids": [
+    "gpt-6-3-astra"
+   ],
+   "usd": 0.014966,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -7883,10 +7892,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 922,
-  "media": 624,
+  "shots": 923,
+  "media": 625,
   "added": 734,
-  "inbox": 258,
-  "usd": 3.521338
+  "inbox": 259,
+  "usd": 3.536304
  }
 }

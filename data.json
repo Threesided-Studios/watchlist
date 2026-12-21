@@ -85343,5 +85343,29 @@
     "screenshot": "5b5351c25f60",
     "tmdb_id": 586940,
     "intent": "recommendation"
+  },
+  {
+    "id": "gpt-6-3-astra",
+    "title": "GPT-6.3 Astra",
+    "type": "software",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "",
+    "status": "inbox",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-21",
+    "source": "screenshot",
+    "source_context": "Instagram post by artificialintelligence.hub — Described as helping build a Wi-Fi-based home movement detection system.",
+    "recommended_by": "artificialintelligence.hub",
+    "ai_confidence": 0.65,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "050ef2d03cdc",
+    "quote": "A developer used GPT-6.3 Astra to build a system that detects movement inside his home using Wi-Fi signals",
+    "intent": "reference"
   }
 ]
