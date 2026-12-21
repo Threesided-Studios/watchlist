@@ -83809,7 +83809,7 @@
     "year": null,
     "blurb": "Opportunity Village, Las Vegas",
     "summary": "",
-    "poster": "",
+    "poster": "posters/forest-express-at-opportunity-village.jpg",
     "link": "https://www.google.com/maps/search/Forest%20Express%20at%20Opportunity%20Village%2C%20Opportunity%20Village%2C%20Las%20Vegas",
     "status": "todo",
     "tags": [],
@@ -83825,7 +83825,8 @@
     "screenshot": "f7ebb49b4693",
     "quote": "Visitors call it \"like Disneyland but cheaper\"",
     "location": "Opportunity Village, Las Vegas",
-    "intent": "recommendation"
+    "intent": "recommendation",
+    "art_via": "DuckDuckGo Images"
   },
   {
     "id": "dragon-ball-super",
