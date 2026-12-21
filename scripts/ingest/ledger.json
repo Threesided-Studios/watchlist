@@ -7803,6 +7803,33 @@
    ],
    "usd": 0.014966,
    "kind": "article_or_post"
+  },
+  "f91cd99788078b30a6308833955722a534f49cdaceea932f411555a90b9a3eaa": {
+   "at": "2026-12-21T13:58:56.216Z",
+   "outcome": "parsed",
+   "ids": [
+    "renaissance"
+   ],
+   "usd": 0.00062,
+   "kind": "article_or_post"
+  },
+  "fb3bca120b2648d0aae5408fbbe5498c35fe3b70b982de6bcdc4aff8b1872382": {
+   "at": "2026-12-21T13:58:56.780Z",
+   "outcome": "parsed",
+   "ids": [
+    "death-machine"
+   ],
+   "usd": 0.000615,
+   "kind": "media_page_or_poster"
+  },
+  "c020835a8afe66e58154f1d78bc7310e7240ec51c08869b2379f40fef8ccdfe4": {
+   "at": "2026-12-21T13:58:56.370Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-lawnmower-man"
+   ],
+   "usd": 0.000691,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -7892,10 +7919,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 923,
-  "media": 625,
-  "added": 734,
+  "shots": 926,
+  "media": 628,
+  "added": 736,
   "inbox": 259,
-  "usd": 3.536304
+  "usd": 3.53823
  }
 }
