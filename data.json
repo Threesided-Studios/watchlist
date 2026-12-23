@@ -85995,5 +85995,61 @@
     "tmdb_id": 207493,
     "quote": "It's a Peak anime. All time favourite anime of mine",
     "intent": "recommendation"
+  },
+  {
+    "id": "the-academy-s-lowest-rank",
+    "title": "The Academy’s Lowest Rank",
+    "type": "video",
+    "year": null,
+    "blurb": "",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.youtube.com/results?search_query=The%20Academy%E2%80%99s%20Lowest%20Rank",
+    "status": "todo",
+    "tags": [
+      "Anime"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-23",
+    "source": "screenshot",
+    "source_context": "Instagram post by myanimeworld01 — Named as the title of a playable anime story on Toonshow.",
+    "recommended_by": "myanimeworld01",
+    "ai_confidence": 0.91,
+    "enriched_via": "",
+    "match_ok": false,
+    "screenshot": "9f1045ff70cc",
+    "quote": "The strictest professor at Kilnworth kicked at his face twice. He never blinked.",
+    "availability": "Toonshow",
+    "intent": "recommendation"
+  },
+  {
+    "id": "speechless",
+    "title": "Speechless",
+    "type": "show",
+    "year": 2016,
+    "blurb": "Maya DiMeo is a mom on a mission who will do anything for her husband, Jimmy, and kids Ray, Dylan, and JJ, her eldest son with special needs.",
+    "summary": "Maya DiMeo is a mom on a mission who will do anything for her husband, Jimmy, and kids Ray, Dylan, and JJ, her eldest son with special needs. As Maya fights injustices both real and imagined, the family works to make a new home for themselves and searches for just the right person to give JJ his “voice.”",
+    "poster": "posters/speechless.jpg",
+    "link": "https://www.themoviedb.org/tv/67040",
+    "status": "todo",
+    "tags": [
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-23",
+    "source": "screenshot",
+    "source_context": "Instagram post by netflixnmovies — The post says “Love this show” and describes the series.",
+    "recommended_by": "netflixnmovies",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "1954926b9d25",
+    "tmdb_id": 67040,
+    "quote": "A comedy series following the DiMeo family as they navigate everyday challenges while raising JJ",
+    "availability": "Hulu, Disney+",
+    "intent": "recommendation",
+    "same_title_works": 8
   }
 ]

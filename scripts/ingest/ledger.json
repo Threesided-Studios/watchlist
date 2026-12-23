@@ -7894,6 +7894,24 @@
    ],
    "usd": 0.010752,
    "kind": "recommendation_thread"
+  },
+  "9f1045ff70cc5ee1f43846d2ce00250edeef5a7971488e16756f34801949cbfa": {
+   "at": "2026-12-23T23:41:39.187Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-academy-s-lowest-rank"
+   ],
+   "usd": 0.000619,
+   "kind": "video"
+  },
+  "1954926b9d25a5dffdbd0c66c33dcd8777ac0e2e3f63e80dad38a412565c4bcb": {
+   "at": "2026-12-23T23:41:39.070Z",
+   "outcome": "parsed",
+   "ids": [
+    "speechless"
+   ],
+   "usd": 0.000742,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -7983,10 +8001,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 933,
-  "media": 635,
-  "added": 742,
+  "shots": 935,
+  "media": 637,
+  "added": 744,
   "inbox": 259,
-  "usd": 3.594267
+  "usd": 3.595628
  }
 }
