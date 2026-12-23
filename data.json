@@ -85933,5 +85933,34 @@
     "tmdb_id": 38420,
     "availability": "Crunchyroll; Crunchyroll Amazon Channel",
     "intent": "recommendation"
+  },
+  {
+    "id": "this-monster-wants-to-eat-me",
+    "title": "This Monster Wants to Eat Me",
+    "type": "anime",
+    "year": 2025,
+    "blurb": "Hinako lives alone by the sea, quietly drifting through life after losing her family years ago.",
+    "summary": "Hinako lives alone by the sea, quietly drifting through life after losing her family years ago. One day, a mermaid named Shiori saves her from a monster and says she’s come to eat her—just not yet. Until then, Shiori will stay by her side and keep her safe. In that moment, a deep hope swells in Hinako: Maybe this girl can finally grant her the ending she’s been waiting for.",
+    "poster": "posters/this-monster-wants-to-eat-me.jpg",
+    "link": "https://www.themoviedb.org/tv/274810",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Drama"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-23",
+    "source": "screenshot",
+    "source_context": "Instagram comments on a post by animation_explained4 — Commenters identify the anime and express interest in watching it.",
+    "recommended_by": "tynasimi",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "774abf9ba935",
+    "format": "series",
+    "tmdb_id": 274810,
+    "quote": "OK now I want to watch the whole anime",
+    "intent": "wishlist"
   }
 ]

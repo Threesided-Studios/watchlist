@@ -7876,6 +7876,15 @@
    ],
    "usd": 0.01174,
    "kind": "recommendation_thread"
+  },
+  "774abf9ba935784ad8f3d715f306c45449ea7682f7c92f75c7a210f76c01dc84": {
+   "at": "2026-12-23T07:58:06.199Z",
+   "outcome": "parsed",
+   "ids": [
+    "this-monster-wants-to-eat-me"
+   ],
+   "usd": 0.010643,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7965,10 +7974,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 931,
-  "media": 633,
-  "added": 740,
+  "shots": 932,
+  "media": 634,
+  "added": 741,
   "inbox": 259,
-  "usd": 3.572872
+  "usd": 3.583515
  }
 }
