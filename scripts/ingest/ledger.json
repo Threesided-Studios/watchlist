@@ -7866,6 +7866,16 @@
    ],
    "usd": 0.000616,
    "kind": "media_page_or_poster"
+  },
+  "5e52b60e30658c8400d30692cf9bfc8665ad08ed87aaa54e55ee542798656ead": {
+   "at": "2026-12-23T07:50:33.902Z",
+   "outcome": "parsed",
+   "ids": [
+    "yosuga-no-sora",
+    "school-days"
+   ],
+   "usd": 0.01174,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -7955,10 +7965,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 930,
-  "media": 632,
+  "shots": 931,
+  "media": 633,
   "added": 740,
   "inbox": 259,
-  "usd": 3.561132
+  "usd": 3.572872
  }
 }
