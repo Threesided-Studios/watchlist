@@ -7857,6 +7857,15 @@
    ],
    "usd": 0.000642,
    "kind": "software_or_repo"
+  },
+  "36ab79d4d2ee05b0d70213afd8b181d16f81d74003f464241313535421a7dd0a": {
+   "at": "2026-12-23T07:46:40.555Z",
+   "outcome": "parsed",
+   "ids": [
+    "is-this-a-zombie"
+   ],
+   "usd": 0.000616,
+   "kind": "media_page_or_poster"
   }
  },
  "dismissed": [
@@ -7946,10 +7955,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 929,
-  "media": 631,
-  "added": 739,
+  "shots": 930,
+  "media": 632,
+  "added": 740,
   "inbox": 259,
-  "usd": 3.560516
+  "usd": 3.561132
  }
 }

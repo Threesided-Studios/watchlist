@@ -85902,5 +85902,36 @@
     "stars": 4837,
     "language": "Python",
     "pushed": "2025-10-17"
+  },
+  {
+    "id": "is-this-a-zombie",
+    "title": "Is This a Zombie?",
+    "type": "anime",
+    "year": 2011,
+    "blurb": "Ayumu was murdered by a serial killer and resurrected as a zombie by a cute little Necromancer.",
+    "summary": "Ayumu was murdered by a serial killer and resurrected as a zombie by a cute little Necromancer. Then he got mixed up with a magical girl and a vampire ninja! With a harem like this, Ayumu could end up even deader before figuring out who killed him!",
+    "poster": "posters/is-this-a-zombie.jpg",
+    "link": "https://www.themoviedb.org/tv/38420",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-23",
+    "source": "screenshot",
+    "source_context": "Instagram post by dr.kamui: “ECCHI ANIME YOU MIGHT HAVE MISSED...” — Featured in a post recommending overlooked ecchi anime.",
+    "recommended_by": "dr.kamui",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "36ab79d4d2ee",
+    "format": "series",
+    "tmdb_id": 38420,
+    "availability": "Crunchyroll; Crunchyroll Amazon Channel",
+    "intent": "recommendation"
   }
 ]
