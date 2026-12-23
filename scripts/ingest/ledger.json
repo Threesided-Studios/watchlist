@@ -7848,6 +7848,15 @@
    ],
    "usd": 0.010961,
    "kind": "video"
+  },
+  "f748fce8beb47c2740f1d6239d7fac6ba3d20482c6f9a57de7b93f784efbaa4f": {
+   "at": "2026-12-23T07:37:50.506Z",
+   "outcome": "parsed",
+   "ids": [
+    "hunyuan3d-2-1"
+   ],
+   "usd": 0.000642,
+   "kind": "software_or_repo"
   }
  },
  "dismissed": [
@@ -7937,10 +7946,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 928,
-  "media": 630,
-  "added": 738,
+  "shots": 929,
+  "media": 631,
+  "added": 739,
   "inbox": 259,
-  "usd": 3.559874
+  "usd": 3.560516
  }
 }

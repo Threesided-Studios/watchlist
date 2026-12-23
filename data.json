@@ -85868,5 +85868,39 @@
     "language": "TypeScript",
     "license": "MIT",
     "pushed": "2026-12-19"
+  },
+  {
+    "id": "hunyuan3d-2-1",
+    "title": "Hunyuan3D-2.1",
+    "type": "repo",
+    "year": 2025,
+    "blurb": "From Images to High-Fidelity 3D Assets with Production-Ready PBR Material",
+    "summary": "",
+    "poster": "posters/hunyuan3d-2-1.jpg",
+    "link": "https://3d.hunyuan.tencent.com/",
+    "status": "todo",
+    "tags": [
+      "3d",
+      "3d-Aigc",
+      "3d-Generation",
+      "Hunyuan3d"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-23",
+    "source": "screenshot",
+    "source_context": "Instagram post by simplifynai: “02 - Hunyuan3D 2.1” — Highlighted as an image-to-3D system that produces production-ready PBR materials.",
+    "recommended_by": "simplifynai",
+    "ai_confidence": 0.99,
+    "enriched_via": "GitHubRepo",
+    "match_ok": true,
+    "screenshot": "f748fce8beb4",
+    "author": "Tencent-Hunyuan",
+    "quote": "Tencent's image-to-3D system that ships production-ready PBR materials, not just a gray mesh.",
+    "intent": "recommendation",
+    "repo_url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+    "stars": 4837,
+    "language": "Python",
+    "pushed": "2025-10-17"
   }
 ]
