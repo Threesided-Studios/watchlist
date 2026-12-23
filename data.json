@@ -85962,5 +85962,38 @@
     "tmdb_id": 274810,
     "quote": "OK now I want to watch the whole anime",
     "intent": "wishlist"
+  },
+  {
+    "id": "the-aristocrat-s-otherworldly-adventure-serving-gods-who-go-too-far",
+    "title": "The Aristocrat's Otherworldly Adventure: Serving Gods Who Go Too Far",
+    "type": "anime",
+    "year": 2023,
+    "blurb": "After dying in the act of stopping a crime in modern Japan, our hero is reincarnated as Cain von Silford, third son of a noble family in a world of swords and sorcery.",
+    "summary": "After dying in the act of stopping a crime in modern Japan, our hero is reincarnated as Cain von Silford, third son of a noble family in a world of swords and sorcery. In his new life, all children receive a blessing from the gods...but Cain is unexpectedly blessed with an absolutely enormous, over-the-top cornucopia of magical powers. If his dream of traveling the world as a free spirit is to come true, he can't reveal too much of his potential to the wrong people. A light-hearted, escapist adventure in another world begins!",
+    "poster": "posters/the-aristocrat-s-otherworldly-adventure-serving-gods-who-go-too-far.jpg",
+    "link": "https://www.themoviedb.org/tv/207493",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy",
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-23",
+    "source": "screenshot",
+    "source_context": "Instagram post by kai_animejuju, comments — Named by two commenters; another calls it a favourite.",
+    "recommended_by": "_akhrieuuuu",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "e9c6b43c2288",
+    "format": "series",
+    "tmdb_id": 207493,
+    "quote": "It's a Peak anime. All time favourite anime of mine",
+    "intent": "recommendation"
   }
 ]
