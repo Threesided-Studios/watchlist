@@ -8068,7 +8068,16 @@
   "tool:gpt",
   "game:gpt-5-6-terra",
   "tool:monarch-money-killer",
-  "tool:after-effects-killer"
+  "tool:after-effects-killer",
+  "game:claude-fable-5",
+  "tool:pi",
+  "book:8-000-phone-agent",
+  "game:qwen3-8-27b",
+  "tool:gemini",
+  "tool:perplexity",
+  "tool:gpt-image",
+  "game:gpt-5-6-luna",
+  "screen:war-of-the-worlds"
  ],
  "totals": {
   "shots": 940,
