@@ -7948,6 +7948,16 @@
    ],
    "usd": 0.010702,
    "kind": "recommendation_thread"
+  },
+  "152bc46e1362a7b94632145e9c99bd7458c4acad4a520890502c304bf77387d5": {
+   "at": "2026-12-25T10:43:17.108Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-shadow-s-edge",
+    "the-human-centipede-first-sequence"
+   ],
+   "usd": 0.01163,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -8034,13 +8044,37 @@
   "tool:pi",
   "tool:monarch-money-killer",
   "tool:after-effects-killer",
-  "screen:phantom-thieves"
+  "screen:phantom-thieves",
+  "tool:gpt-6-3-astra",
+  "article:surveillance-investigator-course",
+  "tool:ddos-guard",
+  "tool:douyin-mall",
+  "tool:geniptv",
+  "tool:magistv",
+  "tool:megacloud",
+  "tool:myflixerz",
+  "tool:private-layer",
+  "tool:rapidgator",
+  "tool:rutracker",
+  "tool:savefrom",
+  "article:fire-bolt",
+  "game:gilded-flagon",
+  "tool:google-business-profile",
+  "tool:seedream-5-0-pro",
+  "tool:nano-banana-pro",
+  "tool:nano-banana",
+  "tool:seedream-4-5",
+  "tool:seedream-5-0-lite",
+  "tool:gpt",
+  "game:gpt-5-6-terra",
+  "tool:monarch-money-killer",
+  "tool:after-effects-killer"
  ],
  "totals": {
-  "shots": 939,
-  "media": 641,
-  "added": 748,
+  "shots": 940,
+  "media": 642,
+  "added": 750,
   "inbox": 259,
-  "usd": 3.628533
+  "usd": 3.640163
  }
 }
