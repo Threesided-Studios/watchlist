@@ -86051,5 +86051,38 @@
     "availability": "Hulu, Disney+",
     "intent": "recommendation",
     "same_title_works": 8
+  },
+  {
+    "id": "clevatess",
+    "title": "Clevatess",
+    "type": "anime",
+    "year": 2025,
+    "blurb": "One of the Lords of Dark Beasts, Clevatess’s reign shatters when he revives a hero he personally slayed and adopts an orphaned humanoid baby—the last hope to save a dying world.",
+    "summary": "One of the Lords of Dark Beasts, Clevatess’s reign shatters when he revives a hero he personally slayed and adopts an orphaned humanoid baby—the last hope to save a dying world. Now bound together, what fate awaits this unlikely trio?",
+    "poster": "posters/clevatess.jpg",
+    "link": "https://www.themoviedb.org/tv/258348",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy",
+      "Drama"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-25",
+    "source": "screenshot",
+    "source_context": "Facebook post about Clevatess — The poster praises its fast-paced, chaotic opening episode.",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "2eba60373902",
+    "format": "series",
+    "tmdb_id": 258348,
+    "quote": "Y’all know I love me a good anime that gets into some shit as soon as the opening credits are over.",
+    "intent": "recommendation"
   }
 ]
