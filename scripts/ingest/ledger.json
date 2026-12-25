@@ -7930,6 +7930,24 @@
    ],
    "usd": 0.000629,
    "kind": "video"
+  },
+  "e4cbe69ea0b92b3c89ddbcdc5a34f7a1150c05f205ab5122b54f1dec70a0e587": {
+   "at": "2026-12-25T10:33:53.179Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-titan"
+   ],
+   "usd": 0.010652,
+   "kind": "recommendation_thread"
+  },
+  "20f25aa3445465a3cbfa2cc4bd7cba74f599b749a7bac2e06afb80eb32c19938": {
+   "at": "2026-12-25T10:33:52.978Z",
+   "outcome": "parsed",
+   "ids": [
+    "a-x-l"
+   ],
+   "usd": 0.010702,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -8019,10 +8037,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 937,
-  "media": 639,
-  "added": 746,
+  "shots": 939,
+  "media": 641,
+  "added": 748,
   "inbox": 259,
-  "usd": 3.607179
+  "usd": 3.628533
  }
 }

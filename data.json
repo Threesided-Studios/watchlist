@@ -86113,5 +86113,61 @@
     "quote": "Tessa and Hardin struggle to rebuild their complicated relationship as new opportunities, jealousy and painful secrets threaten to tear them apart",
     "availability": "Prime Video; The Roku Channel (USA)",
     "intent": "recommendation"
+  },
+  {
+    "id": "the-titan",
+    "title": "The Titan",
+    "type": "movie",
+    "year": 2018,
+    "blurb": "On a bleak future Earth, a soldier endures a radical genetic transformation to save humanity.",
+    "summary": "On a bleak future Earth, a soldier endures a radical genetic transformation to save humanity. But his wife fears he's becoming more creature than man.",
+    "poster": "posters/the-titan.jpg",
+    "link": "https://www.themoviedb.org/movie/476926",
+    "status": "todo",
+    "tags": [
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-25",
+    "source": "screenshot",
+    "source_context": "Instagram reel comments — Comment identifies the movie in the reel.",
+    "recommended_by": "titoblakeskitchen",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "e4cbe69ea0b9",
+    "tmdb_id": 476926,
+    "intent": "reference"
+  },
+  {
+    "id": "a-x-l",
+    "title": "A-X-L",
+    "type": "movie",
+    "year": 2018,
+    "blurb": "The life of a teenage boy is forever altered by a chance encounter with cutting edge military technology.",
+    "summary": "The life of a teenage boy is forever altered by a chance encounter with cutting edge military technology.",
+    "poster": "posters/a-x-l.jpg",
+    "link": "https://www.themoviedb.org/movie/438590",
+    "status": "todo",
+    "tags": [
+      "Sci-Fi",
+      "Action",
+      "Adventure",
+      "Family"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-25",
+    "source": "screenshot",
+    "source_context": "Instagram comments on a film.unboxed video — Identified in reply to a request for the movie name.",
+    "recommended_by": "denis._sebastian",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "20f25aa34454",
+    "tmdb_id": 438590,
+    "intent": "reference"
   }
 ]
