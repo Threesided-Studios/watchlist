@@ -86084,5 +86084,34 @@
     "tmdb_id": 258348,
     "quote": "Y’all know I love me a good anime that gets into some shit as soon as the opening credits are over.",
     "intent": "recommendation"
+  },
+  {
+    "id": "after-we-collided",
+    "title": "After We Collided",
+    "type": "movie",
+    "year": 2020,
+    "blurb": "Tessa finds herself struggling with her complicated relationship with Hardin; she faces a dilemma that could change their lives forever.",
+    "summary": "Tessa finds herself struggling with her complicated relationship with Hardin; she faces a dilemma that could change their lives forever.",
+    "poster": "posters/after-we-collided.jpg",
+    "link": "https://www.themoviedb.org/movie/613504",
+    "status": "todo",
+    "tags": [
+      "Drama",
+      "Romance"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-25",
+    "source": "screenshot",
+    "source_context": "Instagram post by netflixnmovies — The post describes Tessa and Hardin’s relationship and lists where to watch the film.",
+    "recommended_by": "netflixnmovies",
+    "ai_confidence": 0.99,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "ac8745d030e2",
+    "tmdb_id": 613504,
+    "quote": "Tessa and Hardin struggle to rebuild their complicated relationship as new opportunities, jealousy and painful secrets threaten to tear them apart",
+    "availability": "Prime Video; The Roku Channel (USA)",
+    "intent": "recommendation"
   }
 ]

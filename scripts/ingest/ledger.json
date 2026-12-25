@@ -7921,6 +7921,15 @@
    ],
    "usd": 0.010922,
    "kind": "article_or_post"
+  },
+  "ac8745d030e2ef8ae16f8435a07f3f42abb9eb225dff37ddd6d34be8127fef59": {
+   "at": "2026-12-25T09:57:09.757Z",
+   "outcome": "parsed",
+   "ids": [
+    "after-we-collided"
+   ],
+   "usd": 0.000629,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -8010,10 +8019,10 @@
   "screen:phantom-thieves"
  ],
  "totals": {
-  "shots": 936,
-  "media": 638,
-  "added": 745,
+  "shots": 937,
+  "media": 639,
+  "added": 746,
   "inbox": 259,
-  "usd": 3.60655
+  "usd": 3.607179
  }
 }
