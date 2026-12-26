@@ -7958,6 +7958,15 @@
    ],
    "usd": 0.01163,
    "kind": "recommendation_thread"
+  },
+  "a11994874dcb191235a83fe51719e14a48c8dd4fdeb9f875732a4c1c67d9fa92": {
+   "at": "2026-12-26T22:30:02.343Z",
+   "outcome": "parsed",
+   "ids": [
+    "and-you-thought-there-is-never-a-girl-online"
+   ],
+   "usd": 0.01085,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -8080,10 +8089,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 940,
-  "media": 642,
-  "added": 750,
+  "shots": 941,
+  "media": 643,
+  "added": 751,
   "inbox": 259,
-  "usd": 3.640163
+  "usd": 3.651013
  }
 }

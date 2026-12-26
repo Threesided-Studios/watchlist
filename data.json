@@ -86094,5 +86094,33 @@
     "notes": "",
     "rating": null,
     "added": "2026-12-25"
+  },
+  {
+    "id": "and-you-thought-there-is-never-a-girl-online",
+    "title": "And You Thought There Is Never a Girl Online?",
+    "type": "anime",
+    "year": 2016,
+    "blurb": "After Hideki Nishimura confesses to a girl online, he is shocked when she turns out to be a boy.",
+    "summary": "After Hideki Nishimura confesses to a girl online, he is shocked when she turns out to be a boy. Traumatized, he swears to never trust any “girl” players. That is, until one confesses to him! Ako Tamaki is a beautiful loner who has trouble differentiating between what’s reality and the online world she spends so much of her time in. Can Hideki and his guild friends help fix socially inept Ako?",
+    "poster": "posters/and-you-thought-there-is-never-a-girl-online.jpg",
+    "link": "https://www.themoviedb.org/tv/65948",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Comedy"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-26",
+    "source": "screenshot",
+    "source_context": "Instagram anime post: “He Got Rejected Online, But Found Love in His Own Guild!” — A reply names the anime shown in the post.",
+    "recommended_by": "mohiit.r1",
+    "ai_confidence": 0.98,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "a11994874dcb",
+    "format": "series",
+    "tmdb_id": 65948,
+    "intent": "reference"
   }
 ]
