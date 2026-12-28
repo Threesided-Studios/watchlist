@@ -7967,6 +7967,49 @@
    ],
    "usd": 0.01085,
    "kind": "recommendation_thread"
+  },
+  "d2d118a334349d078af1b6f872d09918849ef599a709233e5c41beeaa9625d8b": {
+   "at": "2026-12-28T20:39:31.367Z",
+   "outcome": "no-titles",
+   "ids": [],
+   "usd": 0.009862,
+   "kind": "video"
+  },
+  "886a139e17caf52d0245dc2ae57dedd3dcf87e324475291f5894e42576fe63dc": {
+   "at": "2026-12-28T20:39:31.744Z",
+   "outcome": "parsed",
+   "ids": [
+    "darling-in-the-franxx"
+   ],
+   "usd": 0.000618,
+   "kind": "video"
+  },
+  "d6f4270900b6a2aedbf49febd87b46d900633ccc8d50fd0f43de8877ebcbae77": {
+   "at": "2026-12-28T20:39:31.345Z",
+   "outcome": "parsed",
+   "ids": [
+    "redo-of-healer"
+   ],
+   "usd": 0.010843,
+   "kind": "video"
+  },
+  "856159d4e53429bdc072cbfcc38c5b6755acf9c2f5773c6f749ecd3babe291f6": {
+   "at": "2026-12-28T20:39:31.833Z",
+   "outcome": "parsed",
+   "ids": [
+    "chained-soldier"
+   ],
+   "usd": 0.000612,
+   "kind": "video"
+  },
+  "1f665484ba4664404de616d5b50e3b295276541080d5bd7a666b661254832605": {
+   "at": "2026-12-28T20:39:36.275Z",
+   "outcome": "parsed",
+   "ids": [
+    "why-the-hell-are-you-here-teacher"
+   ],
+   "usd": 0.010892,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -8089,10 +8132,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 941,
-  "media": 643,
+  "shots": 946,
+  "media": 648,
   "added": 751,
   "inbox": 259,
-  "usd": 3.651013
+  "usd": 3.68384
  }
 }
