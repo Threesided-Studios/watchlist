@@ -86407,5 +86407,32 @@
     "map_url": "https://www.google.com/maps/search/Neighborhood%20Bar%2C%206138%20W.%20Charleston",
     "lat": 36.1600587,
     "lon": -115.2252567
+  },
+  {
+    "id": "john-mull-s-road-kill-grill",
+    "title": "John Mull's Road Kill Grill",
+    "type": "place",
+    "year": null,
+    "blurb": "Vegas",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.google.com/maps/search/John%20Mull's%20Road%20Kill%20Grill%2C%20Vegas",
+    "status": "todo",
+    "tags": [
+      "Barbecue"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-29",
+    "source": "screenshot",
+    "source_context": "Facebook video by Vegas: “Oldest & Best BBQ Spot in Vega...” — Presented as an old and notable BBQ spot in Vegas.",
+    "recommended_by": "Vegas",
+    "ai_confidence": 0.96,
+    "enriched_via": "Nominatim",
+    "match_ok": false,
+    "screenshot": "12b673cff1f3",
+    "quote": "Oldest & Best BBQ Spot in Vega...",
+    "location": "Vegas",
+    "intent": "recommendation"
   }
 ]

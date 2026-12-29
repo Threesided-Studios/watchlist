@@ -8029,6 +8029,15 @@
    ],
    "usd": 0.000659,
    "kind": "place_or_map"
+  },
+  "12b673cff1f3b337d36d3067584cbcdc6e72a28380995ba31a209ec0eac72a29": {
+   "at": "2026-12-29T22:10:51.882Z",
+   "outcome": "parsed",
+   "ids": [
+    "john-mull-s-road-kill-grill"
+   ],
+   "usd": 0.000619,
+   "kind": "place_or_map"
   }
  },
  "dismissed": [
@@ -8151,10 +8160,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 948,
-  "media": 650,
-  "added": 753,
+  "shots": 949,
+  "media": 651,
+  "added": 754,
   "inbox": 259,
-  "usd": 3.696783
+  "usd": 3.697402
  }
 }
