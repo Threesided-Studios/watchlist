@@ -86379,5 +86379,33 @@
     "tmdb_id": 283428,
     "quote": "The writing completely avoids the romance tropes that most people hate and just focuses on character development.",
     "intent": "recommendation"
+  },
+  {
+    "id": "neighborhood-bar",
+    "title": "Neighborhood Bar",
+    "type": "place",
+    "year": null,
+    "blurb": "bar · 6138 West Charleston Boulevard, Charleston Heights, Las Vegas, Nevada",
+    "summary": "",
+    "poster": "",
+    "link": "https://neighborhoodbarlv.com/",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-29",
+    "source": "screenshot",
+    "source_context": "Facebook story by Amy — The story shares a flyer advertising a Tuesday show there.",
+    "recommended_by": "Amy",
+    "ai_confidence": 0.91,
+    "enriched_via": "Nominatim",
+    "match_ok": true,
+    "screenshot": "cf5ec2653e09",
+    "quote": "Free Show Free Parking",
+    "location": "6138 West Charleston Boulevard, Charleston Heights, Las Vegas, Nevada",
+    "intent": "recommendation",
+    "map_url": "https://www.google.com/maps/search/Neighborhood%20Bar%2C%206138%20W.%20Charleston",
+    "lat": 36.1600587,
+    "lon": -115.2252567
   }
 ]

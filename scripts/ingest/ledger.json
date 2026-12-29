@@ -8020,6 +8020,15 @@
    ],
    "usd": 0.012284,
    "kind": "recommendation_thread"
+  },
+  "cf5ec2653e09c003319aed7fdc3b7821cb932c01f86437955244f6363a516cf0": {
+   "at": "2026-12-29T21:33:51.693Z",
+   "outcome": "parsed",
+   "ids": [
+    "neighborhood-bar"
+   ],
+   "usd": 0.000659,
+   "kind": "place_or_map"
   }
  },
  "dismissed": [
@@ -8142,10 +8151,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 947,
-  "media": 649,
-  "added": 752,
+  "shots": 948,
+  "media": 650,
+  "added": 753,
   "inbox": 259,
-  "usd": 3.696124
+  "usd": 3.696783
  }
 }
