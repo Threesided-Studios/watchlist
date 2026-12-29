@@ -8010,6 +8010,16 @@
    ],
    "usd": 0.010892,
    "kind": "video"
+  },
+  "ced3ca677b27489075116463761ccd04295870bc1f6f4a5e458c33dafb5df37b": {
+   "at": "2026-12-29T13:43:28.967Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-ramparts-of-ice",
+    "you-and-i-are-polar-opposites"
+   ],
+   "usd": 0.012284,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -8132,10 +8142,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 946,
-  "media": 648,
-  "added": 751,
+  "shots": 947,
+  "media": 649,
+  "added": 752,
   "inbox": 259,
-  "usd": 3.68384
+  "usd": 3.696124
  }
 }

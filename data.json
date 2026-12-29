@@ -86350,5 +86350,34 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "pushed": "2026-12-28"
+  },
+  {
+    "id": "the-ramparts-of-ice",
+    "title": "The Ramparts of Ice",
+    "type": "anime",
+    "year": 2026,
+    "blurb": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+    "summary": "Weighed down by memories she can't shake, high schooler Koyuki Hikawa keeps everyone at arm's length — until three schoolmates draw her out of her shell.",
+    "poster": "posters/the-ramparts-of-ice.jpg",
+    "link": "https://www.themoviedb.org/tv/283428",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Drama"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-29",
+    "source": "screenshot",
+    "source_context": "Reddit r/anime comment thread — Praised for its production, writing and character development.",
+    "recommended_by": "Bikerider42",
+    "ai_confidence": 0.94,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "ced3ca677b27",
+    "format": "series",
+    "tmdb_id": 283428,
+    "quote": "The writing completely avoids the romance tropes that most people hate and just focuses on character development.",
+    "intent": "recommendation"
   }
 ]
