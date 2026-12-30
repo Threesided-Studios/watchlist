@@ -86459,5 +86459,37 @@
     "match_ok": false,
     "screenshot": "bb62cef0ffb7",
     "intent": "recommendation"
+  },
+  {
+    "id": "cyberpunk-edgerunners",
+    "title": "Cyberpunk: Edgerunners",
+    "type": "anime",
+    "year": 2022,
+    "blurb": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
+    "summary": "In a dystopia riddled with corruption and cybernetic implants, a talented but reckless street kid strives to become a mercenary outlaw — an edgerunner.",
+    "poster": "posters/cyberpunk-edgerunners.jpg",
+    "link": "https://www.themoviedb.org/tv/105248",
+    "status": "todo",
+    "tags": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Fantasy",
+      "Crime"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-30",
+    "source": "screenshot",
+    "source_context": "Reddit r/AnimeReccomendations: “Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! Is amazing” — Mentioned as a comparison; the poster says it is in their backlog.",
+    "recommended_by": "",
+    "ai_confidence": 0.96,
+    "enriched_via": "TMDB",
+    "match_ok": true,
+    "screenshot": "8dd13f9294b3",
+    "format": "series",
+    "tmdb_id": 105248,
+    "intent": "recommendation"
   }
 ]

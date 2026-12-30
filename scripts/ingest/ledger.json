@@ -8047,6 +8047,23 @@
    ],
    "usd": 0.000616,
    "kind": "article_or_post"
+  },
+  "31c90cc3b0e1351df9b7c877c7818f64fdc7b0d5dcae0b85886e420f419b2e81": {
+   "at": "2026-12-30T06:50:27.306Z",
+   "outcome": "not-media",
+   "ids": [],
+   "usd": 0.000073,
+   "kind": "private_chat"
+  },
+  "8dd13f9294b36c7ac0a89a9ce55d5bdfe13ac724c9ee59c4cd1f6b88a04c5d1c": {
+   "at": "2026-12-30T06:50:27.258Z",
+   "outcome": "parsed",
+   "ids": [
+    "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
+    "cyberpunk-edgerunners"
+   ],
+   "usd": 0.012512,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -8169,10 +8186,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 950,
-  "media": 652,
-  "added": 755,
+  "shots": 952,
+  "media": 653,
+  "added": 756,
   "inbox": 259,
-  "usd": 3.698018
+  "usd": 3.710603
  }
 }
