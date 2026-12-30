@@ -8064,6 +8064,25 @@
    ],
    "usd": 0.012512,
    "kind": "recommendation_thread"
+  },
+  "e5a8bc2d4fe52fa6a8ea41198389f71face02af03e2e52177170efd6a2dbf244": {
+   "at": "2026-12-30T07:14:23.391Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-burbs",
+    "only-murders-in-the-building",
+    "elsbeth",
+    "high-potential",
+    "wild-cards",
+    "poker-face",
+    "the-wolf-of-snow-hollow",
+    "werewolves-within",
+    "reunion",
+    "the-thursday-murder-club",
+    "see-how-they-run"
+   ],
+   "usd": 0.020857,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -8186,10 +8205,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 952,
-  "media": 653,
-  "added": 756,
+  "shots": 953,
+  "media": 654,
+  "added": 765,
   "inbox": 259,
-  "usd": 3.710603
+  "usd": 3.73146
  }
 }
