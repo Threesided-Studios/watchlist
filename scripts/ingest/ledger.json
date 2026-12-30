@@ -8083,6 +8083,22 @@
    ],
    "usd": 0.020857,
    "kind": "recommendation_thread"
+  },
+  "dd8539dc07bc0238b6385448b1e0e195d5effa339e5404b66aa5eaeac5ce5f3b": {
+   "at": "2026-12-30T12:40:59.164Z",
+   "outcome": "parsed",
+   "ids": [
+    "fergusons-downtown",
+    "alexander-library",
+    "maeve-and-rayne",
+    "kids-empire",
+    "sky-zone",
+    "uptown-jungle",
+    "wonder-play-cafe",
+    "dinosaur-outpost"
+   ],
+   "usd": 0.018283,
+   "kind": "list_or_ranking"
   }
  },
  "dismissed": [
@@ -8205,10 +8221,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 953,
-  "media": 654,
-  "added": 765,
+  "shots": 954,
+  "media": 655,
+  "added": 773,
   "inbox": 259,
-  "usd": 3.73146
+  "usd": 3.749743
  }
 }
