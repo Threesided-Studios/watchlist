@@ -86434,5 +86434,30 @@
     "quote": "Oldest & Best BBQ Spot in Vega...",
     "location": "Vegas",
     "intent": "recommendation"
+  },
+  {
+    "id": "lotus-of-siam",
+    "title": "Lotus of Siam",
+    "type": "place",
+    "year": null,
+    "blurb": "restaurant",
+    "summary": "",
+    "poster": "",
+    "link": "https://www.google.com/maps/search/Lotus%20of%20Siam",
+    "status": "todo",
+    "tags": [
+      "Thai cuisine"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2026-12-30",
+    "source": "screenshot",
+    "source_context": "Facebook post by “No R…”: “Anthony Bourdain: Best Thai” — Shown as the Thai restaurant in a post about Anthony Bourdain’s best Thai food.",
+    "recommended_by": "No R…",
+    "ai_confidence": 0.91,
+    "enriched_via": "Nominatim",
+    "match_ok": false,
+    "screenshot": "bb62cef0ffb7",
+    "intent": "recommendation"
   }
 ]

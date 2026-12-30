@@ -8038,6 +8038,15 @@
    ],
    "usd": 0.000619,
    "kind": "place_or_map"
+  },
+  "bb62cef0ffb7a42c462e4683e42e15c71bd80533d41cfa9057afb44b58ad97a1": {
+   "at": "2026-12-30T05:28:08.479Z",
+   "outcome": "parsed",
+   "ids": [
+    "lotus-of-siam"
+   ],
+   "usd": 0.000616,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -8160,10 +8169,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 949,
-  "media": 651,
-  "added": 754,
+  "shots": 950,
+  "media": 652,
+  "added": 755,
   "inbox": 259,
-  "usd": 3.697402
+  "usd": 3.698018
  }
 }
