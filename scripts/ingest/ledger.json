@@ -8120,6 +8120,24 @@
    "ids": [],
    "usd": 0.030499,
    "kind": "system_or_app_ui"
+  },
+  "f6b4ea8d496c7a48076877fe6035ad2feaa15f1522abf11bb447bf3546179984": {
+   "at": "2026-12-31T23:52:25.567Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-sacred-blacksmith"
+   ],
+   "usd": 0.000508,
+   "kind": "media_page_or_poster"
+  },
+  "84398edd61bd165adcf75e963468173727a204050663270657c1baa833c398bd": {
+   "at": "2026-12-31T23:52:25.573Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-iceblade-sorcerer-shall-rule-the-world"
+   ],
+   "usd": 0.000479,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -8242,10 +8260,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 957,
-  "media": 657,
-  "added": 773,
+  "shots": 959,
+  "media": 659,
+  "added": 775,
   "inbox": 259,
-  "usd": 3.790649
+  "usd": 3.791636
  }
 }
