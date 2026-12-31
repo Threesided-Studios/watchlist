@@ -8106,6 +8106,13 @@
    "ids": [],
    "usd": 0.010326,
    "kind": "video"
+  },
+  "fda8f3bc612c8f1617ebfc2319b6a0f634db223411b44f1de9f12601a674eb87": {
+   "at": "2026-12-31T20:43:22.226Z",
+   "outcome": "not-media",
+   "ids": [],
+   "usd": 0.000081,
+   "kind": "system_or_app_ui"
   }
  },
  "dismissed": [
@@ -8228,10 +8235,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 955,
+  "shots": 956,
   "media": 656,
   "added": 773,
   "inbox": 259,
-  "usd": 3.760069
+  "usd": 3.76015
  }
 }
