@@ -87249,5 +87249,34 @@
     "screenshot": "97328a764f89",
     "quote": "famegrid spice replacing the kurvy Lora spot on the workflow",
     "intent": "reference"
+  },
+  {
+    "id": "rizz-dungeon-skeleton-key-to-my-heart",
+    "title": "Rizz Dungeon: Skeleton Key to My Heart",
+    "type": "game",
+    "year": 2027,
+    "blurb": "Fighting is hard, right? Let your party do it for you! Romance Monster Girls and traverse the Dungeon! Hopefully they'll all get along... right?",
+    "summary": "",
+    "poster": "posters/rizz-dungeon-skeleton-key-to-my-heart.jpg",
+    "link": "https://store.steampowered.com/app/4029090/",
+    "status": "todo",
+    "tags": [
+      "Dungeon Crawler",
+      "Dating Sim"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2027-01-01",
+    "source": "screenshot",
+    "source_context": "turnbasedlovers.com article about Rizz Dungeon: Skeleton Key to My Heart — The article describes its dungeon exploration and dating-sim gameplay.",
+    "recommended_by": "",
+    "ai_confidence": 0.99,
+    "enriched_via": "Steam",
+    "match_ok": true,
+    "screenshot": "3708a8ac9de9",
+    "author": "Snoozy Kazoo",
+    "steam_appid": 4029090,
+    "quote": "combines first-person dungeon exploration with a dating sim",
+    "intent": "reference"
   }
 ]
