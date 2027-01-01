@@ -8174,6 +8174,20 @@
    ],
    "usd": 0.000615,
    "kind": "video"
+  },
+  "97328a764f89e4b07ac073b0ba7a4a5ee1969068208210dbbc7e7ca14779039a": {
+   "at": "2027-01-01T09:32:15.529Z",
+   "outcome": "parsed",
+   "ids": [
+    "krea",
+    "z-image",
+    "flux",
+    "klein",
+    "kurvy",
+    "famegrid-spice"
+   ],
+   "usd": 0.027707,
+   "kind": "recommendation_thread"
   }
  },
  "dismissed": [
@@ -8296,10 +8310,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 963,
-  "media": 663,
-  "added": 778,
-  "inbox": 259,
-  "usd": 3.815803
+  "shots": 964,
+  "media": 664,
+  "added": 781,
+  "inbox": 262,
+  "usd": 3.84351
  }
 }
