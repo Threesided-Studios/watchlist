@@ -87075,5 +87075,32 @@
     "format": "series",
     "availability": "Crunchyroll and Amazon Prime Video",
     "intent": "recommendation"
+  },
+  {
+    "id": "isshiki-san-wants-to-know-about-love",
+    "title": "Isshiki-san Wants to Know About Love",
+    "type": "anime",
+    "year": 2027,
+    "blurb": "Isshiki-san Wants to Know About Love  is a Japanese manga series written and illustrated by Ayune Araragi.It was then relaunched in Kadokawa Shoten's Monthly Shōnen Ace magazine in June 2020, with its chapters collected into eleven volumes as of December 2026.",
+    "summary": "Isshiki-san Wants to Know About Love  is a Japanese manga series written and illustrated by Ayune Araragi.It was then relaunched in Kadokawa Shoten's Monthly Shōnen Ace magazine in June 2020, with its chapters collected into eleven volumes as of December 2026. An anime television series adaptation produced by Sakura Create is set to premiere in January 2027.",
+    "poster": "posters/isshiki-san-wants-to-know-about-love.jpg",
+    "link": "https://en.wikipedia.org/wiki/Isshiki-san_Wants_to_Know_About_Love",
+    "status": "todo",
+    "tags": [
+      "Romance"
+    ],
+    "rating": null,
+    "notes": "",
+    "added": "2027-01-01",
+    "source": "screenshot",
+    "source_context": "Instagram Reel by theanimescoopig — The Reel announces this upcoming romance anime.",
+    "recommended_by": "",
+    "ai_confidence": 0.98,
+    "enriched_via": "Wikipedia",
+    "match_ok": true,
+    "screenshot": "f62a130c0d5c",
+    "format": "series",
+    "quote": "A new romance anime about two investigators who end up in a fake relationship.",
+    "intent": "recommendation"
   }
 ]

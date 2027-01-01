@@ -8165,6 +8165,15 @@
    ],
    "usd": 0.011962,
    "kind": "recommendation_thread"
+  },
+  "f62a130c0d5cdf465b604d48aad7a708b926d28c67339df6e269c3f79d9aeb13": {
+   "at": "2027-01-01T09:20:55.822Z",
+   "outcome": "parsed",
+   "ids": [
+    "isshiki-san-wants-to-know-about-love"
+   ],
+   "usd": 0.000615,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -8287,10 +8296,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 962,
-  "media": 662,
-  "added": 777,
+  "shots": 963,
+  "media": 663,
+  "added": 778,
   "inbox": 259,
-  "usd": 3.815188
+  "usd": 3.815803
  }
 }
