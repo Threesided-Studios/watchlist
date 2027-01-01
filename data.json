@@ -87050,5 +87050,30 @@
     "match_ok": false,
     "screenshot": "fe051076cf2f",
     "format": "series"
+  },
+  {
+    "id": "reborn-as-a-space-mercenary",
+    "title": "Reborn as a Space Mercenary",
+    "type": "anime",
+    "year": 2019,
+    "blurb": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!  is a Japanese light novel series written by Ryūto and illustrated by Tetsuhiro Nabeshima.",
+    "summary": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!  is a Japanese light novel series written by Ryūto and illustrated by Tetsuhiro Nabeshima. It began serialization online in February 2019 on the user-generated novel publishing website Shōsetsuka ni Narō and is up to 605 episodes as of October 2026. It was later acquired by Fujimi Shobo, who have published seventeen volumes since July 2019 under their Kadokawa Books imprint. A manga adaptation with art by Shinichi Matsui has been serialized online via Kadokawa Corporation's ComicWalker website since November 2019 and has been collected in twelve tankōbon volumes. An anime television series adaptation produced by Studio A-Cat aired from October to December 2026.",
+    "poster": "posters/reborn-as-a-space-mercenary.jpg",
+    "link": "https://en.wikipedia.org/wiki/Reborn_as_a_Space_Mercenary",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2027-01-01",
+    "source": "screenshot",
+    "source_context": "TikTok comments on a video by kylephillipsfun — Comment identifies the anime and says it is available on Crunchyroll and Amazon Prime Video.",
+    "recommended_by": "izik_2002",
+    "ai_confidence": 0.94,
+    "enriched_via": "Wikipedia",
+    "match_ok": true,
+    "screenshot": "fbe5d7134f72",
+    "format": "series",
+    "availability": "Crunchyroll and Amazon Prime Video",
+    "intent": "recommendation"
   }
 ]
