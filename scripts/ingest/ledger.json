@@ -8138,6 +8138,15 @@
    ],
    "usd": 0.000479,
    "kind": "video"
+  },
+  "fe051076cf2f8c3161e47ae451f0b79aae3d99389a23c77410fbefa2346af0f0": {
+   "at": "2027-01-01T00:03:07.011Z",
+   "outcome": "parsed",
+   "ids": [
+    "laid-off-cheat-granting-mage"
+   ],
+   "usd": 0.000519,
+   "kind": "video"
   }
  },
  "dismissed": [
@@ -8260,10 +8269,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 959,
-  "media": 659,
-  "added": 775,
+  "shots": 960,
+  "media": 660,
+  "added": 776,
   "inbox": 259,
-  "usd": 3.791636
+  "usd": 3.792155
  }
 }

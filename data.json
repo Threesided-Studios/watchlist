@@ -87027,5 +87027,28 @@
     "format": "series",
     "tmdb_id": 200777,
     "intent": "recommendation"
+  },
+  {
+    "id": "laid-off-cheat-granting-mage",
+    "title": "Laid-Off Cheat-Granting Mage",
+    "type": "anime",
+    "year": 2021,
+    "blurb": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life, also known as Chii Fuyo  for short, is a Japanese web novel series written by Asa Rokushima.",
+    "summary": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life, also known as Chii Fuyo  for short, is a Japanese web novel series written by Asa Rokushima. It began serialization on the online publication platform Shōsetsuka ni Narō in January 2021. Kodansha later published it as a light novel featuring illustrations by Kisui, releasing two volumes between January and October 2022. A manga adaptation by Gyomuyomochi based on Rokushima's original light novel began serialization in Kodansha's Shōnen Magazine R in October 2021, before being transferred to Monthly Magazine Base website.",
+    "poster": "posters/laid-off-cheat-granting-mage.jpg",
+    "link": "https://en.wikipedia.org/wiki/The_Laid-Off_Cheat-Granting_Mage_Enjoys_a_Second_Lease_on_Life",
+    "status": "todo",
+    "tags": [],
+    "rating": null,
+    "notes": "",
+    "added": "2027-01-01",
+    "source": "screenshot",
+    "source_context": "Instagram Reels feed; a comment above mentions the STARZ app. — The reel caption identifies the anime clip.",
+    "recommended_by": "",
+    "ai_confidence": 0.83,
+    "enriched_via": "Wikipedia",
+    "match_ok": false,
+    "screenshot": "fe051076cf2f",
+    "format": "series"
   }
 ]
