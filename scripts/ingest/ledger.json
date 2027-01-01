@@ -8147,6 +8147,15 @@
    ],
    "usd": 0.000519,
    "kind": "video"
+  },
+  "aeb2148a921e5f96bd0500e5e06c2e8a204712fa13d163011939d61328dc45f9": {
+   "at": "2027-01-01T09:08:47.163Z",
+   "outcome": "parsed",
+   "ids": [
+    "the-world-s-strongest-witch"
+   ],
+   "usd": 0.011071,
+   "kind": "article_or_post"
   }
  },
  "dismissed": [
@@ -8269,10 +8278,10 @@
   "screen:war-of-the-worlds"
  ],
  "totals": {
-  "shots": 960,
-  "media": 660,
+  "shots": 961,
+  "media": 661,
   "added": 776,
   "inbox": 259,
-  "usd": 3.792155
+  "usd": 3.803226
  }
 }
