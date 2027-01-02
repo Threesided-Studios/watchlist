@@ -73223,14 +73223,15 @@
     "summary": "",
     "blurb": "",
     "poster": "posters/time-to-play.jpg",
-    "verdict": null,
+    "verdict": "skip",
     "status": "todo",
     "source": "screenshot",
     "link": "",
     "notes": "",
     "rating": null,
     "added": "2026-11-16",
-    "art_via": "DuckDuckGo Images"
+    "art_via": "DuckDuckGo Images",
+    "updated": "2027-01-02"
   },
   {
     "id": "yanineko-chainsmoker-cat",
@@ -81178,7 +81179,9 @@
     "screenshot": "3fddd6fdc3bb",
     "author": "Natalie Marshall",
     "intent": "reference",
-    "art_via": "DuckDuckGo Images"
+    "art_via": "DuckDuckGo Images",
+    "verdict": "skip",
+    "updated": "2027-01-02"
   },
   {
     "id": "significant-other-kitchen-and-cocktails",
@@ -87187,7 +87190,7 @@
     "summary": "",
     "poster": "",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -87210,7 +87213,7 @@
     "summary": "",
     "poster": "",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
@@ -87235,7 +87238,7 @@
     "summary": "",
     "poster": "",
     "link": "",
-    "status": "inbox",
+    "status": "todo",
     "tags": [],
     "rating": null,
     "notes": "",
